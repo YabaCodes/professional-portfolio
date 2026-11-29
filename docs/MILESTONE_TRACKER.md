@@ -130,3 +130,5 @@ PP-024 v1.6.0 deployed 2026-11-29 (run 46167337667); live at https://yeabsramekd
 PP-025 schematic redraw 2026-11-29: v1.7.0. Acceptance: S01-S10 labels, five feeders and three camera stations in both drawings (checked automatically); highlighting and topic grid work at 320-1440 px; all CI checks pass. Owner merge, then manual redeploy.
 PP-025 v1.7.0 deployed 2026-11-29 (run 46210183051).
 PP-026 cohesive cards and timeline 2026-11-29: v1.8.0. Acceptance: the open phase is marked in the flow (aria-current="step"); two practice cards with five standards and four countries with flags; one current role on the timeline; the phone menu closes on an outside tap and on Escape (checked automatically); all CI checks pass. Owner merge, then manual redeploy.
+PP-026 v1.8.0 deployed 2026-11-29 (run 46216436395).
+PP-027 phase opens at the top 2026-11-29: v1.8.1. Acceptance: after opening a phase by its heading or a flow box, the heading sits 88 px from the top, clear of the sticky bar, at 320–1440 px (checked automatically); all CI checks pass. Owner merge, then manual redeploy.

@@ -127,17 +127,20 @@ try {
     assert.deepEqual(await scan(page),[]);
     await page.keyboard.press('Enter');
     assert.equal(await page.locator('[data-phase="fat"] details').evaluate(n=>n.open),false);
-    // Opening a phase below an open one keeps the tapped heading in place (it must not jump up out of view).
+    // Opening a phase below an open one brings the tapped heading to the top of the screen, just
+    // below the sticky bar, with its details beneath it (76 px scroll padding + 12 px margin).
+    const headingTop = 88;
     await page.locator('[data-phase="urs"] summary').click();
     await page.waitForTimeout(700);
     const piSummary=page.locator('[data-phase="pi"] summary');
-    await piSummary.evaluate(e=>e.scrollIntoView({block:'center',behavior:'instant'}));
+    await piSummary.evaluate(e=>e.scrollIntoView({block:'end',behavior:'instant'}));
     await page.waitForTimeout(150);
-    const piBefore=await piSummary.evaluate(e=>e.getBoundingClientRect().top);
     await piSummary.click();
-    await page.waitForTimeout(700);
-    const piAfter=await piSummary.evaluate(e=>e.getBoundingClientRect().top);
-    assert.ok(Math.abs(piAfter-piBefore)<=2,`opened phase stays in place at ${width}: ${Math.round(piBefore)} -> ${Math.round(piAfter)}`);
+    await page.waitForTimeout(900);
+    const piTop=await piSummary.evaluate(e=>e.getBoundingClientRect().top);
+    assert.ok(Math.abs(piTop-headingTop)<=2,`opened phase heading moves to the top at ${width}: ${Math.round(piTop)}`);
+    const stickyBottom=await page.evaluate(()=>Math.max(0,...[...document.querySelectorAll('.site-header, .section-bar')].filter(e=>getComputedStyle(e).position==='sticky'&&e.getClientRects().length).map(e=>e.getBoundingClientRect().bottom)));
+    assert.ok(piTop>=stickyBottom+8,`opened phase heading clears the sticky bar at ${width}: ${Math.round(piTop)} vs ${Math.round(stickyBottom)}`);
     await piSummary.click();
     await page.evaluate(()=>window.scrollTo({top:0,behavior:'instant'}));
     assert.equal(await page.locator('[data-track-record] li').count(),6,'track record items');
@@ -148,6 +151,9 @@ try {
     await page.locator('[data-flow="sat"]').click();
     await page.waitForTimeout(300);
     assert.equal(await page.locator('#phase-sat details').evaluate(n=>n.open),true,'flow box opens its phase');
+    await page.waitForTimeout(600);
+    const satTop=await page.locator('#phase-sat summary').evaluate(e=>e.getBoundingClientRect().top);
+    assert.ok(Math.abs(satTop-headingTop)<=2,`flow box brings its phase heading to the top at ${width}: ${Math.round(satTop)}`);
     assert.deepEqual(await page.locator('[data-flow][aria-current="step"]').evaluateAll(n=>n.map(a=>a.dataset.flow)),['sat'],'the open phase is marked in the flow');
     assert.equal(await page.locator('.practice-card').count(),2,'working standards and global operations side by side');
     assert.equal(await page.locator('.check-list li').count(),5);

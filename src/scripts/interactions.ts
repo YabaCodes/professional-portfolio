@@ -4,13 +4,40 @@
  */
 const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-// 1. Links to a lifecycle step (#phase-<id>) open that step and scroll to it.
+// 1. Opening a phase brings its heading to the top of the screen (below the sticky bar), with the
+//    details ready to read. Opening a phase also closes the open one (exclusive accordion), which
+//    shrinks with a short animation (0.3 s); a phase above the tapped one would pull the heading up
+//    and out of view, and a scroll started now would aim at a moving target. So: keep the tapped
+//    heading where it is on screen until the closing phase has settled (Safari has no scroll
+//    anchoring of its own), then scroll it to the top. Touch, wheel or key input from the visitor
+//    cancels both, so their own scrolling always wins.
+const settleMs = reduceMotion ? 0 : 340;
+let scrollRequest = 0;
+for (const type of ['wheel', 'touchstart', 'keydown']) window.addEventListener(type, () => { scrollRequest++; }, { passive: true });
+function bringToTop(item: HTMLElement, holdInPlace: boolean): void {
+  const request = ++scrollRequest;
+  const summary = item.querySelector<HTMLElement>('summary') ?? item;
+  const top = summary.getBoundingClientRect().top;
+  const until = performance.now() + settleMs;
+  const step = () => {
+    if (request !== scrollRequest) return;
+    if (holdInPlace) {
+      const drift = summary.getBoundingClientRect().top - top;
+      if (Math.abs(drift) >= 1) window.scrollBy({ top: drift, behavior: 'instant' });
+    }
+    if (performance.now() < until) { requestAnimationFrame(step); return; }
+    item.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'start' });
+  };
+  requestAnimationFrame(step);
+}
+
+// 1a. Links to a lifecycle step (#phase-<id>), such as the process-flow boxes, open that step.
 function openPhase(id: string, scroll: boolean): void {
   const item = document.getElementById('phase-' + id);
   const details = item?.querySelector('details');
   if (!item || !details) return;
   details.open = true;
-  if (scroll) item.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'start' });
+  if (scroll) bringToTop(item, false);
 }
 document.addEventListener('click', event => {
   const link = (event.target as Element | null)?.closest?.('a[href^="#phase-"]');
@@ -22,26 +49,13 @@ document.addEventListener('click', event => {
 });
 if (location.hash.startsWith('#phase-')) openPhase(location.hash.slice('#phase-'.length), false);
 
-// 1b. Opening a phase closes the open one above it, and that phase shrinks (with a short animation),
-//     pulling the tapped heading up and out of view; Safari does not hold the scroll position itself.
-//     Keep the tapped heading at its place on screen until the phase above has finished closing.
-//     Any touch, wheel or key input from the visitor ends the hold, so their own scrolling wins.
-let holdingPhase = false;
-for (const type of ['wheel', 'touchstart', 'keydown']) window.addEventListener(type, () => { holdingPhase = false; }, { passive: true });
+// 1b. Tapping a phase heading to open it.
 document.addEventListener('click', event => {
   const summary = (event.target as Element | null)?.closest?.<HTMLElement>('details.phase > summary');
   const details = summary?.parentElement as HTMLDetailsElement | undefined;
-  if (!summary || !details || details.open) return;
-  const top = summary.getBoundingClientRect().top;
-  const until = performance.now() + 500;
-  holdingPhase = true;
-  const hold = () => {
-    if (!holdingPhase) return;
-    const drift = summary.getBoundingClientRect().top - top;
-    if (Math.abs(drift) >= 1) window.scrollBy({ top: drift, behavior: 'instant' });
-    if (performance.now() < until) requestAnimationFrame(hold); else holdingPhase = false;
-  };
-  requestAnimationFrame(hold);
+  const item = details?.closest<HTMLElement>('[data-phase]');
+  if (!summary || !details || !item || details.open) return;
+  bringToTop(item, true);
 });
 
 // 1c. Keep the process flow in step with the phase that is open below.

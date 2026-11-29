@@ -308,7 +308,8 @@ const patents = (await getCollection('patents')).map(e => e.data);
     .steps { max-width: none; }
     .phase-body .phase-lead { max-width: 80ch; }
   }
-  .step { position: relative; padding-bottom: 14px; scroll-margin-top: 84px; }
+  /* With the page's 76 px scroll padding, an opened phase lands just below the sticky bar. */
+  .step { position: relative; padding-bottom: 14px; scroll-margin-top: 12px; }
   .step:not(:last-child)::before { content: ''; position: absolute; left: 16px; top: 50px; bottom: 0; width: 2px; border-radius: 2px; background: var(--color-line); transition: background-color var(--transition-duration); }
   .phase-summary { list-style: none; cursor: pointer; display: grid; grid-template-columns: 34px minmax(0, 1fr) 32px; gap: 14px; align-items: start; padding: 8px 0 4px; min-height: 44px; }
   .phase-summary::-webkit-details-marker { display: none; }
