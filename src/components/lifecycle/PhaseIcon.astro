@@ -5,12 +5,20 @@ interface Props { id: PhaseId; size?: number }
 const { id, size = 24 } = Astro.props;
 ---
 <svg class="phase-icon-svg" width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
-  {id === 'urs' && <><path d="M7 3h7l4 4v14H7z" /><path d="M14 3v4h4" /><path d="M9.5 11h6M9.5 14.5h6M9.5 18h3.5" /></>}
-  {id === 'srm' && <><rect x="3.5" y="4.5" width="17" height="15" rx="2" /><path d="M3.5 9.5h17M9 4.5v15" /><path d="M12.2 14.6l1.9 1.9 3.6-4" /></>}
-  {id === 'design' && <><path d="M4.5 19.5V5l14.5 14.5z" /><path d="M8 16v-3.2l3.2 3.2z" /><path d="M4.5 9h1.8M4.5 13h1.8" /></>}
-  {id === 'build' && <><circle cx="12" cy="12" r="3" /><path d="M12 3.5v2.3M12 18.2v2.3M3.5 12h2.3M18.2 12h2.3M6 6l1.6 1.6M16.4 16.4L18 18M6 18l1.6-1.6M16.4 7.6L18 6" /><circle cx="12" cy="12" r="6.2" /></>}
-  {id === 'pi' && <><path d="M3 5.5h18M3 18.5h18" stroke-dasharray="2 2.4" /><path d="M3 12c1.8-3.6 3.6-3.6 5.4 0s3.6 3.6 5.4 0 3.6-3.6 5.4 0" /></>}
-  {id === 'fat' && <><rect x="5" y="4.5" width="14" height="16.5" rx="2" /><path d="M9 4.5V3h6v1.5" /><path d="M8.6 13l2.4 2.4 4.4-4.8" /></>}
-  {id === 'sat' && <><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z" /><path d="M9.4 10.2l1.9 1.9 3.3-3.6" /></>}
-  {id === 'validation' && <><rect x="3.5" y="11" width="7" height="6.5" rx="1" /><rect x="13.5" y="11" width="7" height="6.5" rx="1" /><path d="M2 20.5h20" /><path d="M8 6.5h7.5m0 0L13 4m2.5 2.5L13 9" /></>}
+  {/* Requirements: specification document */}
+  {id === 'urs' && <><path d="M14 3H7.5A2.5 2.5 0 0 0 5 5.5v13A2.5 2.5 0 0 0 7.5 21h9a2.5 2.5 0 0 0 2.5-2.5V8z" /><path d="M14 3v3.5A1.5 1.5 0 0 0 15.5 8H19" /><path d="M9 12.5h6M9 16.5h4" /></>}
+  {/* Supplier alignment: handshake */}
+  {id === 'srm' && <><path d="M2.5 7.5l3.2-1.2 3.6 1" /><path d="M21.5 7.5l-3.2-1.2-4.8 1.4-3.4 2.7a1.3 1.3 0 0 0 1.6 2.1l2.5-1.8 4.6 4.3" /><path d="M5.7 6.3L3.6 13l5.9 5.4a1.3 1.3 0 0 0 1.8-1.9" /><path d="M11.3 16.5l1.3 1.2a1.3 1.3 0 0 0 1.8-1.9l-1.2-1.1" /><path d="M13.2 14.7l1.4 1.2a1.3 1.3 0 0 0 1.8-1.9l-.9-.8" /><path d="M20.4 13.8l1.1-6.3" /></>}
+  {/* Design assurance: drafting compass */}
+  {id === 'design' && <><circle cx="12" cy="5" r="1.8" /><path d="M12 2v1.2" /><path d="M11.2 6.6L6 20.5M12.8 6.6L18 20.5" /><path d="M7.6 15.6a9 9 0 0 0 8.8 0" /></>}
+  {/* Development and commissioning: gear */}
+  {id === 'build' && <><path d="M9.90 5.22L10.15 2.89L13.85 2.89L14.10 5.22A7.1 7.1 0 0 1 15.31 5.72L15.31 5.72L17.14 4.25L19.75 6.86L18.28 8.69A7.1 7.1 0 0 1 18.78 9.90L18.78 9.90L21.11 10.15L21.11 13.85L18.78 14.10A7.1 7.1 0 0 1 18.28 15.31L18.28 15.31L19.75 17.14L17.14 19.75L15.31 18.28A7.1 7.1 0 0 1 14.10 18.78L14.10 18.78L13.85 21.11L10.15 21.11L9.90 18.78A7.1 7.1 0 0 1 8.69 18.28L8.69 18.28L6.86 19.75L4.25 17.14L5.72 15.31A7.1 7.1 0 0 1 5.22 14.10L5.22 14.10L2.89 13.85L2.89 10.15L5.22 9.90A7.1 7.1 0 0 1 5.72 8.69L5.72 8.69L4.25 6.86L6.86 4.25L8.69 5.72A7.1 7.1 0 0 1 9.90 5.22Z" /><circle cx="12" cy="12" r="2.8" /></>}
+  {/* Process integration and characterization: adjustment sliders */}
+  {id === 'pi' && <><path d="M4 6h8.5M16.5 6H20M14.5 4v4" /><path d="M4 12h3M11 12h9M9 10v4" /><path d="M4 18h10.5M18.5 18H20M16.5 16v4" /></>}
+  {/* FAT: test protocol clipboard */}
+  {id === 'fat' && <><path d="M15 4.5h1.8A2.2 2.2 0 0 1 19 6.7v12.1a2.2 2.2 0 0 1-2.2 2.2H7.2A2.2 2.2 0 0 1 5 18.8V6.7a2.2 2.2 0 0 1 2.2-2.2H9" /><rect x="9" y="2.8" width="6" height="3.4" rx="1" /><path d="M9 13.6l2.2 2.2 4-4.4" /></>}
+  {/* SAT: manufacturing site */}
+  {id === 'sat' && <><path d="M2.5 20.5h19" /><path d="M4 20.5v-10l5 3.2v-3.2l5 3.2V4.5h3.6l1.4 16" /><path d="M7.5 17.2h1M11 17.2h1M14.5 17.2h1" /></>}
+  {/* Transfer and production: released product package */}
+  {id === 'validation' && <><path d="M17.5 10.8V7.3L11 3.6 4.5 7.3v7.4l6.5 3.7" /><path d="M4.5 7.3l6.5 3.7 6.5-3.7M11 11v7.4" /><path d="M7.8 5.4l6.5 3.7" /><path d="M14 18l2 2 4.5-4.8" /></>}
 </svg>

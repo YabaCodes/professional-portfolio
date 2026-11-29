@@ -84,6 +84,16 @@ try {
       await menu.locator('summary').focus();
       await page.keyboard.press('Enter');
       assert.notEqual(await menu.getAttribute('open'),null);
+      // A tap outside the open menu closes it; so does Escape, which returns focus to the toggle.
+      await page.mouse.click(4,4);
+      assert.equal(await menu.getAttribute('open'),null,'mobile menu closes on a tap outside it');
+      await menu.locator('summary').focus();
+      await page.keyboard.press('Enter');
+      await page.keyboard.press('Escape');
+      assert.equal(await menu.getAttribute('open'),null,'mobile menu closes on Escape');
+      assert.equal(await page.evaluate(()=>document.activeElement?.classList.contains('menu-toggle')),true);
+      await page.keyboard.press('Enter');
+      assert.notEqual(await menu.getAttribute('open'),null);
     } else {
       assert.equal(await nav.isVisible(),true);
       assert.equal(await menu.isVisible(),false);
@@ -138,6 +148,12 @@ try {
     await page.locator('[data-flow="sat"]').click();
     await page.waitForTimeout(300);
     assert.equal(await page.locator('#phase-sat details').evaluate(n=>n.open),true,'flow box opens its phase');
+    assert.deepEqual(await page.locator('[data-flow][aria-current="step"]').evaluateAll(n=>n.map(a=>a.dataset.flow)),['sat'],'the open phase is marked in the flow');
+    assert.equal(await page.locator('.practice-card').count(),2,'working standards and global operations side by side');
+    assert.equal(await page.locator('.check-list li').count(),5);
+    assert.equal(await page.locator('.place-list li').count(),4);
+    assert.equal(await page.locator('.place-list svg.flag').count(),4,'one flag per country');
+    assert.equal(await page.locator('#experience .role.is-current').count(),1,'one current role on the timeline');
     assert.equal(await page.locator('[data-spot-panel="feeding"]').isVisible(),true,'first layout topic shown by default');
     await page.locator('[data-explorer] .spot-chip[data-spot="inspection"]').click();
     assert.equal(await page.locator('[data-spot-panel="inspection"]').isVisible(),true);

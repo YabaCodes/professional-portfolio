@@ -1,7 +1,8 @@
 ---
 /**
  * Process flow: the eight phases as a left-to-right flow diagram, 01 to 08. Each box links to its
- * detailed phase below (opened by the page script; a plain anchor without it).
+ * detailed phase below (opened by the page script; a plain anchor without it). The box of the open
+ * phase is marked (aria-current="step"), the first one in the JS-free state.
  */
 import PhaseIcon from './PhaseIcon.astro';
 import { phases } from '../../lib/portfolio';
@@ -11,7 +12,7 @@ const pad = (n: number) => String(n + 1).padStart(2, '0');
   <ol class="flow-list">
     {phases.map((p, i) => (
       <li class="flow-item">
-        <a class="flow-box" href={`#phase-${p.id}`} data-flow={p.id}>
+        <a class:list={['flow-box', { 'is-active': i === 0 }]} href={`#phase-${p.id}`} data-flow={p.id} aria-current={i === 0 ? 'step' : undefined}>
           <span class="flow-head">
             <span class="flow-icon"><PhaseIcon id={p.id} /></span>
             <span class="flow-num">{pad(i)}</span>
@@ -45,9 +46,14 @@ const pad = (n: number) => String(n + 1).padStart(2, '0');
   }
   .flow-box:hover { border-color: var(--color-cobalt); background: var(--color-cobalt-tint); }
   .flow-box:active { transform: scale(.98); }
+  /* The phase that is open below. */
+  .flow-box.is-active { border-color: var(--color-cobalt); box-shadow: inset 0 0 0 1px var(--color-cobalt); }
+  .flow-box.is-active .flow-title { color: var(--color-cobalt-deep); }
   .flow-head { display: flex; align-items: center; justify-content: space-between; }
-  .flow-icon { width: 36px; height: 36px; border-radius: 10px; display: grid; place-items: center; background: var(--color-cobalt-tint); color: var(--color-cobalt); }
-  .flow-icon :global(svg) { width: 22px; height: 22px; }
+  /* Plain line icon: steel at rest, cobalt on hover and for the open phase. */
+  .flow-icon { display: grid; place-items: center; width: 26px; height: 26px; color: var(--color-steel); transition: color .2s; }
+  .flow-icon :global(svg) { width: 26px; height: 26px; }
+  .flow-box:hover .flow-icon, .flow-box.is-active .flow-icon { color: var(--color-cobalt); }
   .flow-num { font-size: .8125rem; font-weight: 600; color: var(--color-steel); font-variant-numeric: tabular-nums; }
   .flow-title { font-size: .9375rem; line-height: 1.3; font-weight: 600; overflow-wrap: normal; }
   .flow-caption { margin-top: 12px; font-size: .875rem; color: var(--color-steel); }

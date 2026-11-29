@@ -21,6 +21,18 @@ import { routeHref, sectionHref, sections } from '../../lib/site';
   for (const link of document.querySelectorAll('.mobile-links a')) {
     link.addEventListener('click', () => link.closest('details')?.removeAttribute('open'));
   }
+  // Close it too on a tap or click anywhere outside it, and on Escape (focus back on the toggle).
+  const menu = document.querySelector<HTMLDetailsElement>('details.mobile-nav');
+  if (menu) {
+    document.addEventListener('pointerdown', (event) => {
+      if (menu.open && !menu.contains(event.target as Node)) menu.open = false;
+    });
+    document.addEventListener('keydown', (event) => {
+      if (event.key !== 'Escape' || !menu.open) return;
+      menu.open = false;
+      menu.querySelector('summary')?.focus();
+    });
+  }
 </script>
 <style>
   .site-header { background: var(--color-white); border-bottom: 1px solid var(--color-line); }

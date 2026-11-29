@@ -1,6 +1,13 @@
 # Changelog
 
-## 1.7.0 — candidate
+## 1.8.0 — candidate
+- More cohesive cards (owner's mockups, approved after a private preview):
+  - Lifecycle flow: new original line icons for the eight phases (document, handshake, drafting compass, gear, sliders, clipboard, factory, package), in steel with no tinted tile; the card of the open phase gets a cobalt outline, icon and title and `aria-current="step"`, and follows the open phase.
+  - Working Standards and Global Operations as two white cards. Working Standards: the owner's five standards as a ruled checklist. Global Operations: the owner's paragraph (PP-016) followed by the four countries with drawn flags (Taiwan, Germany, Switzerland, United States), name and role. Side by side from 1024 px, with the checklist rows sharing the taller card's height; stacked below.
+  - Experience as a timeline: filled cobalt dot for the current role, outlined dots for earlier roles, dates above titles, "Present" for the current role.
+- Phone menu closes on a tap or click outside it and on Escape (focus returns to the toggle).
+
+## 1.7.0 — deployed 2026-11-29 (PR #37; run 46210183051)
 - Assembly Automation Technologies schematic redrawn (owner-approved after a private preview): stations labelled S01 to S10; a symbol in each station (pick-and-place gantry, inspection camera, final-inspection camera, reject pusher); tray loaders with pockets and bowl feeders with linear feeder rails; tray unloader, barcode labeling, reject bin and MES with symbols; interlocked access doors labelled; Work Piece Carriers on the loop with direction arrows and a WPC flow legend; the selected topic is highlighted and the rest fades back; topic buttons in a two-column grid.
 
 ## 1.6.0 — deployed 2026-11-29 (PR #36; run 46167337667)
