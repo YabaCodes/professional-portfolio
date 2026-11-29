@@ -44,6 +44,20 @@ document.addEventListener('click', event => {
   requestAnimationFrame(hold);
 });
 
+// 1c. Keep the process flow in step with the phase that is open below.
+const flowBoxes = document.querySelectorAll<HTMLAnchorElement>('[data-flow]');
+const markFlow = () => {
+  const open = document.querySelector<HTMLDetailsElement>('details.phase[open]');
+  const id = open?.closest('[data-phase]')?.getAttribute('data-phase') ?? null;
+  flowBoxes.forEach(box => {
+    const current = box.dataset.flow === id;
+    box.classList.toggle('is-active', current);
+    if (current) box.setAttribute('aria-current', 'step'); else box.removeAttribute('aria-current');
+  });
+};
+document.querySelectorAll<HTMLDetailsElement>('details.phase').forEach(details => details.addEventListener('toggle', markFlow));
+markFlow();
+
 // 2. Single-choice group: machine-explorer topics.
 function choiceGroup(root: HTMLElement, key: 'spot', panelKey: string): void {
   const choices = Array.from(root.querySelectorAll<HTMLElement>(`[data-${key}]`));

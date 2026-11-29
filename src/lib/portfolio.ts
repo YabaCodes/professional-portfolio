@@ -221,10 +221,22 @@ export const trackRecord = {
   ],
 } as const;
 
+/** PP-026: Working Standards as a list in the owner's wording; Global Operations keeps his paragraph (PP-016) with the countries shown as flags. */
 export const practice = {
-  label: 'Working Standards & Global Operations',
-  statement: 'My work is governed by Good Manufacturing Practices (GMP), Good Documentation Practices (GDP), and established Quality Management System (QMS) requirements, complemented by structured project management methodologies and continuous risk assessment.',
-  international: 'Based in Taiwan, I operate within an international engineering and manufacturing environment, collaborating primarily with equipment suppliers in Germany and manufacturing sites in Switzerland and the United States. My responsibilities involve international travel to support equipment testing, installation, process integration, and project execution.',
+  standards: {
+    heading: 'Working Standards',
+    items: ['Good Manufacturing Practices (GMP)', 'Good Documentation Practices (GDP)', 'Quality Management System (QMS) Requirements', 'Structured Project Management Methodologies', 'Continuous Risk Assessment'],
+  },
+  operations: {
+    heading: 'Global Operations',
+    statement: 'Based in Taiwan, I operate within an international engineering and manufacturing environment, collaborating primarily with equipment suppliers in Germany and manufacturing sites in Switzerland and the United States. My responsibilities involve international travel to support equipment testing, installation, process integration, and project execution.',
+    places: [
+      { code: 'TW', name: 'Taiwan', role: 'Engineering base' },
+      { code: 'DE', name: 'Germany', role: 'Equipment suppliers' },
+      { code: 'CH', name: 'Switzerland', role: 'Manufacturing site' },
+      { code: 'US', name: 'United States', role: 'Manufacturing site' },
+    ],
+  },
   labels: ['GMP', 'Good documentation practice', 'ISO 13485', 'FDA regulations', 'Project management (PMP)', 'Continuous risk assessment'],
 } as const;
 
