@@ -1,6 +1,9 @@
 # Changelog
 
-## 1.6.0 — candidate
+## 1.7.0 — candidate
+- Assembly Automation Technologies schematic redrawn (owner-approved after a private preview): stations labelled S01 to S10; a symbol in each station (pick-and-place gantry, inspection camera, final-inspection camera, reject pusher); tray loaders with pockets and bowl feeders with linear feeder rails; tray unloader, barcode labeling, reject bin and MES with symbols; interlocked access doors labelled; Work Piece Carriers on the loop with direction arrows and a WPC flow legend; the selected topic is highlighted and the rest fades back; topic buttons in a two-column grid.
+
+## 1.6.0 — deployed 2026-11-29 (PR #36; run 46167337667)
 - Custom domain: the site is built for https://yeabsramekdim.com/ at the domain root (Astro `site` and `base`); canonical, og:url and the link-preview image now use the domain. Checks, link tests and the résumé path rule updated from `/professional-portfolio/` to the root.
 
 ## 1.5.8 — deployed 2026-11-29 (PR #35; run 46164630789)

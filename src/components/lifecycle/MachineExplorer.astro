@@ -1,14 +1,16 @@
 ---
 /**
- * Equipment layout, from the owner's sketch and corrections: a typical automated assembly machine
- * with a closed-loop transfer system. Components are fed at stations all around the machine (bowl
- * feeders, tray loaders); feeding stations also assemble (2) and may inspect (3) or monitor the
- * process (4); a couple of stations are dedicated to control and inspection; final inspection (5)
- * is followed by the single reject station, one station before unloading (6) to the tray unloader
- * and labeling (7); guarding with access doors is safety (8); the data link to MES is MES integration (9).
- * Original, generic schematic: no real
- * machine, supplier or product. Selecting a topic highlights every element that serves it.
- * A wide drawing on larger screens, a vertical one on phones. JS-free first state.
+ * Assembly automation technologies on a schematic of a typical automated assembly machine, from the
+ * owner's sketch and corrections: a closed-loop transfer system with Work Piece Carriers (WPCs) and
+ * ten stations, S01-S10. Components are fed at stations all around the machine (tray loaders, bowl
+ * feeders with linear feeder rails); feeding stations also assemble (2) and may inspect (3) or monitor
+ * the process (4); S04 and S07 are dedicated inspection stations; S08 is final inspection (5); S09 is
+ * the single reject station; S10 unloads (6) to the tray unloader and labeling (7); guarding with
+ * interlocked access doors is safety (8); the data link to MES is MES integration (9).
+ * Each station carries a symbol for what it does: pick-and-place gantry, camera, or reject pusher.
+ * Original, generic schematic: no real machine, supplier or product. Selecting a topic highlights
+ * every element that serves it and fades the rest. A wide drawing on larger screens, a vertical one
+ * on phones. JS-free first state.
  */
 import { machine, phases, phaseShort } from '../../lib/portfolio';
 const index = Object.fromEntries(phases.map((p, i) => [p.id, i]));
@@ -17,143 +19,167 @@ const ids: string[] = machine.spots.map(s => s.id);  // position + 1 = number sh
 const topic = (n: number) => ids[n - 1];
 const first = ids[0];
 const on = (topics: string) => (topics.split(' ').some(t => t === first) ? ' is-active' : '');
+
+type Attrs = Record<string, string | number>;
+type Shape = { t: 'rect' | 'circle' | 'path'; a: Attrs };
+type Label = { x: number; y: number; text: string; cls: string };
+type Group = { topics: string; cls: 'st' | 'ext'; shapes: Shape[]; labels: Label[] };
+type Mini = { cx: number; cy: number; r: number; n: number; id: string };
+const P = (d: string, cls: string, extra: Attrs = {}): Shape => ({ t: 'path', a: { d, class: cls, ...extra } });
+const R = (x: number, y: number, width: number, height: number, cls: string, rx = 4): Shape => ({ t: 'rect', a: { x, y, width, height, rx, class: cls } });
+const C = (cx: number, cy: number, r: number, cls: string): Shape => ({ t: 'circle', a: { cx, cy, r, class: cls } });
+const L = (x: number, y: number, text: string, cls = 'label small'): Label => ({ x, y, text, cls });
+
+type Kind = 'gantry' | 'camera' | 'final' | 'reject';
 type Feeder = 'tray' | 'bowl' | null;
-// Stations in flow order: topic numbers served, the feeder attached, and the reject station.
-const stations: { nums: number[]; feeder: Feeder; reject?: boolean }[] = [
-  { nums: [1], feeder: 'tray' },
-  { nums: [1, 2], feeder: 'bowl' },
-  { nums: [1, 2, 4], feeder: 'bowl' },
-  { nums: [3], feeder: null },
-  { nums: [1, 2, 3], feeder: 'tray' },
-  { nums: [1, 2, 4], feeder: 'bowl' },
-  { nums: [3], feeder: null },
-  { nums: [5], feeder: null },
-  { nums: [], feeder: null, reject: true },
-  { nums: [6], feeder: null },
+// Stations in flow order: id, topic numbers served, feeder, and the symbol drawn inside.
+const stations: { id: string; nums: number[]; feeder: Feeder; kind: Kind }[] = [
+  { id: 'S01', nums: [1], feeder: 'tray', kind: 'gantry' },
+  { id: 'S02', nums: [1, 2], feeder: 'bowl', kind: 'gantry' },
+  { id: 'S03', nums: [1, 2, 4], feeder: 'bowl', kind: 'gantry' },
+  { id: 'S04', nums: [3], feeder: null, kind: 'camera' },
+  { id: 'S05', nums: [1, 2, 3], feeder: 'tray', kind: 'gantry' },
+  { id: 'S06', nums: [1, 2, 4], feeder: 'bowl', kind: 'gantry' },
+  { id: 'S07', nums: [3], feeder: null, kind: 'camera' },
+  { id: 'S08', nums: [5], feeder: null, kind: 'final' },
+  { id: 'S09', nums: [], feeder: null, kind: 'reject' },
+  { id: 'S10', nums: [6], feeder: null, kind: 'gantry' },
 ];
-const topicsOf = (st: (typeof stations)[number]) => (st.reject ? 'inspection qc' : st.nums.map(topic).join(' '));
-// Wide: top run left to right (S1-S5), bottom run right to left (S6-S10).
-const wide = stations.map((st, i) => ({ ...st, x: i < 5 ? 176 + i * 82 : 176 + (9 - i) * 82, y: i < 5 ? 94 : 216, w: 74, h: 58, top: i < 5 }));
-// Tall: right column top to bottom (S1-S5), left column bottom to top (S6-S10).
-const tall = stations.map((st, i) => ({ ...st, x: i < 5 ? 232 : 102, y: i < 5 ? 118 + i * 86 : 118 + (9 - i) * 86, w: 64, h: 66, right: i < 5 }));
-const minis = (s: { nums: number[]; x: number; y: number; w: number; h: number }, r: number) => {
-  const step = 2 * r + 3, start = -((s.nums.length - 1) * step) / 2;
-  return s.nums.map((n, k) => ({ n, id: topic(n), cx: s.x + s.w / 2 + start + k * step, cy: s.y + s.h / 2, r }));
-};
-const label = 'Schematic top view of an automated assembly machine with a closed-loop transfer system of ten stations: components are fed by bowl feeders and tray loaders at stations around the machine, where they are also assembled and in some cases inspected or process-monitored; two stations are dedicated to inspection; final inspection is followed by a single reject station and then unloading to a tray unloader and labeling; guarding with access doors encloses the machine; the machine control system is connected to the manufacturing execution system (MES)';
+const topicsOf = (st: (typeof stations)[number]) => (st.kind === 'reject' ? 'inspection qc' : st.nums.map(topic).join(' '));
+
+/** Station symbols, drawn in a 36 px tall area starting at y0. */
+function icon(kind: Kind, cx: number, y0: number): Shape[] {
+  if (kind === 'gantry') return [
+    P(`M${cx - 17} ${y0 + 34}V${y0 + 6}H${cx + 17}V${y0 + 34}`, 'ic'),        // portal frame
+    R(cx - 5, y0 + 2, 10, 6, 'ic', 1),                                         // carriage
+    P(`M${cx} ${y0 + 8}V${y0 + 20}`, 'ic'),                                    // vertical axis
+    P(`M${cx - 6} ${y0 + 27}V${y0 + 21}H${cx + 6}V${y0 + 27}`, 'ic'),           // gripper
+    P(`M${cx - 4} ${y0 + 31}h8`, 'ic part'),                                   // component
+  ];
+  if (kind === 'reject') return [
+    R(cx - 6, y0 + 1, 12, 14, 'ic', 1),                                        // cylinder
+    P(`M${cx} ${y0 + 15}V${y0 + 22}M${cx - 8} ${y0 + 22}h16`, 'ic'),           // rod and push plate
+    P(`M${cx} ${y0 + 26}V${y0 + 34}M${cx - 3} ${y0 + 31}l3 3 3-3`, 'ic'),      // out of the line
+  ];
+  const camera = [
+    P(`M${cx} ${y0}V${y0 + 5}`, 'ic'),
+    R(cx - 9, y0 + 5, 18, 11, 'ic', 2),
+    P(`M${cx - 3} ${y0 + 16}h6l-1 4h-4z`, 'ic'),
+    P(`M${cx - 2} ${y0 + 21}L${cx - 10} ${y0 + 34}M${cx + 2} ${y0 + 21}L${cx + 10} ${y0 + 34}`, 'cone'),
+    P(`M${cx - 6} ${y0 + 34}h12`, 'ic part'),
+  ];
+  return kind === 'final' ? [...camera, P(`M${cx + 12} ${y0 + 9}l3 3 6-6`, 'ic check')] : camera;
+}
+/** A tray with pockets. */
+function tray(x: number, y: number, w: number, h: number, rows: number, cols: number): Shape[] {
+  const dots: Shape[] = [];
+  for (let r = 0; r < rows; r++) for (let c = 0; c < cols; c++)
+    dots.push(C(x + (w / cols) * (c + 0.5), y + (h / rows) * (r + 0.5), 2, 'pocket'));
+  return [R(x, y, w, h, 'box'), ...dots];
+}
+/** A vibratory bowl feeder seen from above. */
+const bowl = (cx: number, cy: number, r: number): Shape[] => [C(cx, cy, r, 'box'), C(cx, cy, r * 0.55, 'thin'), C(cx, cy, 1.8, 'dot'),
+  P(`M${cx + r * 0.55} ${cy}A${r * 0.78} ${r * 0.78} 0 0 1 ${cx} ${cy + r * 0.82}`, 'thin')];
+/** A linear feeder rail between two points (vertical or horizontal). */
+const rail = (x1: number, y1: number, x2: number, y2: number): Shape[] => x1 === x2
+  ? [P(`M${x1 - 3} ${y1}V${y2}M${x1 + 3} ${y1}V${y2}`, 'rail')]
+  : [P(`M${x1} ${y1 - 3}H${x2}M${x1} ${y1 + 3}H${x2}`, 'rail')];
+function barcode(x: number, y: number, w: number, h: number): Shape[] {
+  const xs = [0.12, 0.18, 0.23, 0.31, 0.36, 0.44, 0.49, 0.53, 0.61, 0.67, 0.72, 0.8, 0.85, 0.9];
+  return [R(x, y, w, h, 'box'), P(xs.map(f => `M${(x + w * f).toFixed(1)} ${y + 5}V${y + h - 5}`).join(''), 'ic bars')];
+}
+const bin = (cx: number, top: number): Shape[] => [P(`M${cx - 22} ${top}L${cx - 18} ${top + 26}H${cx + 18}L${cx + 22} ${top}`, 'box'), P(`M${cx - 25} ${top}H${cx + 25}`, 'ic')];
+const monitor = (x: number, y: number): Shape[] => [R(x, y, 26, 18, 'ic', 2), P(`M${x + 13} ${y + 18}V${y + 23}M${x + 7} ${y + 23}H${x + 19}`, 'ic'), P(`M${x + 4} ${y + 13}L${x + 9} ${y + 8}L${x + 14} ${y + 11}L${x + 22} ${y + 4}`, 'ic')];
+
+function stationGroup(st: (typeof stations)[number], x: number, y: number, w: number, h: number, r: number, minis: Mini[]): Group {
+  const cx = x + w / 2, cy = y + h - 15, step = 2 * r + 2, start = cx - ((st.nums.length - 1) * step) / 2;
+  st.nums.forEach((n, k) => minis.push({ cx: start + k * step, cy, r, n, id: topic(n) }));
+  return { topics: topicsOf(st), cls: 'st', shapes: [R(x, y, w, h, 'box', 6), ...icon(st.kind, cx, y + 20)],
+    labels: [L(x + 7, y + 14, st.id, 'sid'), ...(st.kind === 'reject' ? [L(cx, cy + 4, 'Reject', 'label')] : [])] };
+}
+
+// ---------- Wide drawing (tablet and desktop): top run S01-S05 left to right, bottom run S06-S10 right to left.
+const wide = { groups: [] as Group[], minis: [] as Mini[] };
+stations.forEach((st, i) => {
+  const top = i < 5, x = top ? 182 + i * 84 : 182 + (9 - i) * 84, y = top ? 114 : 252, cx = x + 38;
+  wide.groups.push(stationGroup(st, x, y, 76, 86, 9, wide.minis));
+  if (st.feeder === 'tray') wide.groups.push({ topics: 'feeding', cls: 'ext', shapes: [...tray(cx - 30, 32, 60, 32, 3, 5), P(`M${cx} 64V111`, 'link', { 'marker-end': 'url(#arw-h)' })], labels: [L(cx, 22, 'Tray loader')] });
+  if (st.feeder === 'bowl' && top) wide.groups.push({ topics: 'feeding', cls: 'ext', shapes: [...rail(cx, 64, cx, 113), ...bowl(cx, 46, 18)], labels: [L(cx, 22, 'Bowl feeder')] });
+  if (st.feeder === 'bowl' && !top) wide.groups.push({ topics: 'feeding', cls: 'ext', shapes: [...rail(cx, 339, cx, 382), ...bowl(cx, 400, 18)], labels: [L(cx, 434, 'Bowl feeder')] });
+});
+wide.groups.push(
+  { topics: 'unloading', cls: 'ext', shapes: [P('M182 280H110', 'link', { 'marker-end': 'url(#arw-h)' }), ...tray(30, 262, 76, 36, 3, 6)], labels: [L(68, 312, 'Tray unloader')] },
+  { topics: 'labeling', cls: 'ext', shapes: [P('M68 318V327', 'link', { 'marker-end': 'url(#arw-h)' }), ...barcode(30, 330, 76, 30)], labels: [L(68, 376, 'Labeling')] },
+  { topics: 'inspection qc', cls: 'ext', shapes: [P('M304 339V362', 'link', { 'marker-end': 'url(#arw-h)' }), ...bin(304, 366)], labels: [L(304, 410, 'Reject bin')] },
+  { topics: 'mes', cls: 'ext', shapes: [R(12, 24, 148, 48, 'box', 6), ...monitor(22, 34), P('M86 72V120H168', 'link data-link')], labels: [L(56, 45, 'MES', 'label strong start'), L(56, 60, 'Data and traceability', 'label small start')] },
+);
+wide.minis.push({ cx: 106, cy: 262, r: 9, n: 6, id: 'unloading' }, { cx: 106, cy: 330, r: 9, n: 7, id: 'labeling' }, { cx: 160, cy: 24, r: 9, n: 9, id: 'mes' });
+const wideWpc = [212, 248, 284, 320, 356, 410, 446, 482, 518, 554];
+
+// ---------- Tall drawing (phones): right column S01-S05 top to bottom, left column S06-S10 bottom to top.
+const tall = { groups: [] as Group[], minis: [] as Mini[] };
+stations.forEach((st, i) => {
+  const right = i < 5, x = right ? 228 : 80, y = right ? 150 + i * 96 : 150 + (9 - i) * 96, cy = y + 43;
+  tall.groups.push(stationGroup(st, x, y, 72, 86, 8.5, tall.minis));
+  if (st.feeder === 'tray') tall.groups.push({ topics: 'feeding', cls: 'ext', shapes: [...tray(318, cy - 16, 56, 32, 3, 5), P(`M318 ${cy}H303`, 'link', { 'marker-end': 'url(#arw-v)' })], labels: [L(346, cy + 30, 'Tray loader')] });
+  if (st.feeder === 'bowl' && right) tall.groups.push({ topics: 'feeding', cls: 'ext', shapes: [...rail(338, cy, 301, cy), ...bowl(354, cy, 16)], labels: [L(354, cy + 30, 'Bowl feeder')] });
+  if (st.feeder === 'bowl' && !right) tall.groups.push({ topics: 'feeding', cls: 'ext', shapes: [...rail(44, cy, 79, cy), ...bowl(28, cy, 16)], labels: [L(30, cy + 30, 'Bowl feeder')] });
+});
+tall.groups.push(
+  { topics: 'unloading', cls: 'ext', shapes: [P('M80 173H65', 'link', { 'marker-end': 'url(#arw-v)' }), ...tray(6, 158, 56, 30, 3, 5)], labels: [L(34, 200, 'Tray unloader')] },
+  { topics: 'labeling', cls: 'ext', shapes: [P('M34 205V212', 'link', { 'marker-end': 'url(#arw-v)' }), ...barcode(8, 215, 52, 24)], labels: [L(34, 252, 'Labeling')] },
+  { topics: 'inspection qc', cls: 'ext', shapes: [P('M80 289H62', 'link', { 'marker-end': 'url(#arw-v)' }), ...bin(34, 278)], labels: [L(34, 318, 'Reject bin')] },
+  { topics: 'mes', cls: 'ext', shapes: [R(108, 38, 164, 46, 'box', 6), ...monitor(118, 48), P('M190 84V140', 'link data-link')], labels: [L(154, 58, 'MES', 'label strong start'), L(154, 73, 'Data and traceability', 'label small start')] },
+);
+tall.minis.push({ cx: 62, cy: 158, r: 8.5, n: 6, id: 'unloading' }, { cx: 60, cy: 215, r: 8.5, n: 7, id: 'labeling' }, { cx: 272, cy: 38, r: 8.5, n: 9, id: 'mes' });
+const tallWpc = [184, 220, 256, 292, 328, 400, 436, 472, 508, 544, 580];
+
+const label = 'Schematic top view of an automated assembly machine with a closed-loop transfer system of Work Piece Carriers and ten stations, S01 to S10: components are fed by tray loaders and bowl feeders at stations around the machine, where pick-and-place stations also assemble them and in some cases inspect or monitor the process; S04 and S07 are dedicated camera inspection stations; S08 is final inspection; S09 is the single reject station with a reject bin; S10 unloads to a tray unloader and labeling; guarding with interlocked access doors encloses the machine; the control system is connected to the manufacturing execution system (MES)';
 ---
 <div class="explorer" data-explorer>
   <figure class="explorer-figure">
     <!-- Wide drawing (tablet and desktop) -->
-    <svg class="layout layout-wide" viewBox="0 0 720 350" role="img" aria-label={label}>
+    <svg class="layout layout-wide" viewBox="0 0 760 440" role="img" aria-label={label}>
       <defs><marker id="arw-h" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L8 4L0 8z" class="arrow-head" /></marker></defs>
-      <rect x="150" y="84" width="460" height="200" data-topics="safety" class={'guard' + on('safety')} />
-      <path d="M610 120h30a30 30 0 0 1-30 30M610 216h30a30 30 0 0 1-30 30" data-topics="safety" class={'door' + on('safety')} />
-      <g data-topics="safety" class={'mini' + on('safety')}><circle cx="610" cy="84" r="10" /><text x="610" y="87.5">8</text></g>
-      <rect x="176" y="160" width="408" height="48" rx="24" class="track" />
-      <rect x="190" y="172" width="380" height="24" rx="12" class="track-inner" />
-      {Array.from({ length: 10 }, (_, k) => <rect x={198 + k * 38} y="162" width="11" height="8" rx="2" class="pallet" />)}
-      {Array.from({ length: 10 }, (_, k) => <rect x={198 + k * 38} y="198" width="11" height="8" rx="2" class="pallet" />)}
-      <path d="M371 162l5 4-5 4M393 198l-5 4 5 4" class="flow-arrow" />
-      {wide.map(s => {
-        const cx = s.x + s.w / 2;
-        return (
-          <>
-            {s.feeder && (s.feeder === 'tray'
-              ? <g data-topics="feeding" class={'ext' + on('feeding')}>
-                  <rect x={s.x} y={s.top ? 28 : 296} width={s.w} height="28" rx="4" class="box" />
-                  <text x={cx} y={s.top ? 46 : 314} class="label small">Tray loader</text>
-                  <path d={s.top ? `M${cx} 56V92` : `M${cx} 296V276`} class="link" marker-end="url(#arw-h)" />
-                </g>
-              : <g data-topics="feeding" class={'ext' + on('feeding')}>
-                  <circle cx={cx} cy={s.top ? 44 : 312} r="12" class="box" />
-                  <path d={`M${cx - 7} ${s.top ? 44 : 312}a7 7 0 0 1 14 0`} class="thin" />
-                  <text x={cx} y={s.top ? 20 : 340} class="label small">Bowl feeder</text>
-                  <path d={s.top ? `M${cx} 56V92` : `M${cx} 300V276`} class="link" marker-end="url(#arw-h)" />
-                </g>)}
-            <g data-topics={topicsOf(s)} class={'st' + on(topicsOf(s))}>
-              <rect x={s.x} y={s.y} width={s.w} height={s.h} rx="4" class="box" />
-              {s.reject && <text x={cx} y={s.y + s.h / 2 + 4} class="label">Reject</text>}
-              {minis(s, 9.5).map(m => <g data-topics={m.id} class={'mini' + on(m.id)}><circle cx={m.cx} cy={m.cy} r={m.r} /><text x={m.cx} y={m.cy + 3.5}>{m.n}</text></g>)}
-            </g>
-            {s.reject && <g data-topics="inspection qc" class={'ext' + on('inspection qc')}>
-              <path d={`M${cx} 274V300`} class="link" marker-end="url(#arw-h)" />
-              <rect x={cx - 26} y="302" width="52" height="26" rx="4" class="box" /><text x={cx} y="319" class="label small">Reject bin</text>
-            </g>}
-          </>
-        );
-      })}
-      <g data-topics="unloading" class={'ext' + on('unloading')}>
-        <path d="M176 238H122" class="link" marker-end="url(#arw-h)" />
-        <rect x="20" y="220" width="100" height="34" rx="4" class="box" /><text x="70" y="241" class="label">Tray unloader</text>
-      </g>
-      <g data-topics="unloading" class={'mini' + on('unloading')}><circle cx="120" cy="220" r="10" /><text x="120" y="223.5">6</text></g>
-      <g data-topics="labeling" class={'ext' + on('labeling')}>
-        <path d="M70 254V266" class="link" marker-end="url(#arw-h)" />
-        <rect x="20" y="268" width="100" height="30" rx="4" class="box" /><text x="70" y="287" class="label">Labeling</text>
-      </g>
-      <g data-topics="labeling" class={'mini' + on('labeling')}><circle cx="120" cy="268" r="10" /><text x="120" y="271.5">7</text></g>
-      <g data-topics="mes" class={'ext' + on('mes')}>
-        <rect x="20" y="96" width="100" height="40" rx="4" class="box" /><text x="70" y="114" class="label strong">MES</text><text x="70" y="127" class="label small">Data and traceability</text>
-        <path d="M120 116H150" class="link data-link" />
-      </g>
-      <g data-topics="mes" class={'mini' + on('mes')}><circle cx="120" cy="96" r="10" /><text x="120" y="99.5">9</text></g>
+      <rect x="168" y="104" width="440" height="244" data-topics="safety" class={'guard' + on('safety')} />
+      <path d="M608 132h26a26 26 0 0 1-26 26M608 292h26a26 26 0 0 1-26 26" data-topics="safety" class={'door' + on('safety')} />
+      <text x="620" y="216" class="label small start">Interlocked</text><text x="620" y="229" class="label small start">access doors</text>
+      <rect x="182" y="206" width="412" height="40" rx="20" class="track" />
+      <rect x="194" y="218" width="388" height="16" rx="8" class="track-inner" />
+      {wideWpc.map(x => <rect x={x} y="209" width="10" height="6" rx="1.5" class="pallet" />)}
+      {wideWpc.map(x => <rect x={x} y="237" width="10" height="6" rx="1.5" class="pallet" />)}
+      <path d="M382 209l5 3-5 3M388 209l5 3-5 3M398 237l-5 3 5 3M392 237l-5 3 5 3" class="flow-arrow" />
+      {wide.groups.map(g => (
+        <g data-topics={g.topics} class={g.cls + on(g.topics)}>
+          {g.shapes.map(s => s.t === 'rect' ? <rect {...s.a} /> : s.t === 'circle' ? <circle {...s.a} /> : <path {...s.a} />)}
+          {g.labels.map(l => <text x={l.x} y={l.y} class={l.cls}>{l.text}</text>)}
+        </g>
+      ))}
+      {wide.minis.map(m => <g data-topics={m.id} class={'mini' + on(m.id)}><circle cx={m.cx} cy={m.cy} r={m.r} /><text x={m.cx} y={m.cy + 3.5}>{m.n}</text></g>)}
+      <g data-topics="safety" class={'mini' + on('safety')}><circle cx="608" cy="104" r="9" /><text x="608" y="107.5">8</text></g>
+      <rect x="620" y="366" width="10" height="6" rx="1.5" class="pallet" /><path d="M636 369h14M646 366l4 3-4 3" class="flow-arrow" /><text x="658" y="372" class="label small start">WPC flow</text>
     </svg>
 
     <!-- Tall drawing (phones), oriented like the owner's sketch -->
-    <svg class="layout layout-tall" viewBox="0 30 380 566" role="img" aria-label={label}>
+    <svg class="layout layout-tall" viewBox="0 24 380 690" role="img" aria-label={label}>
       <defs><marker id="arw-v" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L8 4L0 8z" class="arrow-head" /></marker></defs>
-      <rect x="96" y="96" width="208" height="460" data-topics="safety" class={'guard' + on('safety')} />
-      <path d="M140 556v30a30 30 0 0 0 30-30M226 556v30a30 30 0 0 0 30-30" data-topics="safety" class={'door' + on('safety')} />
-      <g data-topics="safety" class={'mini' + on('safety')}><circle cx="304" cy="556" r="10" /><text x="304" y="559.5">8</text></g>
-      <rect x="170" y="110" width="54" height="432" rx="27" class="track" />
-      <rect x="184" y="124" width="26" height="404" rx="13" class="track-inner" />
-      {Array.from({ length: 10 }, (_, k) => <rect x="173" y={132 + k * 40} width="8" height="11" rx="2" class="pallet" />)}
-      {Array.from({ length: 10 }, (_, k) => <rect x="213" y={132 + k * 40} width="8" height="11" rx="2" class="pallet" />)}
-      <path d="M213 310l4 5 4-5M173 315l4-5 4 5" class="flow-arrow" />
-      {tall.map(s => {
-        const cy = s.y + s.h / 2;
-        return (
-          <>
-            {s.feeder && (s.feeder === 'tray'
-              ? <g data-topics="feeding" class={'ext' + on('feeding')}>
-                  <rect x={s.right ? 310 : 6} y={cy - 15} width="64" height="30" rx="4" class="box" />
-                  <text x={s.right ? 342 : 38} y={cy + 4} class="label small">Tray loader</text>
-                  <path d={s.right ? `M310 ${cy}H298` : `M70 ${cy}H100`} class="link" marker-end="url(#arw-v)" />
-                </g>
-              : <g data-topics="feeding" class={'ext' + on('feeding')}>
-                  <circle cx={s.right ? 330 : 60} cy={cy} r="11" class="box" />
-                  <path d={`M${(s.right ? 330 : 60) - 6} ${cy}a6 6 0 0 1 12 0`} class="thin" />
-                  <text x={s.right ? 330 : 60} y={cy + 25} class="label small">Bowl feeder</text>
-                  <path d={s.right ? `M319 ${cy}H298` : `M71 ${cy}H100`} class="link" marker-end="url(#arw-v)" />
-                </g>)}
-            <g data-topics={topicsOf(s)} class={'st' + on(topicsOf(s))}>
-              <rect x={s.x} y={s.y} width={s.w} height={s.h} rx="4" class="box" />
-              {s.reject && <text x={s.x + s.w / 2} y={cy + 4} class="label small">Reject</text>}
-              {minis(s, 8.5).map(m => <g data-topics={m.id} class={'mini' + on(m.id)}><circle cx={m.cx} cy={m.cy} r={m.r} /><text x={m.cx} y={m.cy + 3.5}>{m.n}</text></g>)}
-            </g>
-            {s.reject && <g data-topics="inspection qc" class={'ext' + on('inspection qc')}>
-              <path d={`M102 ${cy}H80`} class="link" marker-end="url(#arw-v)" />
-              <rect x="10" y={cy - 14} width="68" height="28" rx="4" class="box" /><text x="44" y={cy + 4} class="label small">Reject bin</text>
-            </g>}
-          </>
-        );
-      })}
-      <g data-topics="unloading" class={'ext' + on('unloading')}>
-        <path d="M102 140H90" class="link" marker-end="url(#arw-v)" />
-        <rect x="4" y="122" width="84" height="36" rx="4" class="box" /><text x="46" y="144" class="label small">Tray unloader</text>
-      </g>
-      <g data-topics="unloading" class={'mini' + on('unloading')}><circle cx="88" cy="122" r="10" /><text x="88" y="125.5">6</text></g>
-      <g data-topics="labeling" class={'ext' + on('labeling')}>
-        <path d="M46 158V170" class="link" marker-end="url(#arw-v)" />
-        <rect x="4" y="172" width="84" height="28" rx="4" class="box" /><text x="46" y="190" class="label small">Labeling</text>
-      </g>
-      <g data-topics="labeling" class={'mini' + on('labeling')}><circle cx="88" cy="172" r="10" /><text x="88" y="175.5">7</text></g>
-      <g data-topics="mes" class={'ext' + on('mes')}>
-        <rect x="140" y="36" width="120" height="40" rx="4" class="box" /><text x="200" y="54" class="label strong">MES</text><text x="200" y="67" class="label small">Data and traceability</text>
-        <path d="M200 76V96" class="link data-link" />
-      </g>
-      <g data-topics="mes" class={'mini' + on('mes')}><circle cx="260" cy="36" r="10" /><text x="260" y="39.5">9</text></g>
+      <rect x="68" y="140" width="244" height="494" data-topics="safety" class={'guard' + on('safety')} />
+      <path d="M108 634v26a26 26 0 0 0 26-26M246 634v26a26 26 0 0 0 26-26" data-topics="safety" class={'door' + on('safety')} />
+      <text x="190" y="684" class="label small">Interlocked access doors</text>
+      <rect x="160" y="150" width="60" height="470" rx="30" class="track" />
+      <rect x="172" y="162" width="36" height="446" rx="18" class="track-inner" />
+      {tallWpc.map(y => <rect x="163" y={y} width="6" height="10" rx="1.5" class="pallet" />)}
+      {tallWpc.map(y => <rect x="211" y={y} width="6" height="10" rx="1.5" class="pallet" />)}
+      <path d="M211 354l3 5 3-5M211 360l3 5 3-5M163 378l3-5 3 5M163 372l3-5 3 5" class="flow-arrow" />
+      {tall.groups.map(g => (
+        <g data-topics={g.topics} class={g.cls + on(g.topics)}>
+          {g.shapes.map(s => s.t === 'rect' ? <rect {...s.a} /> : s.t === 'circle' ? <circle {...s.a} /> : <path {...s.a} />)}
+          {g.labels.map(l => <text x={l.x} y={l.y} class={l.cls}>{l.text}</text>)}
+        </g>
+      ))}
+      {tall.minis.map(m => <g data-topics={m.id} class={'mini' + on(m.id)}><circle cx={m.cx} cy={m.cy} r={m.r} /><text x={m.cx} y={m.cy + 3.5}>{m.n}</text></g>)}
+      <g data-topics="safety" class={'mini' + on('safety')}><circle cx="312" cy="634" r="8.5" /><text x="312" y="637.5">8</text></g>
+      <rect x="148" y="696" width="10" height="6" rx="1.5" class="pallet" /><path d="M164 699h14M174 696l4 3-4 3" class="flow-arrow" /><text x="186" y="702" class="label small start">WPC flow</text>
     </svg>
     <figcaption class="layout-caption">Schematic, not to scale. Not a specific machine.</figcaption>
   </figure>
@@ -186,7 +212,7 @@ const label = 'Schematic top view of an automated assembly machine with a closed
   .explorer-figure { margin: 0; padding: 16px; border: 1px solid #D5DCE3; border-radius: var(--radius-panel); background: var(--color-white); }
   .layout { display: block; width: 100%; height: auto; overflow: visible; }
   .layout-wide { display: none; }
-  .layout-tall { max-width: 420px; margin-inline: auto; }
+  .layout-tall { max-width: 440px; margin-inline: auto; }
   .layout-caption { margin-top: 12px; font-size: .875rem; color: var(--color-steel); }
   .track { fill: var(--color-mist); stroke: var(--color-ink); stroke-width: 1.2; }
   .track-inner { fill: var(--color-white); stroke: #9AA5B1; stroke-width: 1; }
@@ -194,25 +220,44 @@ const label = 'Schematic top view of an automated assembly machine with a closed
   .flow-arrow { fill: none; stroke: var(--color-cobalt); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
   .box { fill: var(--color-white); stroke: var(--color-ink); stroke-width: 1.2; transition: fill .2s, stroke .2s; }
   .thin { fill: none; stroke: #9AA5B1; stroke-width: 1; }
+  .dot { fill: var(--color-steel); }
+  .pocket { fill: none; stroke: #9AA5B1; stroke-width: 1; }
+  .rail { fill: none; stroke: var(--color-steel); stroke-width: 1.3; transition: stroke .2s; }
+  .ic { fill: none; stroke: var(--color-ink); stroke-width: 1.2; stroke-linecap: round; stroke-linejoin: round; transition: stroke .2s; }
+  .ic.part { stroke: var(--color-steel); }
+  .ic.bars { stroke-width: 1.4; stroke-linecap: butt; }
+  .ic.check { stroke: var(--color-cobalt); stroke-width: 1.6; }
+  .cone { fill: none; stroke: var(--color-steel); stroke-width: 1; stroke-dasharray: 2 2; }
   .link { fill: none; stroke: var(--color-steel); stroke-width: 1.3; transition: stroke .2s; }
+  .data-link { stroke-dasharray: 4 3; }
   .arrow-head { fill: var(--color-steel); }
   .guard { fill: none; stroke: var(--color-ink); stroke-width: 2.4; transition: stroke .2s; }
   .door { fill: none; stroke: var(--color-steel); stroke-width: 1; stroke-dasharray: 3 2; transition: stroke .2s; }
   .label { font-size: 10.5px; fill: var(--color-ink); text-anchor: middle; }
   .label.small { font-size: 9.5px; }
   .label.strong { font-weight: 600; }
-  .data-link { stroke-dasharray: 4 3; }
+  .label.start { text-anchor: start; }
+  .sid { font-size: 9px; fill: var(--color-steel); font-variant-numeric: tabular-nums; letter-spacing: .03em; }
   .mini circle { fill: var(--color-white); stroke: var(--color-cobalt); stroke-width: 1.3; transition: fill .2s; }
   .mini text { font-size: 10px; font-weight: 600; fill: var(--color-cobalt); text-anchor: middle; transition: fill .2s; }
   .mini.is-active circle { fill: var(--color-cobalt); }
   .mini.is-active text { fill: var(--color-white); }
+  /* Selected topic: matching stations and equipment in blue, everything else faded. */
+  .layout .st, .layout .ext { transition: opacity .2s; }
+  .layout .st:not(.is-active), .layout .ext:not(.is-active) { opacity: .45; }
+  /* Unselected numbers: lighter colour on an opaque disc, so lines behind them stay hidden. */
+  .layout .mini:not(.is-active) circle { stroke: #A3B1E6; }
+  .layout .mini:not(.is-active) text { fill: #5F74C8; }
   .st.is-active .box, .ext.is-active .box { fill: var(--color-cobalt-tint); stroke: var(--color-cobalt); stroke-width: 2; }
-  .ext.is-active .link { stroke: var(--color-cobalt); }
+  .st.is-active .ic, .ext.is-active .ic { stroke: var(--color-cobalt-deep); }
+  .st.is-active .sid { fill: var(--color-cobalt-deep); }
+  .ext.is-active .link, .ext.is-active .rail { stroke: var(--color-cobalt); }
+  .ext.is-active .pocket, .ext.is-active .thin { stroke: var(--color-cobalt); }
   .guard.is-active { stroke: var(--color-cobalt); }
   .door.is-active { stroke: var(--color-cobalt); stroke-width: 1.4; }
-  .spot-chips { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
-  .spot-chip { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 14px 0 8px; border-radius: 999px; border: 1px solid #D5DCE3; background: var(--color-white); color: var(--color-ink); font: inherit; font-size: .9375rem; cursor: pointer; transition: background-color .2s, border-color .2s; }
-  .chip-num { width: 24px; height: 24px; border-radius: 999px; display: grid; place-items: center; border: 1.4px solid var(--color-cobalt); color: var(--color-cobalt); font-size: .75rem; font-weight: 600; }
+  .spot-chips { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  .spot-chip { width: 100%; height: 100%; display: flex; align-items: center; gap: 10px; min-height: 52px; padding: 8px 12px 8px 10px; border-radius: 12px; border: 1px solid #D5DCE3; background: var(--color-white); color: var(--color-ink); font: inherit; font-size: .9375rem; line-height: 1.25; text-align: left; cursor: pointer; transition: background-color .2s, border-color .2s; }
+  .chip-num { flex-shrink: 0; width: 24px; height: 24px; border-radius: 999px; display: grid; place-items: center; border: 1.4px solid var(--color-cobalt); color: var(--color-cobalt); font-size: .75rem; font-weight: 600; }
   .spot-chip:hover { border-color: var(--color-cobalt); }
   .spot-chip.is-active { background: var(--color-cobalt-tint); border-color: var(--color-cobalt); color: var(--color-cobalt-deep); }
   .spot-chip.is-active .chip-num { background: var(--color-cobalt); color: var(--color-white); }

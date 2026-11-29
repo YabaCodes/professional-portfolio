@@ -145,6 +145,9 @@ try {
     assert.equal(await page.locator('[data-explorer] svg.layout:visible g.st.is-active').count(),4,'every station that inspects, and the reject station, is highlighted');
     assert.equal(await page.locator('[data-explorer] svg.layout:visible g.st.is-active[data-topics~="assembly"]').count(),1,'one assembly station also inspects');
     assert.equal(await page.locator('[data-explorer] svg.layout:visible').count(),1,'one drawing per screen size');
+    assert.deepEqual(await page.locator('[data-explorer] svg.layout:visible .sid').allTextContents(),['S01','S02','S03','S04','S05','S06','S07','S08','S09','S10'],'stations S01 to S10 are labelled');
+    assert.equal(await page.locator('[data-explorer] svg.layout:visible g.ext[data-topics="feeding"]').count(),5,'five feeders: two tray loaders, three bowl feeders');
+    assert.equal(await page.locator('[data-explorer] svg.layout:visible .cone').count(),3,'three camera stations (S04, S07, S08)');
     await minTarget(page.locator('[data-explorer] button:visible, [data-explorer] .spot-steps a:visible'),'interactive control');
     assert.equal(await page.locator('.section-bar').isVisible(),mobile,'section bar only below 900px');
     if (mobile) assert.deepEqual(await page.locator('.section-bar a').evaluateAll(nodes=>nodes.map(n=>n.getAttribute('href'))),sectionIds.map(id=>base+'#'+id));
