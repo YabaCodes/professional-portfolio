@@ -126,3 +126,5 @@ PP-022 v1.5.7 deployed 2026-11-29 (run 46161065133).
 PP-023 bio 2026-11-29: v1.5.8. Acceptance: two-paragraph bio as approved; meta and og description start with the role; all CI checks pass. Owner merge, then manual redeploy.
 PP-023 v1.5.8 deployed 2026-11-29 (run 46164630789).
 PP-024 custom domain 2026-11-29: v1.6.0. Acceptance: build for https://yeabsramekdim.com/ at the root; canonical, og:url and og:image on the domain; all CI checks and the release precondition check pass; after owner DNS and Pages settings, the domain serves over HTTPS and the old project address redirects. Owner merge, then manual redeploy.
+PP-024 v1.6.0 deployed 2026-11-29 (run 46167337667); live at https://yeabsramekdim.com/.
+PP-025 schematic redraw 2026-11-29: v1.7.0. Acceptance: S01-S10 labels, five feeders and three camera stations in both drawings (checked automatically); highlighting and topic grid work at 320-1440 px; all CI checks pass. Owner merge, then manual redeploy.
