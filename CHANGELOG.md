@@ -1,6 +1,9 @@
 # Changelog
 
-## 1.8.0 — candidate
+## 1.8.1 — candidate
+- Opening a phase (by its heading or a process-flow box) now brings its heading to the top of the screen, just below the sticky bar, with the details ready to read. The tapped heading first holds still while the phase above closes, then scrolls up; visitor scrolling, touch or keys cancel the move. The phase offset no longer doubles the page's scroll padding (headings had landed about 160 px down the screen after a flow-box jump).
+
+## 1.8.0 — deployed 2026-11-29 (PR #38; run 46216436395)
 - More cohesive cards (owner's mockups, approved after a private preview):
   - Lifecycle flow: new original line icons for the eight phases (document, handshake, drafting compass, gear, sliders, clipboard, factory, package), in steel with no tinted tile; the card of the open phase gets a cobalt outline, icon and title and `aria-current="step"`, and follows the open phase.
   - Working Standards and Global Operations as two white cards. Working Standards: the owner's five standards as a ruled checklist. Global Operations: the owner's paragraph (PP-016) followed by the four countries with drawn flags (Taiwan, Germany, Switzerland, United States), name and role. Side by side from 1024 px, with the checklist rows sharing the taller card's height; stacked below.
