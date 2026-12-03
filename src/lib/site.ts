@@ -10,6 +10,7 @@ export const identity = {
 /** One-page résumé: navigation jumps to sections of the home page. */
 export const sections = [
   { id: 'process', label: 'How I Work' },
+  { id: 'leadership', label: 'Leadership' },
   { id: 'machine', label: 'Technologies' },
   { id: 'experience', label: 'Experience' },
   { id: 'skills', label: 'Skills' },

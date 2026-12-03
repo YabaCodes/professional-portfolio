@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import {mkdir,readFile,readdir,writeFile} from 'node:fs/promises';
 import path from 'node:path';
 import {resolveContact,resolveResume} from '../src/lib/publication-gates.ts';
-import {hero,atAGlance,process,phases,trackRecord,practice,skills,contact as contactCopy,machine} from '../src/lib/portfolio.ts';
+import {hero,atAGlance,process,phases,trackRecord,practice,leadership,skills,contact as contactCopy,machine} from '../src/lib/portfolio.ts';
 
 const root=path.resolve('dist');
 const routes=[''];
@@ -44,7 +44,7 @@ if(prelaunch){
 assert.doesNotMatch(page,/href="\/design-system\//,'Internal fixture link forbidden');
 
 // The approved copy renders exactly once, word for word.
-for(const words of [hero.titleLine,hero.headline,...hero.introduction,process.heading,...process.introduction,practice.standards.heading,...practice.standards.items,practice.operations.heading,...practice.operations.places.flatMap(p=>[p.name,p.role]),practice.operations.statement,contactCopy.heading,contactCopy.introduction])
+for(const words of [hero.titleLine,hero.headline,...hero.introduction,process.heading,...process.introduction,practice.standards.heading,...practice.standards.items,practice.operations.heading,...practice.operations.places.flatMap(p=>[p.name,p.role]),practice.operations.statement,leadership.heading,leadership.introduction,leadership.projects.heading,...leadership.projects.items,leadership.team.heading,leadership.team.introduction,...leadership.team.steps.flatMap(step=>[step.title,step.text]),leadership.team.aim,contactCopy.heading,contactCopy.introduction])
  assert.ok(text.includes(words.replace(/\s+/g,' ')),'Approved copy missing: '+words.slice(0,60));
 for(const item of [...atAGlance.machines,...atAGlance.facts])assert.ok(text.includes(item.label)&&text.includes(item.value)&&(!('detail' in item)||text.includes(item.detail)),'At-a-glance item missing: '+item.label);
 for(const t of [...trackRecord.completed,...trackRecord.inProgress])assert.ok(text.includes(t.item.replace(/\s+/g,' ')),'Track record item missing: '+t.item);
@@ -111,7 +111,7 @@ const blockers=[
  {id:'B04-QA',status:'manual-device-accessibility-performance-and-confidentiality-open'},
  {id:'B05-LAUNCH',status:prelaunch?'owner-release-authorization-required':'authorized-'+release.approvalReference}
 ];
-const report={milestone:'PP-027 / phase opens at the top',version:packageInfo.version,
+const report={milestone:'PP-028 / leadership section',version:packageInfo.version,
  mode:prelaunch?'prelaunch':'production-candidate',
  websiteDeployedByThisWorkflow:false,approvedRecords:counts,primaryRoutes:routes.length,deliveryPhases:phases.length,
  releaseEnabled:release.publicationEnabled,contactAssetState:'exact-LinkedIn-and-email-approved-for-public-repository',

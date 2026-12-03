@@ -7,7 +7,7 @@ import { Image } from 'astro:assets';
 import portrait from '../assets/portrait.jpg';
 import { yearsSince } from '../lib/portfolio';
 import Flag from '../components/practice/Flag.astro';
-import { hero, atAGlance, process, phases, trackRecord, practice, experienceHeading, experienceSubheading, skills, contact, machine, displayDate } from '../lib/portfolio';
+import { hero, atAGlance, process, phases, trackRecord, practice, leadership, experienceHeading, experienceSubheading, skills, contact, machine, displayDate } from '../lib/portfolio';
 import ProcessFlow from '../components/lifecycle/ProcessFlow.astro';
 import MachineExplorer from '../components/lifecycle/MachineExplorer.astro';
 import SectionBar from '../components/shell/SectionBar.astro';
@@ -118,6 +118,31 @@ const patents = (await getCollection('patents')).map(e => e.data);
               {trackRecord.inProgress.map(t => <li><span class="track-count">{t.count}</span><span>{t.item}</span></li>)}
             </ul>
           </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="leadership" class="section-block section-ruled" aria-labelledby="leadership-heading" data-reveal>
+    <div class="page-container">
+      <h2 id="leadership-heading">{leadership.heading}</h2>
+      <p class="secondary-text reading-width section-intro">{leadership.introduction}</p>
+      <div class="practice-grid lead-grid">
+        <div class="practice-card" data-lead="projects">
+          <span class="practice-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15.5" rx="2.2" /><path d="M8 3v4M16 3v4M4 10h16" /><path d="M8 14.5l1.8 1.8 3.4-3.6" /><path d="M15.5 15h1.5" /></svg></span>
+          <h3 class="practice-heading">{leadership.projects.heading}</h3>
+          <ul class="check-list">
+            {leadership.projects.items.map(item => <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7" /></svg><span>{item}</span></li>)}
+          </ul>
+        </div>
+        <div class="practice-card" data-lead="team">
+          <span class="practice-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="9" cy="8.5" r="3.2" /><path d="M3.5 19.5c.6-3.3 2.8-5.2 5.5-5.2s4.9 1.9 5.5 5.2" /><circle cx="16.6" cy="9.4" r="2.6" /><path d="M16 14.4c2.4-.2 4.1 1.5 4.6 4.6" /></svg></span>
+          <h3 class="practice-heading">{leadership.team.heading}</h3>
+          <p class="practice-text">{leadership.team.introduction}</p>
+          <ol class="lead-steps">
+            {leadership.team.steps.map((step, i) => <li><span class="lead-num" aria-hidden="true">{i + 1}</span><span><strong>{step.title}</strong><span class="lead-text">{step.text}</span></span></li>)}
+          </ol>
+          <p class="lead-aim">{leadership.team.aim}</p>
         </div>
       </div>
     </div>
@@ -379,6 +404,14 @@ const patents = (await getCollection('patents')).map(e => e.data);
   .place-name { display: block; color: var(--color-ink); font-weight: 500; }
   .place-role { display: block; font-size: .875rem; color: var(--color-steel); }
   @media (min-width: 480px) { .place-list { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  /* Leadership (PP-028): the same cards as the practice section, with a numbered decision ladder. */
+  .lead-grid { margin-top: 32px; }
+  .lead-steps { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 16px; }
+  .lead-steps li { display: grid; grid-template-columns: 28px 1fr; gap: 12px; }
+  .lead-num { width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; border: 1.5px solid var(--color-cobalt); color: var(--color-cobalt); font-size: .875rem; font-weight: 600; font-variant-numeric: tabular-nums; }
+  .lead-steps strong { display: block; color: var(--color-ink); font-weight: 600; }
+  .lead-text { display: block; color: var(--color-body); }
+  .lead-aim { margin-top: auto; padding-top: 16px; border-top: 1px solid var(--color-line); color: var(--color-ink); font-weight: 500; }
   @media (min-width: 768px) { .practice-card { padding: 32px; } }
   @media (min-width: 1024px) { .practice-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; } }
 
