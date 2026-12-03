@@ -239,7 +239,7 @@ export const leadership = {
   },
   team: {
     heading: 'How I Lead',
-    introduction: 'Clear priorities for my three engineers, with responsibilities delegated by technical expertise and workload.',
+    introduction: 'Clear priorities for my team, with responsibilities delegated by technical expertise and workload.',
     steps: [
       { title: 'Ownership by Default', text: 'Engineers own the decisions in their area of responsibility, once the risks and project implications are assessed.' },
       { title: 'Coaching Under Uncertainty', text: 'I challenge the technical reasoning and review the evidence with them, guiding them to an informed decision rather than handing over the solution.' },

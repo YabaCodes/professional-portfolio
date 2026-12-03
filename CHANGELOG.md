@@ -3,7 +3,7 @@
 ## 1.9.0 — candidate
 - New section "Leading Projects and People" after How I Work, with "Leadership" in the menus (owner's wording, approved after a private preview):
   - How I Run Projects: six areas of project-management scope (weekly planning; supplier meetings and vendor management; cross-functional coordination; progress, bottlenecks and risk escalation; executive presentations for management decisions; oversight of scope, schedule, quality and equipment performance). No budget authority is implied.
-  - How I Lead: priorities and delegation for a team of three engineers, a three-step decision rule (ownership by default, coaching under uncertainty, stepping in on significant impact) and its aim.
+  - How I Lead: priorities and delegation for the team, a three-step decision rule (ownership by default, coaching under uncertainty, stepping in on significant impact) and its aim.
   - An "In Practice" supplier-tracker example was previewed and deferred by the owner.
 - With seven sections, the desktop menu starts at 1024 px (was 900 px, where labels broke mid-word); below that, the menu button and section bar. Menu labels no longer wrap.
 
