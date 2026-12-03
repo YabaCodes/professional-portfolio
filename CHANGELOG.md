@@ -1,6 +1,9 @@
 # Changelog
 
-## 1.9.0 — candidate
+## 1.9.1 — candidate
+- The "Leading Projects and People" introduction runs to the content edge from 1024 px instead of stopping at reading width beside empty space (owner feedback, as for the Technologies introduction in PP-015); "I lead" stays on one line. A responsive check now covers both introductions.
+
+## 1.9.0 — deployed 2026-12-03 (PR #40; run 47044296824)
 - New section "Leading Projects and People" after How I Work, with "Leadership" in the menus (owner's wording, approved after a private preview):
   - How I Run Projects: six areas of project-management scope (weekly planning; supplier meetings and vendor management; cross-functional coordination; progress, bottlenecks and risk escalation; executive presentations for management decisions; oversight of scope, schedule, quality and equipment performance). No budget authority is implied.
   - How I Lead: priorities and delegation for the team, a three-step decision rule (ownership by default, coaching under uncertainty, stepping in on significant impact) and its aim.
