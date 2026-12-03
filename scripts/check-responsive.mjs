@@ -165,6 +165,11 @@ try {
     assert.equal(await page.locator('[data-lead="team"] .lead-steps li').count(),3,'three leadership steps');
     assert.equal(await page.locator('#leadership h3').count(),2,'card headings sit below the section heading');
     assert.equal(await page.locator('a[href$="#leadership"]').count()>=1,true,'menu links to the leadership section');
+    // From 1024 px, section introductions beside full-width content run to its edge (PP-015, PP-029).
+    if (width >= 1024) for (const id of ['machine','leadership']) {
+      const gap=await page.evaluate(sid=>{const s=document.getElementById(sid); const i=s.querySelector('.section-intro').getBoundingClientRect(); const c=s.querySelector('.page-container').getBoundingClientRect(); const cs=getComputedStyle(s.querySelector('.page-container')); return Math.round(c.right-parseFloat(cs.paddingRight)-i.right);},id);
+      assert.ok(gap<=1,`${id} introduction runs to the content edge at ${width}: ${gap}px short`);
+    }
     // Menu labels never break mid-word (seven sections; PP-028).
     const tallLinks=await page.evaluate(()=>[...document.querySelectorAll('.desktop-nav .nav-link')].filter(a=>a.offsetParent&&a.getBoundingClientRect().height>46).map(a=>a.textContent.trim()));
     assert.deepEqual(tallLinks,[],`desktop menu labels on one line at ${width}`);

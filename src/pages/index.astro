@@ -380,7 +380,7 @@ const patents = (await getCollection('patents')).map(e => e.data);
     .track { max-width: none; }
     .track-intro { max-width: none; }
     /* Panels use their full width: no early-wrapping text beside empty space. */
-    #machine .section-intro { max-width: none; }
+    #machine .section-intro, #leadership .section-intro { max-width: none; text-wrap: pretty; }
   }
 
   /* Practice */

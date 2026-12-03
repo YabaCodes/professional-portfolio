@@ -134,3 +134,5 @@ PP-026 v1.8.0 deployed 2026-11-29 (run 46216436395).
 PP-027 phase opens at the top 2026-11-29: v1.8.1. Acceptance: after opening a phase by its heading or a flow box, the heading sits 88 px from the top, clear of the sticky bar, at 320–1440 px (checked automatically); all CI checks pass. Owner merge, then manual redeploy.
 PP-027 v1.8.1 deployed 2026-11-29 (run 46226697533).
 PP-028 leadership section 2026-12-03: v1.9.0. Acceptance: section in the page order after How I Work with menu links; two cards with six project-management items and three leadership steps; owner's wording checked; desktop menu from 1024 px with no label breaking mid-word (checked at 320, 390, 768, 900, 1024 and 1440 px); all CI checks pass. Owner merge, then manual redeploy. Next: CV leadership block and CV download button (separate PR).
+PP-028 v1.9.0 deployed 2026-12-03 (run 47044296824).
+PP-029 leadership introduction width 2026-12-03: v1.9.1. Acceptance: from 1024 px the Technologies and Leadership introductions end within 1 px of the content edge (checked automatically); all CI checks pass. Owner merge, then manual redeploy.

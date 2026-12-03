@@ -225,7 +225,7 @@ export const trackRecord = {
 /** PP-028: project management and leadership, in the owner's words (Dec 2026); no budget authority implied. The supplier-tracker example is deferred by the owner. */
 export const leadership = {
   heading: 'Leading Projects and People',
-  introduction: 'Alongside the engineering, I manage my projects end to end, from weekly planning and supplier management to management decisions, and I lead a team of three engineers.',
+  introduction: 'Alongside the engineering, I manage my projects end to end, from weekly planning and supplier management to management decisions, and I\u00A0lead a team of three engineers.',
   projects: {
     heading: 'How I Run Projects',
     items: [
