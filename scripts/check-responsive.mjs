@@ -10,7 +10,7 @@ const release = JSON.parse(await readFile('config/release.json','utf8'));
 const production = release.publicationEnabled === true;
 const publication = JSON.parse(await readFile('config/public-facing.json','utf8'));
 const base = '/';
-const sectionIds = ['process','machine','experience','skills','publications','contact'];
+const sectionIds = ['process','leadership','machine','experience','skills','publications','contact'];
 const allowedHosts = ['doi.org','patents.google.com'];
 const types = {'.html':'text/html; charset=utf-8','.css':'text/css','.js':'text/javascript','.svg':'image/svg+xml','.woff2':'font/woff2','.woff':'font/woff'};
 const server = createServer(async (req,res) => {
@@ -37,7 +37,7 @@ try {
   browser = await chromium.launch({headless:true});
   await mkdir('test-results', {recursive:true});
   const origin = `http://127.0.0.1:${server.address().port}`;
-  for (const width of [320,390,768,1024,1440]) {
+  for (const width of [320,390,768,900,1024,1440]) {
     const context = await browser.newContext({viewport:{width,height:900}, reducedMotion:'reduce'});
     const page = await context.newPage();
     const errors = [];
@@ -74,7 +74,7 @@ try {
     assert.deepEqual(await scan(page),[]);
 
     // Navigation: desktop bar or mobile menu, both jumping to page sections.
-    const mobile = width < 900;
+    const mobile = width < 1024;
     const header = page.locator('header');
     const menu = header.locator('details.mobile-nav');
     const nav = mobile ? header.locator('.mobile-links') : header.getByRole('navigation',{name:'Primary navigation'});
@@ -155,10 +155,19 @@ try {
     const satTop=await page.locator('#phase-sat summary').evaluate(e=>e.getBoundingClientRect().top);
     assert.ok(Math.abs(satTop-headingTop)<=2,`flow box brings its phase heading to the top at ${width}: ${Math.round(satTop)}`);
     assert.deepEqual(await page.locator('[data-flow][aria-current="step"]').evaluateAll(n=>n.map(a=>a.dataset.flow)),['sat'],'the open phase is marked in the flow');
-    assert.equal(await page.locator('.practice-card').count(),2,'working standards and global operations side by side');
-    assert.equal(await page.locator('.check-list li').count(),5);
+    assert.equal(await page.locator('.practice-wrap .practice-card').count(),2,'working standards and global operations side by side');
+    assert.equal(await page.locator('.practice-wrap .check-list li').count(),5);
     assert.equal(await page.locator('.place-list li').count(),4);
     assert.equal(await page.locator('.place-list svg.flag').count(),4,'one flag per country');
+    // Leadership (PP-028): two cards, six project-management items, a three-step decision ladder and a menu link.
+    assert.equal(await page.locator('#leadership .practice-card').count(),2,'two leadership cards');
+    assert.equal(await page.locator('[data-lead="projects"] .check-list li').count(),6,'six project-management items');
+    assert.equal(await page.locator('[data-lead="team"] .lead-steps li').count(),3,'three leadership steps');
+    assert.equal(await page.locator('#leadership h3').count(),2,'card headings sit below the section heading');
+    assert.equal(await page.locator('a[href$="#leadership"]').count()>=1,true,'menu links to the leadership section');
+    // Menu labels never break mid-word (seven sections; PP-028).
+    const tallLinks=await page.evaluate(()=>[...document.querySelectorAll('.desktop-nav .nav-link')].filter(a=>a.offsetParent&&a.getBoundingClientRect().height>46).map(a=>a.textContent.trim()));
+    assert.deepEqual(tallLinks,[],`desktop menu labels on one line at ${width}`);
     assert.equal(await page.locator('#experience .role.is-current').count(),1,'one current role on the timeline');
     assert.equal(await page.locator('[data-spot-panel="feeding"]').isVisible(),true,'first layout topic shown by default');
     await page.locator('[data-explorer] .spot-chip[data-spot="inspection"]').click();
@@ -171,7 +180,7 @@ try {
     assert.equal(await page.locator('[data-explorer] svg.layout:visible g.ext[data-topics="feeding"]').count(),5,'five feeders: two tray loaders, three bowl feeders');
     assert.equal(await page.locator('[data-explorer] svg.layout:visible .cone').count(),3,'three camera stations (S04, S07, S08)');
     await minTarget(page.locator('[data-explorer] button:visible, [data-explorer] .spot-steps a:visible'),'interactive control');
-    assert.equal(await page.locator('.section-bar').isVisible(),mobile,'section bar only below 900px');
+    assert.equal(await page.locator('.section-bar').isVisible(),mobile,'section bar only below 1024px');
     if (mobile) assert.deepEqual(await page.locator('.section-bar a').evaluateAll(nodes=>nodes.map(n=>n.getAttribute('href'))),sectionIds.map(id=>base+'#'+id));
     assert.deepEqual(await scan(page),[]);
     await page.evaluate(()=>window.scrollTo(0,0));

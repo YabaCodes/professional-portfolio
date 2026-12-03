@@ -222,6 +222,33 @@ export const trackRecord = {
 } as const;
 
 /** PP-026: Working Standards as a list in the owner's wording; Global Operations keeps his paragraph (PP-016) with the countries shown as flags. */
+/** PP-028: project management and leadership, in the owner's words (Dec 2026); no budget authority implied. The supplier-tracker example is deferred by the owner. */
+export const leadership = {
+  heading: 'Leading Projects and People',
+  introduction: 'Alongside the engineering, I manage my projects end to end, from weekly planning and supplier management to management decisions, and I lead a team of three engineers.',
+  projects: {
+    heading: 'How I Run Projects',
+    items: [
+      'Structured weekly planning across technical deliverables, milestones, resources and risk mitigation',
+      'Supplier meetings and vendor management',
+      'Coordination of cross-functional stakeholders and internal communication',
+      'Progress monitoring, resolution of technical and operational bottlenecks, and escalation of critical risks',
+      'Executive presentations that support management decisions',
+      'Oversight of scope, schedule, quality and equipment performance',
+    ],
+  },
+  team: {
+    heading: 'How I Lead',
+    introduction: 'Clear priorities for my three engineers, with responsibilities delegated by technical expertise and workload.',
+    steps: [
+      { title: 'Ownership by Default', text: 'Engineers own the decisions in their area of responsibility, once the risks and project implications are assessed.' },
+      { title: 'Coaching Under Uncertainty', text: 'I challenge the technical reasoning and review the evidence with them, guiding them to an informed decision rather than handing over the solution.' },
+      { title: 'Stepping In on Significant Impact', text: 'When a decision significantly affects product quality, regulatory compliance, equipment performance, cost or schedule, I intervene and ensure cross-functional alignment and approval.' },
+    ],
+    aim: 'The aim: independent engineering judgment in the team, with technical accountability and effective project governance.',
+  },
+} as const;
+
 export const practice = {
   standards: {
     heading: 'Working Standards',
