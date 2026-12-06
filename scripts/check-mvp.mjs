@@ -25,10 +25,10 @@ const approvedResume=resolveResume(publicFacing.resume);
  assert.deepEqual(publicFacing,{
   contact:{status:'approved',label:'Connect on LinkedIn',href:'https://www.linkedin.com/in/yabam',approvalReference:'PP-007B-LINKEDIN-001'},
   email:{status:'approved',label:'Connect by Email',href:'mailto:yeabcb@gmail.com',approvalReference:'PP-008-EMAIL-001'},
-  resume:{status:'pending',label:null,assetPath:null,approvalReference:null}
- },'Only the separately approved LinkedIn and email destinations; résumé pending (launch without résumé approved under PP-010-001)');
+  resume:{status: 'approved', label: 'Download CV (PDF)', assetPath: '/Yeabsra-Mekdim-CV.pdf', approvalReference: 'Owner-approved CV preview, 2026-12-07'}
+ },'Only the separately approved LinkedIn and email destinations; approved CV download');
  assert.ok(approvedContact&&approvedEmail,'Approved LinkedIn and email required');
- assert.equal(approvedResume,null);
+ assert.ok(approvedResume);
 }
 
 const page=await html('');
@@ -107,7 +107,7 @@ if(prelaunch)assert.match(robots,/Disallow:\s*\//);
 else {assert.match(robots,/Allow:\s*\//);assert.doesNotMatch(robots,/Disallow:\s*\//)}
 const blockers=[
  {id:'B01-CONTACT',status:'exact-LinkedIn-and-email-approved-for-public-repository'},
- {id:'B02-RESUME',status:prelaunch?'pending-exact-pdf':'not-published-launch-without-resume-approved'},
+ {id:'B02-RESUME',status:'approved-exact-pdf'},
  {id:'B03-SPECIMEN',status:prelaunch?'production-filter-prepared':'excluded-from-artifact'},
  {id:'B04-QA',status:'manual-device-accessibility-performance-and-confidentiality-open'},
  {id:'B05-LAUNCH',status:prelaunch?'owner-release-authorization-required':'authorized-'+release.approvalReference}
@@ -116,7 +116,7 @@ const report={milestone:'Swiss Precision portfolio',version:packageInfo.version,
  mode:prelaunch?'prelaunch':'production-candidate',
  websiteDeployedByThisWorkflow:false,approvedRecords:counts,primaryRoutes:routes.length,deliveryPhases:phases.length,
  releaseEnabled:release.publicationEnabled,contactAssetState:'exact-LinkedIn-and-email-approved-for-public-repository',
- resumeAssetState:'pending-not-published',
+ resumeAssetState:'approved-pdf',
  automatedContentAndPrivacyChecksPassed:true,
  manualAccessibilityCertified:false,fieldCoreWebVitalsVerified:false,
  launchReady:false,blockingRequirements:blockers};

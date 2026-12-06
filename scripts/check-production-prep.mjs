@@ -13,8 +13,8 @@ else assert.deepEqual(release,{publicationEnabled:true,approvalReference:'PP-010
  assert.deepEqual(facing,{
   contact:{status:'approved',label:'Connect on LinkedIn',href:'https://www.linkedin.com/in/yabam',approvalReference:'PP-007B-LINKEDIN-001'},
   email:{status:'approved',label:'Connect by Email',href:'mailto:yeabcb@gmail.com',approvalReference:'PP-008-EMAIL-001'},
-  resume:{status:'pending',label:null,assetPath:null,approvalReference:null}
- },'Only the approved LinkedIn and email destinations; résumé not published');
+  resume:{status: 'approved', label: 'Download CV (PDF)', assetPath: '/Yeabsra-Mekdim-CV.pdf', approvalReference: 'Owner-approved CV preview, 2026-12-07'}
+ },'Only the approved LinkedIn and email destinations; approved CV download');
 }
 async function collect(dir){
  const entries=[];
@@ -31,7 +31,7 @@ const contentPages=pages.filter(p=>p!=='design-system/index.html');
 assert.deepEqual(contentPages,['index.html'],'Expected the single approved one-page résumé');
 assert.ok(prelaunch?pages.includes('design-system/index.html'):!pages.includes('design-system/index.html'),
  'Design specimen must exist only in the prelaunch QA artifact');
-assert.ok(!assets.some(file=>/\.(?:pdf|docx|xlsx|csv|key|pem)$/i.test(file)) || !prelaunch,
+assert.ok(!assets.filter(file=>file!==facing.resume.assetPath.slice(1)).some(file=>/\.(?:pdf|docx|xlsx|csv|key|pem)$/i.test(file)) || !prelaunch,
  'Unapproved document or data assets must not be included in prelaunch output');
 const expectedBase='https://yeabsramekdim.com/';
 function tag(html,tagName,attrName,attrValue) {

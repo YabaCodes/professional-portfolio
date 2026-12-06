@@ -37,6 +37,6 @@ test('release manifest is the owner-approved published state; contact items unch
  assert.deepEqual(JSON.parse(publicFacing),{
   contact:{status:'approved',label:'Connect on LinkedIn',href:'https://www.linkedin.com/in/yabam',approvalReference:'PP-007B-LINKEDIN-001'},
   email:{status:'approved',label:'Connect by Email',href:'mailto:yeabcb@gmail.com',approvalReference:'PP-008-EMAIL-001'},
-  resume:{status:'pending',label:null,assetPath:null,approvalReference:null}
+  resume:{status: 'approved', label: 'Download CV (PDF)', assetPath: '/Yeabsra-Mekdim-CV.pdf', approvalReference: 'Owner-approved CV preview, 2026-12-07'}
  });
 });

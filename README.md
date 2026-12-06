@@ -29,6 +29,6 @@ npm run dev
 
 Run the static output and browser checks after a build. Install Chromium for the browser checks with `npx playwright install chromium`. CI runs the full suite. Local browser timings are lab measurements.
 
-The production build excludes the internal design specimen. The public contact options are LinkedIn and email. The résumé PDF is pending separate approval.
+The production build excludes the internal design specimen. The public contact options are LinkedIn and email. The profile links to the approved two-page CV.
 
 See [AGENTS.md](AGENTS.md) and the [content governance rules](docs/CONTENT_GOVERNANCE.md) before contributing.

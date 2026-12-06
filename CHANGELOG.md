@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added the approved two-page PDF CV beside “View experience”.
+
 - Implemented the approved Swiss Precision portfolio with local IBM Plex Sans, a persistent five-link navigation bar, and light and dark themes.
 - Placed Track Record first after the profile. Added compact sticky lifecycle navigation, a collapsible phase detail view, and an interactive machine example immediately before Contact.
 - Grouped working standards and global operations under the experience timeline. Added direct LinkedIn and email actions at the top and bottom.

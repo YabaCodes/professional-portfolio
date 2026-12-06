@@ -12,9 +12,9 @@
     "approvalReference": "PP-008-EMAIL-001"
   },
   "resume": {
-    "status": "pending",
-    "label": null,
-    "assetPath": null,
-    "approvalReference": null
+    "status": "approved",
+    "label": "Download CV (PDF)",
+    "assetPath": "/Yeabsra-Mekdim-CV.pdf",
+    "approvalReference": "Owner-approved CV preview, 2026-12-07"
   }
 }
