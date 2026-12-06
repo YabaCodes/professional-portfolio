@@ -1,7 +1,7 @@
 ---
 import portrait from '../../assets/profile.webp';
 import {yearsSince, atAGlance, equipmentProjectTotals as totals, trackRecord} from '../../lib/portfolio';
-import { approvedContact, approvedEmail } from '../../lib/publication';
+import { approvedContact, approvedEmail, approvedResume } from '../../lib/publication';
 ---
 <section id="profile" class="relative px-5 sm:px-8 py-10">
               <div class="absolute inset-0 p-grid-bg pointer-events-none" style="-webkit-mask-image:radial-gradient(115% 100% at 100% 0%, #000 18%, transparent 72%);mask-image:radial-gradient(115% 100% at 100% 0%, #000 18%, transparent 72%);"></div>
@@ -35,6 +35,7 @@ import { approvedContact, approvedEmail } from '../../lib/publication';
                       <span>View experience</span>
                       <span class="btn-arrow" aria-hidden="true">→</span>
                     </a>
+                    {approvedResume && <a href={approvedResume.assetPath} download class="cv-download rounded-full border px-5 py-2.5 text-xs sm:text-sm font-semibold">{approvedResume.label}</a>}
                     {approvedContact && <a href={approvedContact.href} data-approved-contact-link target="_blank" rel="noreferrer" class="p-icon-btn" aria-label="Connect on LinkedIn" title="Connect on LinkedIn">
                       <svg width="19" height="19" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 3h18v18H3z"/><path fill="#fff" d="M6 9h2.5v9H6zm1.25-4a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3zM10 9h2.4v1.2C13 9.3 14 8.8 15.3 8.8c2.6 0 3.3 1.7 3.3 4V18H16v-4.6c0-1.2-.1-2.2-1.6-2.2-1.4 0-1.8 1-1.8 2.2V18H10z"/></svg>
                     </a>}
@@ -112,3 +113,8 @@ import { approvedContact, approvedEmail } from '../../lib/publication';
                 </div>
               </div>
             </section>
+
+<style>
+  .cv-download { color: var(--p-accent); border-color: var(--p-border-strong); }
+  .cv-download:hover { background: var(--p-accent-tint); }
+</style>

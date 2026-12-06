@@ -25,7 +25,7 @@ test('approval schema fails closed on missing approval, dangerous URLs and non-P
  assert.deepEqual(resolveResume({...approved,assetPath:'/synthetic.pdf'}),{label:'Synthetic contact',assetPath:'/synthetic.pdf'});
 });
 
-test('exact LinkedIn link and email address are authorized public contact items; résumé remains unapproved',async()=>{
+test('exact LinkedIn link and email address are authorized public contact items; approved CV resolves to the exact PDF',async()=>{
  const {readFile}=await import('node:fs/promises');
  const config=JSON.parse(await readFile(new URL('../config/public-facing.json',import.meta.url),'utf8'));
  assert.deepEqual(config.contact,{
@@ -43,6 +43,6 @@ test('exact LinkedIn link and email address are authorized public contact items;
  });
  assert.deepEqual(resolveContact(config.email),{label:'Connect by Email',href:'mailto:yeabcb@gmail.com'});
  assert.deepEqual(Object.keys(config),['contact','email','resume'],'No other public contact item may be added without approval');
- assert.deepEqual(config.resume,{status:'pending',label:null,assetPath:null,approvalReference:null});
- assert.equal(resolveResume(config.resume),null);
+ assert.deepEqual(config.resume,{status: 'approved', label: 'Download CV (PDF)', assetPath: '/Yeabsra-Mekdim-CV.pdf', approvalReference: 'Owner-approved CV preview, 2026-12-07'});
+ assert.equal(resolveResume(config.resume).assetPath,config.resume.assetPath);
 });
