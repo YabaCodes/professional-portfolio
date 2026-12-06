@@ -11,7 +11,7 @@ export const identity = {
 export const sections = [
   { id: 'process', label: 'How I Work' },
   { id: 'leadership', label: 'Leadership' },
-  { id: 'machine', label: 'Technologies' },
+  { id: 'machine', label: 'Machine Schematic' },
   { id: 'experience', label: 'Experience' },
   { id: 'skills', label: 'Skills' },
   { id: 'publications', label: 'Publications' },

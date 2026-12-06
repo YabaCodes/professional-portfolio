@@ -1,10 +1,20 @@
 # Product specification
 
+## Current portfolio
+
+The home page follows Profile, Track Record, Equipment Development Lifecycle, Leadership, Experience (including Working Standards and Global Operations), Skills, Education and Publications, Typical Assembly Machine, and Contact. The sticky header links to the first five.
+
+
 ## Purpose
 A premium public professional portfolio that complements a résumé and LinkedIn profile, demonstrates engineering capability through evidence, supports cross-industry career opportunities and evolves independently of any employer.
 
-## Current scope (PP-009, 2026-11-27)
-One-page résumé in the Cleanroom look. Title line: Senior Process Development Engineer (Team Lead) · SHL Medical · Taiwan. Headline: From Concept to Mass Production (PP-014). PP-015: Assembly Automation Technologies section (nine topics including MES integration); glance box with years of experience, 12 completed projects and CapEx up to USD 10M. Sections: hero with at-a-glance figures; Manufacturing Equipment Development Lifecycle (owner-written, PP-011: Requirements Engineering; Supplier Technical Alignment; Engineering Design Assurance; Equipment Development & Commissioning; Process Integration & Characterization; Factory Acceptance Testing; Site Acceptance Testing; Manufacturing Transfer & Production) with a track record; throughout every project, including international work; experience (three roles); skills; education and certifications; publications and patent; contact (LinkedIn, email). No case studies, project examples, competency pages, articles or lab tools. Exact wording: src/lib/portfolio.ts. Earlier sections below are history and are superseded where they conflict.
+## Current scope
+
+The one-page résumé uses the Cleanroom design. The hero introduces Yeabsra Mekdim’s medical-device equipment work and links to the Experience timeline. The summary card shows years of experience, project totals, equipment scale, and supporting credentials. The full bio follows the timeline.
+
+How I Work puts the Track Record before the eight lifecycle phases. Leadership describes project and team responsibilities. The Machine Schematic covers nine assembly automation topics, including MES integration. Its topic descriptions are readable without JavaScript. Working Standards and Global Operations sit alongside the résumé sections for experience, skills, education, certifications, publications, and the patent. Contact uses the approved LinkedIn and email links.
+
+Public wording lives in `src/lib/portfolio.ts` and the approved content records under `src/content/`. The earlier sections below describe the project’s history.
 
 ## Approved identity (PP-001)
 Name: Yeabsra Mekdim. Positioning: Engineering & Technical Program Leadership.

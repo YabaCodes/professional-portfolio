@@ -18,3 +18,13 @@ for (const [fg, bg, min] of pairs) {
   console.log(`${fg}/${bg}: ${ratio.toFixed(2)}:1 PASS`);
 }
 console.log('Approved Cleanroom palette and contrast checks passed.');
+
+const swiss = await readFile(new URL('../src/styles/swiss.css', import.meta.url), 'utf8');
+for (const selector of ['.theme-swiss', 'html[data-dark] .theme-swiss']) {
+ const block = swiss.slice(swiss.indexOf(selector+' {') >= 0 ? swiss.indexOf(selector+' {') : swiss.indexOf(selector+'{')).split('}')[0];
+ const colors = Object.fromEntries([...block.matchAll(/--p-([\w-]+):\s*(#[a-f\d]{6});?/gi)].map(([,name,value]) => [name,value]));
+ for (const name of ['ink','body','muted','accent']) {
+  const [high,low] = [colors[name],colors.bg].map(luminance).sort((a,b) => b-a);
+  assert.ok((high+.05)/(low+.05) >= 4.5, selector+' '+name+' contrast');
+ }
+}
