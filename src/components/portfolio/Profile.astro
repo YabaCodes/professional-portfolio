@@ -1,0 +1,114 @@
+---
+import portrait from '../../assets/profile.webp';
+import {yearsSince, atAGlance, equipmentProjectTotals as totals, trackRecord} from '../../lib/portfolio';
+import { approvedContact, approvedEmail } from '../../lib/publication';
+---
+<section id="profile" class="relative px-5 sm:px-8 py-10">
+              <div class="absolute inset-0 p-grid-bg pointer-events-none" style="-webkit-mask-image:radial-gradient(115% 100% at 100% 0%, #000 18%, transparent 72%);mask-image:radial-gradient(115% 100% at 100% 0%, #000 18%, transparent 72%);"></div>
+              <div class="relative grid lg:grid-cols-[1.42fr_1fr] gap-8 items-center">
+                <div class="space-y-4 min-w-0">
+
+                  <div class="flex items-center gap-3.5">
+                    <img src={portrait.src} width="192" height="192" alt="Portrait of Yeabsra Mekdim" class="w-24 h-24 sm:w-28 sm:h-28 rounded-2xl object-cover shrink-0 border" style="border-color:var(--p-border-strong)"/>
+                    <div class="min-w-0">
+                      <p class="text-xl sm:text-2xl font-semibold tracking-tight leading-tight" style="color:var(--p-ink)">Yeabsra Mekdim</p>
+                      <p class="text-xs sm:text-sm mt-1 leading-snug" style="color:var(--p-muted)">
+                        <span class="font-medium block" style="color:var(--p-body)">Senior Process Development Engineer (Team Lead)</span>
+                        <span>SHL Medical · Taiwan</span>
+                      </p>
+                    </div>
+                  </div>
+
+
+                  <h1 class="text-3xl sm:text-4xl font-semibold tracking-tight leading-[1.08]" style="color:var(--p-ink);font-family:var(--p-font-display)">
+                    Medical-Device Assembly Equipment, <span class="block mt-0.5" style="color:var(--p-accent)">from Concept to Production.</span>
+                  </h1>
+
+
+                  <p class="text-xs sm:text-sm leading-relaxed max-w-[54ch]" style="color:var(--p-body)">
+                    I lead multidisciplinary engineering programs across the full equipment development lifecycle, from requirements engineering and supplier technical alignment through process integration and equipment qualification to mass production.
+                  </p>
+
+
+                  <div class="flex flex-wrap items-center gap-2.5 pt-1">
+                    <a href="#experience" class="p-btn-primary px-5 py-2.5 text-xs sm:text-sm">
+                      <span>View experience</span>
+                      <span class="btn-arrow" aria-hidden="true">→</span>
+                    </a>
+                    {approvedContact && <a href={approvedContact.href} data-approved-contact-link target="_blank" rel="noreferrer" class="p-icon-btn" aria-label="Connect on LinkedIn" title="Connect on LinkedIn">
+                      <svg width="19" height="19" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 3h18v18H3z"/><path fill="#fff" d="M6 9h2.5v9H6zm1.25-4a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3zM10 9h2.4v1.2C13 9.3 14 8.8 15.3 8.8c2.6 0 3.3 1.7 3.3 4V18H16v-4.6c0-1.2-.1-2.2-1.6-2.2-1.4 0-1.8 1-1.8 2.2V18H10z"/></svg>
+                    </a>}
+                    {approvedEmail && <a href={approvedEmail.href} data-approved-email-link class="p-icon-btn" aria-label="Email me" title="Email me">
+                      <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></svg>
+                    </a>}
+                  </div>
+                </div>
+
+
+                <div class="p-card swiss-mark p-5 space-y-4">
+                  <div class="pb-3.5 border-b" style="border-color:var(--p-border)">
+                    <p class="p-mono text-xl font-semibold tracking-tight" style="color:var(--p-ink)">{yearsSince(atAGlance.experience.since)}+ years</p>
+                    <p class="text-xs mt-0.5" style="color:var(--p-muted)">Medical Device Assembly Equipment Development</p>
+                  </div>
+                  <div class="grid grid-cols-2 gap-3.5">
+                    <div>
+                      <p class="p-mono text-3xl font-semibold leading-none" style="color:var(--p-accent)">{totals.completed}</p>
+                      <p class="text-xs font-semibold mt-1.5" style="color:var(--p-ink)">Projects Completed</p>
+                      <p class="text-xs mt-0.5 leading-snug" style="color:var(--p-muted)">{totals.automatedCompleted} automated assembly machines, {totals.manualCompleted} manual fixtures</p>
+                    </div>
+                    <div>
+                      <p class="p-mono text-3xl font-semibold leading-none" style="color:var(--p-accent)">{totals.ongoing}</p>
+                      <p class="text-xs font-semibold mt-1.5" style="color:var(--p-ink)">Projects Ongoing</p>
+                      <p class="text-xs mt-0.5 leading-snug" style="color:var(--p-muted)">Automated assembly machines</p>
+                    </div>
+                  </div>
+                  <div class="pt-3.5 border-t grid grid-cols-2 gap-3" style="border-color:var(--p-border)">
+                    <div class="col-span-2">
+                      <p class="p-mono text-base font-semibold" style="color:var(--p-ink)">Up to USD 10M</p>
+                      <p class="text-xs" style="color:var(--p-muted)">CapEx per Fully Automated Machine</p>
+                    </div>
+                    <div class="col-span-2">
+                      <p class="p-mono text-base font-semibold" style="color:var(--p-ink)">4 countries</p>
+                      <p class="text-xs" style="color:var(--p-muted)">Taiwan · Germany · Switzerland · US</p>
+                    </div>
+                    <div>
+                      <p class="p-mono text-base font-semibold" style="color:var(--p-ink)">PMP®</p>
+                      <p class="text-xs" style="color:var(--p-muted)">Project Management</p>
+                    </div>
+                    <div>
+                      <p class="p-mono text-base font-semibold" style="color:var(--p-ink)">1</p>
+                      <p class="text-xs" style="color:var(--p-muted)">Granted US Patent</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+
+            <section id="track-record" class="px-5 sm:px-8 py-8 border-t" style="border-color:var(--p-border);background:var(--p-surface-subtle)">
+              <div class="flex items-baseline justify-between gap-2">
+                <div>
+                  <h2 class="text-lg sm:text-xl font-semibold tracking-tight mt-0.5" style="color:var(--p-ink)">Track Record</h2>
+                </div>
+              </div>
+              <p class="text-xs sm:text-sm mt-2 leading-relaxed" style="color:var(--p-body)">
+                {trackRecord.introduction}
+              </p>
+              <div class="grid md:grid-cols-2 gap-4 mt-4">
+                <div class="p-card p-4">
+                  <h3 class="font-semibold" style="color:var(--p-accent)">Completed ({totals.completed})</h3>
+                  <ul class="mt-2.5 space-y-2 text-xs" style="color:var(--p-body)">
+                    {trackRecord.completed.map(row => <li class="flex items-baseline gap-2.5"><span class="p-mono text-sm font-semibold w-5 shrink-0" style="color:var(--p-accent)">{row.count}</span><span>{row.item}</span></li>)}
+                  </ul>
+                </div>
+                <div class="p-card p-4">
+                  <h3 class="font-semibold flex items-center gap-2" style="color:var(--p-accent)">
+                    <span>Ongoing ({totals.ongoing})</span>
+                    <span class="w-1.5 h-1.5 rounded-full inline-block" style="background:var(--p-dot-accent)"></span>
+                  </h3>
+                  <ul class="mt-2.5 space-y-2 text-xs" style="color:var(--p-body)">
+                    {trackRecord.inProgress.map(row => <li class="flex items-baseline gap-2.5"><span class="p-mono text-sm font-semibold w-5 shrink-0" style="color:var(--p-accent)">{row.count}</span><span>{row.item}</span></li>)}
+                  </ul>
+                </div>
+              </div>
+            </section>

@@ -9,6 +9,7 @@ export const hero = {
   name: 'Yeabsra Mekdim',
   titleLine: 'Senior Process Development Engineer (Team\u00A0Lead) · SHL Medical · Taiwan',
   headline: 'From Concept to Mass Production',
+  summary: 'I lead multidisciplinary engineering programs for medical-device assembly equipment, from requirements through qualification and mass production.',
   /** Owner-approved bio (PP-023), two paragraphs. */
   introduction: [
     'I lead multidisciplinary engineering programs across the full equipment development lifecycle, from requirements engineering and supplier technical alignment through process integration and equipment qualification to mass production.',
@@ -25,10 +26,6 @@ export function yearsSince(start: string, at: Date = new Date()): number {
 export const atAGlance = {
   /** Years are counted from the first role (Project Engineer, February 2022) at build time and rounded down. */
   experience: { since: '2022-02', label: 'Medical Device Assembly Equipment Development' },
-  machines: [
-    { value: '12', label: 'Equipment Projects Completed', detail: '4 automated assembly machines, 8 manual assembly fixtures' },
-    { value: '3', label: 'Equipment Projects Ongoing', detail: 'Automated assembly machines' },
-  ],
   scale: { value: 'Up to USD 10M', label: 'CapEx per Fully Automated Machine' },
   facts: [
     { value: '4 countries', label: 'Based in Taiwan; machine testing and installation in Germany, Switzerland and the US', wide: true },
@@ -52,7 +49,7 @@ export const process = {
  */
 export const phases = [
   {
-    id: 'urs', title: 'Requirements Engineering',
+    id: 'urs', short: "Requirements", title: "User Requirements Specification",
     tags: ['URS', 'Process requirements', 'Risk-based specifications'],
     lead: 'Translation of product, process and risk-based requirements into comprehensive equipment engineering specifications.',
     responsibilities: [
@@ -64,7 +61,7 @@ export const phases = [
     deliverables: 'User Requirements Specification (URS), functional and technical requirements, risk-based process control requirements and equipment acceptance criteria.',
   },
   {
-    id: 'srm', title: 'Supplier Technical Alignment',
+    id: 'srm', short: "Supplier", title: "Supplier Response Matrix",
     tags: ['Feasibility', 'Technical baseline', 'Project governance'],
     lead: 'Establishment of an agreed technical baseline and supplier execution framework.',
     responsibilities: [
@@ -77,7 +74,7 @@ export const phases = [
     deliverables: 'Approved supplier response matrix, agreed technical scope, project kickoff and recurring supplier project governance.',
   },
   {
-    id: 'design', title: 'Engineering Design Assurance',
+    id: 'design', short: "Design", title: "Design Review",
     tags: ['Design reviews', 'Traceability', 'Approval'],
     lead: 'Verification of equipment design compliance against functional, technical and process requirements.',
     responsibilities: [
@@ -90,7 +87,7 @@ export const phases = [
     deliverables: 'Engineering design review records, requirements traceability, technical issue resolution and equipment design approval.',
   },
   {
-    id: 'build', title: 'Equipment Development & Commissioning',
+    id: 'build', short: "Development", title: "Machine Development",
     tags: ['Supplier oversight', 'Risk mitigation', 'Readiness'],
     lead: 'Technical oversight of equipment development, commissioning and supplier readiness.',
     responsibilities: [
@@ -103,7 +100,7 @@ export const phases = [
     deliverables: 'Supplier progress assessments, technical risk assessments, mitigation actions and equipment readiness evaluations.',
   },
   {
-    id: 'pi', title: 'Process Integration & Characterization',
+    id: 'pi', short: "Integration", title: "Process Integration",
     tags: ['Process boundaries', 'Robustness', 'Optimization'],
     lead: 'Experimental evaluation and optimization of equipment functionality, process robustness and operating boundaries.',
     responsibilities: [
@@ -117,7 +114,7 @@ export const phases = [
     deliverables: 'Process integration protocols and test results, process characterization, critical process parameter identification, failure-mode assessments and engineering improvement actions.',
   },
   {
-    id: 'fat', title: 'Factory Acceptance Testing',
+    id: 'fat', short: "FAT", title: "Factory Acceptance Testing",
     tags: ['Requirements verification', 'FAT'],
     lead: 'Formal verification of equipment compliance, functionality and performance prior to shipment.',
     responsibilities: [
@@ -130,7 +127,7 @@ export const phases = [
     deliverables: 'FAT protocol, executed qualification test records, requirements verification evidence and technical nonconformity resolution.',
   },
   {
-    id: 'sat', title: 'Site Acceptance Testing',
+    id: 'sat', short: "SAT", title: "Site Acceptance Testing",
     tags: ['Site integration', 'SAT', 'Validation readiness'],
     lead: 'Verification of equipment functionality and performance within the intended manufacturing environment.',
     responsibilities: [
@@ -143,7 +140,7 @@ export const phases = [
     deliverables: 'SAT protocol, executed qualification test records, site-specific verification evidence and equipment readiness assessment.',
   },
   {
-    id: 'validation', title: 'Manufacturing Transfer & Production',
+    id: 'validation', short: "Production", title: "Process Validation and Mass Production",
     tags: ['Validation support', 'Knowledge transfer', 'Ramp-up'],
     lead: 'Transition of qualified manufacturing equipment into validated and sustainable production operations.',
     responsibilities: [
@@ -174,7 +171,7 @@ export type PhaseId = keyof typeof phaseShort;
  */
 export const machine = {
   heading: 'Assembly Automation Technologies',
-  introduction: 'An interactive schematic of a typical automated assembly machine with a closed-loop transfer system, illustrating the key automation technologies within my scope of engineering specification and verification. Select a numbered element to explore its functionality and my associated technical responsibilities.',
+  introduction: 'An interactive schematic of a typical automated assembly machine with a closed-loop transfer system, illustrating the key automation technologies within my scope of engineering specification and verification. Each numbered topic explains its function and my technical responsibilities.',
   spots: [
     { id: 'feeding', title: 'Feeding', phases: ['urs', 'fat', 'sat'],
       function: 'A device has many components, so they are fed at stations all around the machine, from bowl feeders and tray loaders. Both can be integrated with an automated storage and retrieval system (ASRS) for automated component feeding and replenishment.',
@@ -208,17 +205,24 @@ export const machine = {
 
 export const trackRecord = {
   heading: 'Track Record',
-  introduction: 'From low-volume semi-automated machines for clinical trials, design analysis and design verification (DV) to high-volume fully automated machines at up to 160\u00A0parts per minute (ppm), with CapEx up to USD\u00A010\u00A0million per fully automated machine.',
+  introduction: 'From low-volume semi-automated machines for clinical trials, design analysis and design verification (DV) to high-volume fully automated machines, with CapEx up to USD\u00A010\u00A0million per fully automated machine.',
   completed: [
-    { count: 1, item: 'High-volume fully automated assembly machine, 60\u00A0ppm' },
-    { count: 1, item: 'Flexible robotic assembly line (SMART), 20\u00A0ppm' },
-    { count: 2, item: 'Final assembly machines for QC batch release' },
-    { count: 8, item: 'Manual assembly fixtures' },
+    { count: 1, kind: 'automated', item: 'High-volume fully automated assembly machine, 60\u00A0parts per minute' },
+    { count: 1, kind: 'automated', item: 'Flexible robotic assembly line (SMART), 20\u00A0ppm' },
+    { count: 2, kind: 'automated', item: 'Final assembly machines for QC batch release' },
+    { count: 8, kind: 'manual', item: 'Manual assembly fixtures' },
   ],
   inProgress: [
-    { count: 2, item: 'Fully automated assembly machines, 160\u00A0ppm, approaching FAT' },
+    { count: 2, item: 'Fully automated assembly machines, 160\u00A0parts per minute, approaching FAT' },
     { count: 1, item: 'Automated assembly machine, in the final supplier response matrix stage' },
   ],
+} as const;
+
+export const equipmentProjectTotals = {
+  completed: trackRecord.completed.reduce((total, project) => total + project.count, 0),
+  automatedCompleted: trackRecord.completed.reduce((total, project) => total + (project.kind === 'automated' ? project.count : 0), 0),
+  manualCompleted: trackRecord.completed.reduce((total, project) => total + (project.kind === 'manual' ? project.count : 0), 0),
+  ongoing: trackRecord.inProgress.reduce((total, project) => total + project.count, 0),
 } as const;
 
 /** PP-026: Working Standards as a list in the owner's wording; Global Operations keeps his paragraph (PP-016) with the countries shown as flags. */

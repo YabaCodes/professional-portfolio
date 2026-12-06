@@ -1,0 +1,95 @@
+---
+import { machine, phases } from '../../lib/portfolio';
+const phaseNumber = (id: string) => String(phases.findIndex(p => p.id === id) + 1).padStart(2,'0');
+import schematic from '../../assets/machine.svg?raw';
+---
+<section id="machine" class="machine-band m-grid-bg px-5 sm:px-8 py-8" data-machine-section>
+              <div class="flex flex-wrap items-baseline justify-between gap-2">
+                <div>
+                  <h2 class="text-lg sm:text-xl font-semibold tracking-tight mt-0.5" style="color:var(--m-ink)">Typical Assembly Machine</h2>
+                </div>
+              </div>
+              <p class="text-xs sm:text-sm mt-1.5" style="color:var(--m-body)">
+                This example shows how I apply the equipment lifecycle to a typical automated assembly machine. Choose a topic to see what I specify and verify.
+              </p>
+
+
+              <div class="flex flex-wrap gap-1.5 mt-4" role="group" aria-label="Topics of the machine">
+
+        <button type="button" class="topic-btn is-active" data-topic-btn="feeding" aria-pressed="true">
+          <span class="topic-num p-mono">1</span>
+          <span>Feeding</span>
+        </button>
+
+        <button type="button" class="topic-btn" data-topic-btn="assembly" aria-pressed="false">
+          <span class="topic-num p-mono">2</span>
+          <span>Handling and Assembly</span>
+        </button>
+
+        <button type="button" class="topic-btn" data-topic-btn="inspection" aria-pressed="false">
+          <span class="topic-num p-mono">3</span>
+          <span>Control and Inspection</span>
+        </button>
+
+        <button type="button" class="topic-btn" data-topic-btn="monitoring" aria-pressed="false">
+          <span class="topic-num p-mono">4</span>
+          <span>Process Monitoring and Optimization</span>
+        </button>
+
+        <button type="button" class="topic-btn" data-topic-btn="qc" aria-pressed="false">
+          <span class="topic-num p-mono">5</span>
+          <span>Final Inspection</span>
+        </button>
+
+        <button type="button" class="topic-btn" data-topic-btn="unloading" aria-pressed="false">
+          <span class="topic-num p-mono">6</span>
+          <span>Unloading</span>
+        </button>
+
+        <button type="button" class="topic-btn" data-topic-btn="labeling" aria-pressed="false">
+          <span class="topic-num p-mono">7</span>
+          <span>Labeling</span>
+        </button>
+
+        <button type="button" class="topic-btn" data-topic-btn="safety" aria-pressed="false">
+          <span class="topic-num p-mono">8</span>
+          <span>Safety</span>
+        </button>
+
+        <button type="button" class="topic-btn" data-topic-btn="mes" aria-pressed="false">
+          <span class="topic-num p-mono">9</span>
+          <span>MES Integration</span>
+        </button>
+
+              </div>
+
+
+              <div class="grid lg:grid-cols-[1.7fr_1fr] gap-4 mt-4 items-start">
+                <figure class="rounded-2xl p-3 border" style="background:var(--m-card);border-color:var(--m-border)">
+
+        <Fragment set:html={schematic} />
+
+                  <figcaption class="p-mono text-[11px] mt-2" style="color:var(--m-muted)">Schematic, not to scale. Not a specific machine.</figcaption>
+                </figure>
+                <div class="rounded-2xl p-4 border" style="background:var(--m-panel);border-color:var(--m-border)" data-spot-panel-box aria-live="polite">
+
+        {machine.spots.map((spot, index) => <div data-topic-panel={spot.id} class="spot-panel-anim space-y-2.5">
+          <div class="flex items-center justify-between gap-2">
+            <h3 class="text-base font-semibold" style="color:var(--m-ink)">{spot.title}</h3>
+            <span class="p-mono text-[11px] px-2 py-0.5 rounded-full" style="background:var(--m-accent-tint);color:var(--m-accent-deep)">Topic {String(index + 1).padStart(2,"0")}</span>
+          </div>
+          <p class="text-xs leading-relaxed" style="color:var(--m-body)">{spot.function}</p>
+          <div class="pt-1">
+            <p class="detail-heading" style="color:var(--m-accent)">My Role</p>
+            <p class="text-xs leading-relaxed mt-1" style="color:var(--m-body)">{spot.role}</p>
+          </div>
+          <div class="pt-1">
+            <p class="detail-heading" style="color:var(--m-accent)">Lifecycle Steps</p>
+            <div class="flex flex-wrap gap-1.5 mt-1.5">
+              {spot.phases.map(id => <a href={"#phase-" + id} data-jump-phase={id} class="p-mono text-[11px] font-medium px-2.5 py-1.5 rounded-full border cursor-pointer transition hover:opacity-90" style="background:var(--m-card);border-color:var(--m-border);color:var(--m-ink)">{phaseNumber(id)} {phases.find(p => p.id === id)?.short} ↗</a>)}
+            </div>
+          </div>
+        </div>)}
+                </div>
+              </div>
+            </section>

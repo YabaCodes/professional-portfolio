@@ -1,0 +1,16 @@
+---
+import { approvedContact, approvedEmail } from '../../lib/publication';
+---
+<section id="contact" class="px-5 sm:px-8 py-7">
+              <div class="rounded-2xl p-5 flex flex-wrap items-center justify-between gap-4" style="background:var(--c-bg);color:var(--c-ink)">
+                <div class="contact-copy min-w-0">
+                  <h2 class="text-lg font-semibold tracking-tight">Contact</h2>
+                  <p class="text-xs sm:text-sm mt-1 leading-relaxed" style="color:var(--c-sub)">
+                    Open to conversations about engineering leadership, manufacturing technology, new product introduction and complex technical programs.
+                  </p>
+                </div>
+                <div class="flex flex-wrap gap-2">
+                  {approvedContact && <a href={approvedContact.href} data-approved-contact-link class="px-4 py-2 rounded-full text-base font-semibold" style="background:var(--c-btn-bg);color:var(--c-btn-ink)">Connect on LinkedIn</a>}
+                  {approvedEmail && <a href={approvedEmail.href} data-approved-email-link class="px-4 py-2 rounded-full text-base font-semibold border" style="border-color:rgba(255,255,255,0.45);color:var(--c-ink)">Connect by Email</a>}
+                </div>
+              </div></section>

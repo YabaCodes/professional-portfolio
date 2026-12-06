@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+- Implemented the approved Swiss Precision portfolio with local IBM Plex Sans, a persistent five-link navigation bar, and light and dark themes.
+- Placed Track Record first after the profile. Added compact sticky lifecycle navigation, a collapsible phase detail view, and an interactive machine example immediately before Contact.
+- Grouped working standards and global operations under the experience timeline. Added direct LinkedIn and email actions at the top and bottom.
+
 ## 1.9.1 — candidate
 - The "Leading Projects and People" introduction runs to the content edge from 1024 px instead of stopping at reading width beside empty space (owner feedback, as for the Technologies introduction in PP-015); "I lead" stays on one line. A responsive check now covers both introductions.
 

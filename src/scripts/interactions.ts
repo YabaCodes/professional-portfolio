@@ -1,6 +1,6 @@
 /**
  * Small progressive enhancements for the one-page résumé. Everything they touch is readable
- * without them: phases open natively and the equipment layout shows its first topic.
+ * without them: phases open natively and the equipment layout lists every topic.
  */
 const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -73,22 +73,31 @@ document.querySelectorAll<HTMLDetailsElement>('details.phase').forEach(details =
 markFlow();
 
 // 2. Single-choice group: machine-explorer topics.
-function choiceGroup(root: HTMLElement, key: 'spot', panelKey: string): void {
-  const choices = Array.from(root.querySelectorAll<HTMLElement>(`[data-${key}]`));
-  const panels = Array.from(root.querySelectorAll<HTMLElement>(`[data-${panelKey}]`));
-  const select = (value: string) => {
-    for (const el of choices) {
-      const on = el.dataset[key] === value;
-      el.classList.toggle('is-active', on);
-      if (el.tagName === 'BUTTON') el.setAttribute('aria-pressed', String(on));
+document.querySelectorAll<HTMLElement>('[data-explorer]').forEach(root => {
+  const controls = root.querySelector<HTMLElement>('[data-spot-controls]');
+  const panelGroup = root.querySelector<HTMLElement>('[data-spot-panels]');
+  const choices = Array.from(root.querySelectorAll<HTMLButtonElement>('button[data-spot]'));
+  const panels = root.querySelectorAll<HTMLElement>('[data-spot-panel]');
+  const firstTopic = choices[0]?.dataset.spot;
+  if (!controls || !panelGroup || !firstTopic) return;
+
+  const select = (topic: string) => {
+    for (const button of choices) {
+      const active = button.dataset.spot === topic;
+      button.classList.toggle('is-active', active);
+      button.setAttribute('aria-pressed', String(active));
     }
-    for (const panel of panels) panel.hidden = panel.dataset.spotPanel !== value;
-    // Drawing elements can serve several topics (e.g. a station that assembles and inspects).
-    root.querySelectorAll<SVGElement>('[data-topics]').forEach(el => el.classList.toggle('is-active', (el.dataset.topics ?? '').split(' ').includes(value)));
+    for (const panel of panels) panel.hidden = panel.dataset.spotPanel !== topic;
+    // A station can serve several topics, such as both assembly and inspection.
+    root.querySelectorAll<SVGElement>('[data-topics]').forEach(element => {
+      element.classList.toggle('is-active', (element.dataset.topics ?? '').split(' ').includes(topic));
+    });
   };
-  for (const el of choices) if (el.tagName === 'BUTTON') el.addEventListener('click', () => select(el.dataset[key]!));
-}
-document.querySelectorAll<HTMLElement>('[data-explorer]').forEach(root => choiceGroup(root, 'spot', 'spot-panel'));
+  for (const button of choices) button.addEventListener('click', () => select(button.dataset.spot!));
+  select(firstTopic);
+  panelGroup.setAttribute('aria-live', 'polite');
+  controls.hidden = false;
+});
 
 // 3. The section bar marks the section being read and keeps its link in view.
 const barLinks = new Map(Array.from(document.querySelectorAll<HTMLAnchorElement>('[data-section-link]')).map(a => [a.dataset.sectionLink!, a]));
