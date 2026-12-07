@@ -18,6 +18,14 @@ const previewAlt = identity.name + ', ' + hero.titleLine;
 <html lang="en">
   <head>
     <meta charset="utf-8" />
+    <script is:inline>
+      (() => {
+        let saved;
+        try { saved = localStorage.getItem("portfolio-theme"); } catch {}
+        const dark = saved === "dark" || (saved !== "light" && matchMedia("(prefers-color-scheme: dark)").matches);
+        document.documentElement.toggleAttribute("data-dark", dark);
+      })();
+    </script>
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     {!release.publicationEnabled && <meta name="robots" content="noindex, nofollow" />}
     <meta name="description" content={description} />
