@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Align lifecycle headings below both sticky controls when returning from the assembly machine.
+
 - Keep a selected lifecycle heading below the sticky controls when the previous phase is still collapsing.
 
 - Apply the saved color theme before the portfolio renders.

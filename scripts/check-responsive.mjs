@@ -108,6 +108,21 @@ try {
     assert.equal(await page.locator('[data-topic-panel]:visible').getAttribute('data-topic-panel'),'inspection');
     await page.locator('[data-topic-panel]:visible [data-jump-phase="fat"]').click();
     assert.equal(await fat.getAttribute('aria-expanded'),'true');
+    if ([320,390,1440].includes(width)) {
+      await page.emulateMedia({reducedMotion:'no-preference'});
+      await page.locator('[data-topic-btn="feeding"]').click();
+      for (const id of ['urs','fat','sat']) {
+        const link = page.locator('[data-topic-panel]:visible [data-jump-phase="'+id+'"]');
+        await link.click();
+        await page.waitForFunction(id => {
+          const heading = document.querySelector('#phase-'+id);
+          const strip = document.querySelector('[data-flow-strip]');
+          return heading.contains(document.activeElement) &&
+            Math.abs(heading.getBoundingClientRect().top - strip.getBoundingClientRect().bottom - 12) < 2;
+        }, id, {timeout:4000});
+      }
+      await page.emulateMedia({reducedMotion:'reduce'});
+    }
     assert.equal(await page.locator('#experience .flag').count(),4);
     assert.equal(await page.locator('[data-record-id]').count(),3);
     assert.equal(await page.locator('[data-credential-id]').count(),4);
