@@ -38,6 +38,10 @@ try {
     assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth), false, 'overflow at '+width);
     assert.equal(await page.locator('h1').count(), 1);
     assert.equal(await page.evaluate(async () => (await document.fonts.load('500 16px "IBM Plex Sans"')).length > 0), true);
+    const columns = await page.locator('.flow-strip').evaluate(el => getComputedStyle(el).gridTemplateColumns.split(' ').length);
+    assert.equal(columns, width < 640 ? 4 : 8);
+    assert.match(await page.locator('footer').first().innerText(), /© \d{4} Yeabsra Mekdim/);
+    await page.evaluate(() => document.addEventListener('scrollend', event => event.stopImmediatePropagation(), true));
     const nav = page.locator('.portfolio-nav');
     assert.deepEqual(await nav.locator('a').evaluateAll(nodes => nodes.map(a => a.hash.slice(1))), sectionIds);
     for (const id of ['experience','track-record','leadership','lifecycle']) {
@@ -45,6 +49,13 @@ try {
       await page.waitForFunction(id => document.querySelector('.portfolio-nav [aria-current]')?.hash === '#'+id, id);
       assert.ok(Math.abs(await page.locator('#'+id).evaluate(el => el.getBoundingClientRect().top - document.querySelector('.site-bar').getBoundingClientRect().bottom)) < 5);
     }
+    await nav.locator('a[href="#lifecycle"]').click();
+    await page.evaluate(() => window.scrollTo({top:document.documentElement.scrollHeight,behavior:'instant'}));
+    await page.waitForFunction(() => document.querySelector('.p-progress-bar').style.transform === 'scaleX(1)' &&
+      document.querySelector('.portfolio-nav [aria-current]')?.hash === '#experience');
+    await page.evaluate(() => window.scrollTo({top:0,behavior:'instant'}));
+    await page.waitForFunction(() => document.querySelector('.p-progress-bar').style.transform === 'scaleX(0)' &&
+      document.querySelector('.portfolio-nav [aria-current]')?.hash === '#profile');
     await page.locator('[data-flow-btn="fat"]').click();
     const fat = page.locator('[data-phase-toggle="fat"]');
     assert.equal(await fat.getAttribute('aria-expanded'),'true');

@@ -124,7 +124,10 @@
   height: 2px;
   background: linear-gradient(90deg, var(--p-accent), var(--p-dot-accent));
   transform-origin: left center;
-  transition: transform 180ms linear;
+  position: absolute;
+  inset: 0 0 auto;
+  transform: scaleX(0);
+  pointer-events: none;
 }
 
 /* Tactile cards & buttons */
@@ -234,8 +237,8 @@
   background: var(--p-surface-subtle);
   border: 1px solid var(--p-border);
 }
-.spotlight-view .flow-strip {
-  grid-template-columns: repeat(8, minmax(0, 1fr));
+@media (min-width: 640px) {
+  .flow-strip { grid-template-columns: repeat(8, minmax(0, 1fr)); }
 }
 .flow-pill {
   position: absolute;

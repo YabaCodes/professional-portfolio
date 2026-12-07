@@ -1,7 +1,7 @@
 function bindDirectionInteractions(root) {
   const links = Array.from(root.querySelectorAll(".portfolio-nav a"));
   const sections = links.map((link) => root.querySelector(link.hash));
-  let destination;
+  const progress = root.querySelector(".p-progress-bar");
   function markSection() {
     const line = bar.getBoundingClientRect().bottom + 3;
     const atEnd =
@@ -12,7 +12,7 @@ function bindDirectionInteractions(root) {
       : sections.findLast(
           (section) => section.getBoundingClientRect().top <= line,
         ) || sections[0];
-    const active = destination || links[sections.indexOf(current)];
+    const active = links[sections.indexOf(current)];
     if (active.hasAttribute("aria-current")) return;
     links.forEach((link) => link.removeAttribute("aria-current"));
     active.setAttribute("aria-current", "location");
@@ -22,38 +22,21 @@ function bindDirectionInteractions(root) {
     if (item.left < frame.left) nav.scrollLeft += item.left - frame.left;
     if (item.right > frame.right) nav.scrollLeft += item.right - frame.right;
   }
-  for (const link of links) {
-    link.addEventListener("click", (event) => {
-      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey)
-        return;
-      destination = link;
+  let pendingFrame = false;
+  function scheduleUpdate() {
+    if (pendingFrame) return;
+    pendingFrame = true;
+    requestAnimationFrame(() => {
+      pendingFrame = false;
+      const range = document.documentElement.scrollHeight - window.innerHeight;
+      const fraction = range > 0 ? Math.min(1, Math.max(0, window.scrollY / range)) : 0;
+      progress.style.transform = `scaleX(${fraction})`;
       markSection();
     });
   }
-  function resumeTracking() {
-    destination = null;
-    markSection();
-  }
-  for (const type of ["wheel", "touchstart", "pointerdown", "keydown"]) {
-    window.addEventListener(
-      type,
-      () => {
-        destination = null;
-      },
-      { passive: true },
-    );
-  }
-  let sectionObserver;
-  function observeSections() {
-    sectionObserver?.disconnect();
-    const activationLine = Math.ceil(bar.getBoundingClientRect().bottom + 3);
-    sectionObserver = new IntersectionObserver(markSection, {
-      rootMargin:
-        "0px 0px -" + Math.max(0, innerHeight - activationLine) + "px 0px",
-    });
-    sections.forEach((section) => sectionObserver.observe(section));
-    markSection();
-  }
+  window.addEventListener("scroll", scheduleUpdate, { passive: true });
+  window.addEventListener("resize", scheduleUpdate);
+  new ResizeObserver(scheduleUpdate).observe(root);
   const choices = root.querySelectorAll("[data-mode-choice]");
   const bar = root.querySelector(".site-bar");
   new IntersectionObserver(
@@ -67,14 +50,9 @@ function bindDirectionInteractions(root) {
   syncHeight();
   new ResizeObserver(() => {
     syncHeight();
-    observeSections();
+    scheduleUpdate();
   }).observe(bar);
-  window.addEventListener("resize", observeSections);
-  document.addEventListener("scrollend", resumeTracking);
-  const endMarker = document.createElement("span");
-  endMarker.style.cssText = "display:block;height:1px";
-  root.append(endMarker);
-  new IntersectionObserver(markSection).observe(endMarker);
+  scheduleUpdate();
   let dark = matchMedia("(prefers-color-scheme: dark)").matches;
   try {
     const saved = localStorage.getItem("portfolio-theme");

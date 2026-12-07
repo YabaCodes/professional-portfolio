@@ -1,7 +1,8 @@
 ---
 import {getCollection} from 'astro:content';
 import {loadCatalog} from '../../lib/content/catalog';
-import {displayDate} from '../../lib/portfolio';
+import Flag from '../practice/Flag.astro';
+import {displayDate, leadership, practice, skills, hero, experienceHeading, experienceSubheading} from '../../lib/portfolio';
 await loadCatalog();
 const career = (await getCollection('career')).map(e => e.data).sort((a, b) => b.start.localeCompare(a.start));
 const credentials = (await getCollection('credentials')).map(e => e.data)
@@ -13,64 +14,30 @@ const patents = (await getCollection('patents')).map(e => e.data);
 ---
 <section id="leadership" class="resume" aria-labelledby="leadership-heading">
 <div class="page-container">
-<h2 id="leadership-heading">Leading Projects and People</h2>
-<p class="secondary-text reading-width section-intro">Alongside the engineering, I manage my projects end to end, from weekly planning and supplier management to management decisions, and I lead a team of three engineers.</p>
+<h2 id="leadership-heading">{leadership.heading}</h2>
+<p class="secondary-text reading-width section-intro">{leadership.introduction}</p>
 <div class="practice-grid lead-grid">
 <div class="practice-card" data-lead="projects">
-<h3 class="practice-heading">How I Run Projects</h3>
+<h3 class="practice-heading">{leadership.projects.heading}</h3>
 <ul class="check-list">
-<li>
-<span>Structured weekly planning across technical deliverables, milestones, resources and risk mitigation</span>
-</li>
-<li>
-<span>Supplier meetings and vendor management</span>
-</li>
-<li>
-<span>Coordination of cross-functional stakeholders and internal communication</span>
-</li>
-<li>
-<span>Progress monitoring, resolution of technical and operational bottlenecks, and escalation of critical risks</span>
-</li>
-<li>
-<span>Executive presentations that support management decisions</span>
-</li>
-<li>
-<span>Oversight of scope, schedule, quality and equipment performance</span>
-</li>
+  {leadership.projects.items.map(item => <li><span>{item}</span></li>)}
 </ul>
 </div>
 <div class="practice-card" data-lead="team">
-<h3 class="practice-heading">How I Lead</h3>
-<p class="practice-text">Clear priorities for my team, with responsibilities delegated by technical expertise and workload.</p>
+<h3 class="practice-heading">{leadership.team.heading}</h3>
+<p class="practice-text">{leadership.team.introduction}</p>
 <ol class="lead-steps">
-<li>
-<span>
-<strong>Ownership by Default</strong>
-<span class="lead-text">Engineers own the decisions in their area of responsibility, once the risks and project implications are assessed.</span>
-</span>
-</li>
-<li>
-<span>
-<strong>Coaching Under Uncertainty</strong>
-<span class="lead-text">I challenge the technical reasoning and review the evidence with them, guiding them to an informed decision rather than handing over the solution.</span>
-</span>
-</li>
-<li>
-<span>
-<strong>Stepping In on Significant Impact</strong>
-<span class="lead-text">When a decision significantly affects product quality, regulatory compliance, equipment performance, cost or schedule, I intervene and ensure cross-functional alignment and approval.</span>
-</span>
-</li>
+  {leadership.team.steps.map(item => <li><span><strong>{item.title}</strong><span class="lead-text">{item.text}</span></span></li>)}
 </ol>
-<p class="lead-aim">The aim: independent engineering judgment in the team, with technical accountability and effective project governance.</p>
+<p class="lead-aim">{leadership.team.aim}</p>
 </div>
 </div>
 </div>
 </section>
 <section id="experience" class="resume" aria-labelledby="experience-heading">
 <div class="page-container">
-<h2 id="experience-heading">Experience</h2>
-<p class="secondary-text section-intro">SHL Medical, Taiwan · since 2022</p>
+<h2 id="experience-heading">{experienceHeading}</h2>
+<p class="secondary-text section-intro">{experienceSubheading}</p>
 <ol class="role-list">
         {career.map(role => (
           <li class:list={['role', { 'is-current': !role.end }]} data-record-id={role.id}>
@@ -84,146 +51,21 @@ const patents = (await getCollection('patents')).map(e => e.data);
       </ol>
 <div class="practice-grid experience-practices" role="group" aria-label="Working standards and global operations">
 <article class="practice-card" data-practice="standards" id="standards">
-<h2 id="standards-heading" class="practice-heading">Working Standards</h2>
+<h2 id="standards-heading" class="practice-heading">{practice.standards.heading}</h2>
 <ul class="check-list">
-<li>
-<span>Good Manufacturing Practices (GMP)</span>
-</li>
-<li>
-<span>Good Documentation Practices (GDP)</span>
-</li>
-<li>
-<span>Quality Management System (QMS) Requirements</span>
-</li>
-<li>
-<span>Structured Project Management Methodologies</span>
-</li>
-<li>
-<span>Continuous Risk Assessment</span>
-</li>
+  {practice.standards.items.map(item => <li><span>{item}</span></li>)}
 </ul>
 </article>
 <article class="practice-card" data-practice="operations" id="operations">
-<h2 id="operations-heading" class="practice-heading">Global Operations</h2>
-<p class="practice-text">Based in Taiwan, I operate within an international engineering and manufacturing environment, collaborating primarily with equipment suppliers in Germany and manufacturing sites in Switzerland and the United States. My responsibilities involve international travel to support equipment testing, installation, process integration, and project execution.</p>
+<h2 id="operations-heading" class="practice-heading">{practice.operations.heading}</h2>
+<p class="practice-text">{practice.operations.statement}</p>
 <ul class="place-list" aria-label="Countries">
-<li>
-<svg class="flag" viewBox="0 0 32 24" width="28" height="21" aria-hidden="true" focusable="false">
-<rect width="32" height="24" fill="#FE0000">
-</rect>
-<rect width="16" height="12" fill="#000095">
-</rect>
-<polygon points="8.00,1.40 8.65,3.59 10.30,2.02 9.77,4.23 11.98,3.70 10.41,5.35 12.60,6.00 10.41,6.65 11.98,8.30 9.77,7.77 10.30,9.98 8.65,8.41 8.00,10.60 7.35,8.41 5.70,9.98 6.23,7.77 4.02,8.30 5.59,6.65 3.40,6.00 5.59,5.35 4.02,3.70 6.23,4.23 5.70,2.02 7.35,3.59" fill="#FFFFFF">
-</polygon>
-<circle cx="8" cy="6" r="2.45" fill="#000095">
-</circle>
-<circle cx="8" cy="6" r="2.05" fill="#FFFFFF">
-</circle>
-</svg>
-<span>
-<span class="place-name">Taiwan</span>
-<span class="place-role">Engineering base</span>
-</span>
-</li>
-<li>
-<svg class="flag" viewBox="0 0 32 24" width="28" height="21" aria-hidden="true" focusable="false">
-<rect width="32" height="8" fill="#000000">
-</rect>
-<rect y="8" width="32" height="8" fill="#DD0000">
-</rect>
-<rect y="16" width="32" height="8" fill="#FFCE00">
-</rect>
-</svg>
-<span>
-<span class="place-name">Germany</span>
-<span class="place-role">Equipment suppliers</span>
-</span>
-</li>
-<li>
-<svg class="flag" viewBox="0 0 32 24" width="28" height="21" aria-hidden="true" focusable="false">
-<rect width="32" height="24" fill="#DA291C">
-</rect>
-<rect x="13.75" y="4.5" width="4.5" height="15" fill="#FFFFFF">
-</rect>
-<rect x="8.5" y="9.75" width="15" height="4.5" fill="#FFFFFF">
-</rect>
-</svg>
-<span>
-<span class="place-name">Switzerland</span>
-<span class="place-role">Manufacturing site</span>
-</span>
-</li>
-<li>
-<svg class="flag" viewBox="0 0 32 24" width="28" height="21" aria-hidden="true" focusable="false">
-<rect width="32" height="24" fill="#FFFFFF">
-</rect>
-<rect y="0" width="32" height="1.8461538461538463" fill="#B22234">
-</rect>
-<rect y="3.6923076923076925" width="32" height="1.8461538461538463" fill="#B22234">
-</rect>
-<rect y="7.384615384615385" width="32" height="1.8461538461538463" fill="#B22234">
-</rect>
-<rect y="11.076923076923077" width="32" height="1.8461538461538463" fill="#B22234">
-</rect>
-<rect y="14.76923076923077" width="32" height="1.8461538461538463" fill="#B22234">
-</rect>
-<rect y="18.46153846153846" width="32" height="1.8461538461538463" fill="#B22234">
-</rect>
-<rect y="22.153846153846153" width="32" height="1.8461538461538463" fill="#B22234">
-</rect>
-<rect width="12.8" height="12.923076923076923" fill="#3C3B6E">
-</rect>
-<circle cx="1.6" cy="1.6" r="0.5" fill="#FFFFFF">
-</circle>
-<circle cx="4" cy="1.6" r="0.5" fill="#FFFFFF">
-</circle>
-<circle cx="6.4" cy="1.6" r="0.5" fill="#FFFFFF">
-</circle>
-<circle cx="8.799999999999999" cy="1.6" r="0.5" fill="#FFFFFF">
-</circle>
-<circle cx="11.2" cy="1.6" r="0.5" fill="#FFFFFF">
-</circle>
-<circle cx="1.6" cy="4.7" r="0.5" fill="#FFFFFF">
-</circle>
-<circle cx="4" cy="4.7" r="0.5" fill="#FFFFFF">
-</circle>
-<circle cx="6.4" cy="4.7" r="0.5" fill="#FFFFFF">
-</circle>
-<circle cx="8.799999999999999" cy="4.7" r="0.5" fill="#FFFFFF">
-</circle>
-<circle cx="11.2" cy="4.7" r="0.5" fill="#FFFFFF">
-</circle>
-<circle cx="1.6" cy="7.800000000000001" r="0.5" fill="#FFFFFF">
-</circle>
-<circle cx="4" cy="7.800000000000001" r="0.5" fill="#FFFFFF">
-</circle>
-<circle cx="6.4" cy="7.800000000000001" r="0.5" fill="#FFFFFF">
-</circle>
-<circle cx="8.799999999999999" cy="7.800000000000001" r="0.5" fill="#FFFFFF">
-</circle>
-<circle cx="11.2" cy="7.800000000000001" r="0.5" fill="#FFFFFF">
-</circle>
-<circle cx="1.6" cy="10.9" r="0.5" fill="#FFFFFF">
-</circle>
-<circle cx="4" cy="10.9" r="0.5" fill="#FFFFFF">
-</circle>
-<circle cx="6.4" cy="10.9" r="0.5" fill="#FFFFFF">
-</circle>
-<circle cx="8.799999999999999" cy="10.9" r="0.5" fill="#FFFFFF">
-</circle>
-<circle cx="11.2" cy="10.9" r="0.5" fill="#FFFFFF">
-</circle>
-</svg>
-<span>
-<span class="place-name">United States</span>
-<span class="place-role">Manufacturing site</span>
-</span>
-</li>
+  {practice.operations.places.map(item => <li><Flag code={item.code}/><span><span class="place-name">{item.name}</span><span class="place-role">{item.role}</span></span></li>)}
 </ul>
 </article>
 </div>
 <div class="experience-bio reading-width">
-<p>My professional interests lie at the intersection of engineering, technical program management and operational excellence, with a focus on delivering robust, scalable and compliant manufacturing solutions.</p>
+<p>{hero.introduction[1]}</p>
 </div>
 </div>
 </section>
@@ -231,81 +73,11 @@ const patents = (await getCollection('patents')).map(e => e.data);
 <div class="page-container">
 <h2 id="skills-heading">Skills</h2>
 <div class="skill-groups">
-<div class="skill-group" data-skill-group="Equipment and Process">
-<div>
-<h3>Equipment and Process</h3>
-</div>
-<ul class="chip-row" aria-label="Equipment and Process">
-<li class="chip">Industrialization of automated assembly equipment</li>
-<li class="chip">User requirement specification (URS)</li>
-<li class="chip">Requirements traceability</li>
-<li class="chip">Design review</li>
-<li class="chip">Process integration and challenge testing</li>
-<li class="chip">FAT and SAT</li>
-<li class="chip">Equipment qualification and validation support</li>
-<li class="chip">IT, MES and SAP integration testing</li>
-<li class="chip">Root-cause investigation</li>
-<li class="chip">Process improvement</li>
-</ul>
-</div>
-<div class="skill-group" data-skill-group="Quality and Compliance">
-<div>
-<h3>Quality and Compliance</h3>
-</div>
-<ul class="chip-row" aria-label="Quality and Compliance">
-<li class="chip">GMP</li>
-<li class="chip">Good documentation practice</li>
-<li class="chip">ISO 13485</li>
-<li class="chip">FDA regulations</li>
-<li class="chip">Risk analysis into requirements</li>
-</ul>
-</div>
-<div class="skill-group" data-skill-group="Automation Technology">
-<div>
-<h3>Automation Technology</h3>
-</div>
-<ul class="chip-row" aria-label="Automation Technology">
-<li class="chip">Control systems</li>
-<li class="chip">PLC</li>
-<li class="chip">HMI</li>
-<li class="chip">SCADA</li>
-<li class="chip">Robotics</li>
-<li class="chip">CAD</li>
-</ul>
-</div>
-<div class="skill-group" data-skill-group="Project and People">
-<div>
-<h3>Project and People</h3>
-</div>
-<ul class="chip-row" aria-label="Project and People">
-<li class="chip">Project management (PMP)</li>
-<li class="chip">Supplier management</li>
-<li class="chip">Cross-functional coordination</li>
-<li class="chip">Training and knowledge transfer</li>
-</ul>
-</div>
-<div class="skill-group" data-skill-group="Analysis">
-<div>
-<h3>Analysis</h3>
-</div>
-<ul class="chip-row" aria-label="Analysis">
-<li class="chip">Design for Six Sigma (Green Belt)</li>
-<li class="chip">Statistics</li>
-<li class="chip">Measurement system analysis</li>
-</ul>
-</div>
-<div class="skill-group" data-skill-group="Languages">
-<div>
-<h3>Languages</h3>
-</div>
-<ul class="chip-row" aria-label="Languages">
-<li class="chip">English (advanced)</li>
-<li class="chip">Amharic (native)</li>
-</ul>
-</div>
-</div>
-</div>
-</section>
+  {skills.groups.map(group => <div class="skill-group" data-skill-group={group.group}>
+    <h3>{group.group}</h3>
+    <ul class="chip-row" aria-label={group.group}>{group.items.map(item => <li class="chip">{item}</li>)}</ul>
+  </div>)}
+</div></div></section>
 <section class="resume paired" aria-label="Education, publications and patent">
 <article id="education" class="practice-card">
 <h2 id="education-heading">Education and Certifications</h2>

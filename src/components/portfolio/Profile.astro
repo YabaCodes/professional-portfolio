@@ -1,6 +1,7 @@
 ---
-import portrait from '../../assets/profile.webp';
-import {yearsSince, atAGlance, equipmentProjectTotals as totals, trackRecord} from '../../lib/portfolio';
+import { Image } from 'astro:assets';
+import portrait from '../../assets/portrait.jpg';
+import {headlineLines, yearsSince, atAGlance, equipmentProjectTotals as totals, trackRecord} from '../../lib/portfolio';
 import { approvedContact, approvedEmail, approvedResume } from '../../lib/publication';
 ---
 <section id="profile" class="relative px-5 sm:px-8 py-10">
@@ -9,7 +10,7 @@ import { approvedContact, approvedEmail, approvedResume } from '../../lib/public
                 <div class="space-y-4 min-w-0">
 
                   <div class="flex items-center gap-3.5">
-                    <img src={portrait.src} width="192" height="192" alt="Portrait of Yeabsra Mekdim" class="w-24 h-24 sm:w-28 sm:h-28 rounded-2xl object-cover shrink-0 border" style="border-color:var(--p-border-strong)"/>
+                    <Image src={portrait} width={112} height={112} widths={[96,112,192,224,288,336]} sizes="(min-width: 640px) 112px, 96px" format="webp" alt="Portrait of Yeabsra Mekdim" class="w-24 h-24 sm:w-28 sm:h-28 rounded-2xl object-cover shrink-0 border" style="border-color:var(--p-border-strong)"/>
                     <div class="min-w-0">
                       <p class="text-xl sm:text-2xl font-semibold tracking-tight leading-tight" style="color:var(--p-ink)">Yeabsra Mekdim</p>
                       <p class="text-xs sm:text-sm mt-1 leading-snug" style="color:var(--p-muted)">
@@ -21,7 +22,7 @@ import { approvedContact, approvedEmail, approvedResume } from '../../lib/public
 
 
                   <h1 class="text-3xl sm:text-4xl font-semibold tracking-tight leading-[1.08]" style="color:var(--p-ink);font-family:var(--p-font-display)">
-                    Medical-Device Assembly Equipment, <span class="block mt-0.5" style="color:var(--p-accent)">from Concept to Production.</span>
+                    {headlineLines[0]} <span class="block mt-0.5" style="color:var(--p-accent)">{headlineLines[1]}</span>
                   </h1>
 
 

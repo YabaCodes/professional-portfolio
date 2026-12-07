@@ -2,7 +2,7 @@
 
 [yeabsramekdim.com](https://yeabsramekdim.com/) is Yeabsra Mekdim’s one-page engineering résumé. It covers the equipment development lifecycle, project and team leadership, and an interactive assembly machine schematic, alongside career experience, credentials, publications, and a patent.
 
-The repository’s release manifest is **v1.9.1**, with publication enabled. The site uses Astro static output and GitHub Pages at the custom domain root. Deployment is manual and requires owner approval. See the [changelog](CHANGELOG.md) and [release process](docs/RELEASE_PROCESS.md).
+The repository’s release manifest is **v1.10.0**, with publication enabled. The site uses Astro static output and GitHub Pages at the custom domain root. Deployment is manual and requires owner approval. See the [changelog](CHANGELOG.md) and [release process](docs/RELEASE_PROCESS.md).
 
 ## Development
 

@@ -1,6 +1,10 @@
 # Changelog
 
-## Unreleased
+## 1.10.0 — release candidate
+
+- Updated scroll tracking, mobile lifecycle layout, portrait, social preview and copyright footer.
+
+### Previously published in PRs #42 and #43
 
 - Added the approved two-page PDF CV beside “View experience”.
 
