@@ -2,6 +2,8 @@
 
 ## Current portfolio
 
+The sticky header shows reading progress along its top edge. The lifecycle uses four columns below 640 px and eight columns at larger widths. The hero and social card share their headline and use the same source portrait.
+
 The public portfolio uses the Swiss Precision theme, locally served IBM Plex Sans, cobalt accents, and light and dark surfaces. Lifecycle controls stay pinned within their section. The active navigation item and theme switch communicate their state visually and through accessible attributes.
 
 

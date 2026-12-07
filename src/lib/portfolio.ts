@@ -5,10 +5,12 @@
  * team lead, international work). It names no customer, supplier, product, machine or project.
  * Change only with fresh owner approval.
  */
+export const headlineLines = ['Medical-Device Assembly Equipment,', 'from Concept to Production.'] as const;
+
 export const hero = {
   name: 'Yeabsra Mekdim',
   titleLine: 'Senior Process Development Engineer (Team\u00A0Lead) · SHL Medical · Taiwan',
-  headline: 'From Concept to Mass Production',
+  headline: headlineLines.join(' '),
   summary: 'I lead multidisciplinary engineering programs for medical-device assembly equipment, from requirements through qualification and mass production.',
   /** Owner-approved bio (PP-023), two paragraphs. */
   introduction: [
