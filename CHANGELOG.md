@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Apply the saved color theme before the portfolio renders.
+
 - Added the two-tone name wordmark to the sticky header with a link to Profile.
 
 ## 1.10.0 — release candidate

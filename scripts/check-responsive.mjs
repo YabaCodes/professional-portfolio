@@ -27,6 +27,28 @@ try {
   browser = await chromium.launch({headless:true});
   await mkdir('test-results', {recursive:true});
   const origin = `http://127.0.0.1:${server.address().port}`;
+  // Block the deferred site script to isolate the theme chosen by the HTML head.
+  for (const [device, saved, expected] of [
+    ['light','dark',true], ['dark','light',false], ['dark',null,true],
+    ['light',null,false], ['dark','invalid',true], ['dark','blocked',true],
+  ]) {
+    const page = await browser.newPage({colorScheme:device});
+    const session = await page.context().newCDPSession(page);
+    await session.send('Emulation.setCPUThrottlingRate', {rate:4});
+    await page.route('**/*.js', route => route.abort());
+    await page.addInitScript(value => {
+      if (value === 'blocked') {
+        Object.defineProperty(window,'localStorage',{get() { throw new DOMException('Blocked','SecurityError'); }});
+      } else if (value !== null) {
+        localStorage.setItem('portfolio-theme',value);
+      }
+    }, saved);
+    await page.goto(origin);
+    await page.reload();
+    assert.equal(await page.locator('html').evaluate(el => el.hasAttribute('data-dark')), expected,
+      'Initial theme for '+device+' device and '+saved+' preference');
+    await page.close();
+  }
   for (const width of [320,390,768,900,1024,1440]) {
     const context = await browser.newContext({viewport:{width,height:900}, reducedMotion:'reduce'});
     const page = await context.newPage();

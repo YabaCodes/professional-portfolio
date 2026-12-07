@@ -53,11 +53,7 @@ function bindDirectionInteractions(root) {
     scheduleUpdate();
   }).observe(bar);
   scheduleUpdate();
-  let dark = matchMedia("(prefers-color-scheme: dark)").matches;
-  try {
-    const saved = localStorage.getItem("portfolio-theme");
-    if (saved) dark = saved === "dark";
-  } catch {}
+  let dark = document.documentElement.hasAttribute("data-dark");
   function applyTheme() {
     document.documentElement.toggleAttribute("data-dark", dark);
     choices.forEach((button) =>
