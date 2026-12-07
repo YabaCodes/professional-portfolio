@@ -132,21 +132,27 @@ function bindDirectionInteractions(root) {
     });
   }
 
-  function openPhase(card) {
+  function openPhase(card, fromMachine = false) {
     card.style.setProperty("--flow-height", strip.offsetHeight + "px");
     // A manually closed phase may still be shrinking above the new target.
     const list = card.parentElement;
     list.classList.add("aligning-phase");
+    list.classList.toggle("machine-phase-jump", fromMachine);
     selectPhase(card.dataset.phaseCard);
     card.querySelector("[data-phase-toggle]").focus({ preventScroll: true });
     const reduced =
       matchMedia("(prefers-reduced-motion: reduce)").matches ||
       document.body.classList.contains("motion-reduced");
-    card.scrollIntoView({
-      block: "start",
-      behavior: reduced ? "instant" : "smooth",
-    });
-    list.classList.remove("aligning-phase");
+    const behavior = reduced ? "instant" : "smooth";
+    if (fromMachine) {
+      // Both sticky controls cover the target after the long jump back up.
+      const top = window.scrollY + card.getBoundingClientRect().top
+        - bar.offsetHeight - strip.offsetHeight - 12;
+      window.scrollTo({ top, behavior });
+    } else {
+      card.scrollIntoView({ block: "start", behavior });
+    }
+    list.classList.remove("aligning-phase", "machine-phase-jump");
   }
   flowBtns.forEach((btn) =>
     btn.addEventListener("click", () =>
@@ -224,6 +230,7 @@ function bindDirectionInteractions(root) {
         phaseCards.find(
           (card) => card.dataset.phaseCard === button.dataset.jumpPhase,
         ),
+        true,
       );
   });
 }
