@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Keep a selected lifecycle heading below the sticky controls when the previous phase is still collapsing.
+
 - Apply the saved color theme before the portfolio renders.
 
 - Added the two-tone name wordmark to the sticky header with a link to Profile.

@@ -86,6 +86,22 @@ try {
     await page.locator('[data-flow-btn="fat"]').click();
     const fat = page.locator('[data-phase-toggle="fat"]');
     assert.equal(await fat.getAttribute('aria-expanded'),'true');
+    if (width === 390 || width === 1440) {
+      await page.emulateMedia({reducedMotion:'no-preference'});
+      await page.locator('[data-mode-choice="dark"]').click();
+      await fat.click();
+      await page.locator('[data-flow-btn="sat"]').click();
+      await page.waitForFunction(() => {
+        const card = document.querySelector('#phase-sat');
+        const strip = document.querySelector('[data-flow-strip]');
+        return card.contains(document.activeElement) &&
+          Math.abs(card.getBoundingClientRect().top - strip.getBoundingClientRect().bottom - 12) < 2 &&
+          !document.querySelector('[data-phase-list]').getAnimations({subtree:true})
+            .some(animation => animation.transitionProperty === 'grid-template-rows');
+      }, undefined, {timeout:4000});
+      await page.emulateMedia({reducedMotion:'reduce'});
+      await page.locator('[data-flow-btn="fat"]').click();
+    }
     await fat.click();
     assert.equal(await fat.getAttribute('aria-expanded'),'false');
     await page.locator('[data-topic-btn="inspection"]').click();

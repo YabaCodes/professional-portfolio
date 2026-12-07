@@ -307,7 +307,7 @@
 .phase-card {
   scroll-margin-top: calc(var(--flow-height, 0px) + 12px);
 }
-.phase-card.flow-leaving .phase-body-grid {
+.aligning-phase .phase-card:not(.is-open) .phase-body-grid {
   transition: none;
 }
 .phase-card.is-open {
