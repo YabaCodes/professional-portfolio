@@ -56,6 +56,11 @@ try {
     await page.evaluate(() => window.scrollTo({top:0,behavior:'instant'}));
     await page.waitForFunction(() => document.querySelector('.p-progress-bar').style.transform === 'scaleX(0)' &&
       document.querySelector('.portfolio-nav [aria-current]')?.hash === '#profile');
+    await nav.locator('a[href="#experience"]').click();
+    const wordmark = page.locator('.site-bar').getByRole('link', {name:'Yeabsra Mekdim', exact:true});
+    await wordmark.focus();
+    await wordmark.press('Enter');
+    await page.waitForFunction(() => location.hash === '#profile' && document.querySelector('.portfolio-nav [aria-current]')?.hash === '#profile');
     await page.locator('[data-flow-btn="fat"]').click();
     const fat = page.locator('[data-phase-toggle="fat"]');
     assert.equal(await fat.getAttribute('aria-expanded'),'true');

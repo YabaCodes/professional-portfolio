@@ -937,7 +937,17 @@ html[data-dark] .modes::before {
   overflow-x: auto;
   scrollbar-width: thin;
 }
-.site-bar > span,
+.site-wordmark {
+  color: var(--p-ink);
+  font-size: 1.4375rem;
+  font-weight: 600;
+  letter-spacing: -.055em;
+  white-space: nowrap;
+  text-decoration: none;
+}
+.site-wordmark span { color: var(--p-accent); }
+.site-wordmark:focus-visible { outline: 2px solid var(--p-accent); outline-offset: 3px; }
+.site-wordmark,
 .site-bar .modes {
   flex-shrink: 0;
 }

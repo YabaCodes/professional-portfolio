@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Added the two-tone name wordmark to the sticky header with a link to Profile.
+
 ## 1.10.0 — release candidate
 
 - Updated scroll tracking, mobile lifecycle layout, portrait, social preview and copyright footer.
