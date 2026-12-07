@@ -134,10 +134,9 @@ function bindDirectionInteractions(root) {
 
   function openPhase(card) {
     card.style.setProperty("--flow-height", strip.offsetHeight + "px");
-    const previous = phaseCards.find(
-      (item) => item !== card && item.classList.contains("is-open"),
-    );
-    previous?.classList.add("flow-leaving");
+    // A manually closed phase may still be shrinking above the new target.
+    const list = card.parentElement;
+    list.classList.add("aligning-phase");
     selectPhase(card.dataset.phaseCard);
     card.querySelector("[data-phase-toggle]").focus({ preventScroll: true });
     const reduced =
@@ -147,7 +146,7 @@ function bindDirectionInteractions(root) {
       block: "start",
       behavior: reduced ? "instant" : "smooth",
     });
-    previous?.classList.remove("flow-leaving");
+    list.classList.remove("aligning-phase");
   }
   flowBtns.forEach((btn) =>
     btn.addEventListener("click", () =>
