@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- Renamed the Lifecycle menu link to Equipment Lifecycle.
 
 - Align lifecycle headings below both sticky controls when returning from the assembly machine.
 
