@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- Added the full profile name, reorganized Skills and refreshed the downloadable two-page CV.
 - Renamed the Lifecycle menu link to Equipment Lifecycle.
 
 - Align lifecycle headings below both sticky controls when returning from the assembly machine.

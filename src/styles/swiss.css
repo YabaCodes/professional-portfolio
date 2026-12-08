@@ -977,6 +977,15 @@ html[data-dark] .modes::before {
   gap: 22px;
   margin-top: 20px;
 }
+@media (min-width: 640px) {
+  .resume .skill-groups { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .resume .skill-group:first-child { grid-column: 1 / -1; }
+  .resume .skill-group:first-child .chip-row { columns: 2; column-gap: 2.5rem; }
+  .resume .skill-group:first-child li { break-inside: avoid; }
+}
+@media (max-width: 639px) {
+  .resume .skill-groups { grid-template-columns: minmax(0, 1fr); }
+}
 .resume .practice-card,
 .resume .skill-group,
 .resume .role,
