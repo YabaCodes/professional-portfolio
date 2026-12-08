@@ -280,11 +280,10 @@ export const skills = {
   heading: 'Skills',
   groups: [
     { group: 'Equipment and Process', items: ['Industrialization of automated assembly equipment', 'User requirement specification (URS)', 'Requirements traceability', 'Design review', 'Process integration and challenge testing', 'FAT and SAT', 'Equipment qualification and validation support', 'IT, MES and SAP integration testing', 'Root-cause investigation', 'Process improvement'] },
-    { group: 'Quality and Compliance', items: ['GMP', 'Good documentation practice', 'ISO 13485', 'FDA regulations', 'Risk analysis into requirements'] },
-    { group: 'Automation Technology', items: ['Control systems', 'PLC', 'HMI', 'SCADA', 'Robotics', 'CAD'] },
     { group: 'Project and People', items: ['Project management (PMP)', 'Supplier management', 'Cross-functional coordination', 'Training and knowledge transfer'] },
+    { group: 'Quality and Compliance', items: ['GMP', 'Good documentation practice', 'ISO 13485', 'FDA regulations', 'Translating process risks into requirements'] },
     { group: 'Analysis', items: ['Design for Six Sigma (Green Belt)', 'Statistics', 'Measurement system analysis'] },
-    { group: 'Languages', items: ['English (advanced)', 'Amharic (native)'] },
+    { group: 'Languages', items: ['Amharic (native)', 'English (advanced)'] },
   ],
 } as const;
 

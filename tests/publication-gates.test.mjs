@@ -43,6 +43,6 @@ test('exact LinkedIn link and email address are authorized public contact items;
  });
  assert.deepEqual(resolveContact(config.email),{label:'Connect by Email',href:'mailto:yeabcb@gmail.com'});
  assert.deepEqual(Object.keys(config),['contact','email','resume'],'No other public contact item may be added without approval');
- assert.deepEqual(config.resume,{status: 'approved', label: 'Download CV (PDF)', assetPath: '/Yeabsra-Mekdim-CV.pdf', approvalReference: 'Owner-approved CV preview, 2026-12-07'});
+ assert.deepEqual(config.resume,{status: 'approved', label: 'Download CV (PDF)', assetPath: '/Yeabsra-Mekdim-CV.pdf', approvalReference: 'Owner-approved Swiss grid CV and skills revision, 2026-12-08'});
  assert.equal(resolveResume(config.resume).assetPath,config.resume.assetPath);
 });

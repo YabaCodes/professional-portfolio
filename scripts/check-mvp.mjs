@@ -25,7 +25,7 @@ const approvedResume=resolveResume(publicFacing.resume);
  assert.deepEqual(publicFacing,{
   contact:{status:'approved',label:'Connect on LinkedIn',href:'https://www.linkedin.com/in/yabam',approvalReference:'PP-007B-LINKEDIN-001'},
   email:{status:'approved',label:'Connect by Email',href:'mailto:yeabcb@gmail.com',approvalReference:'PP-008-EMAIL-001'},
-  resume:{status: 'approved', label: 'Download CV (PDF)', assetPath: '/Yeabsra-Mekdim-CV.pdf', approvalReference: 'Owner-approved CV preview, 2026-12-07'}
+  resume:{status: 'approved', label: 'Download CV (PDF)', assetPath: '/Yeabsra-Mekdim-CV.pdf', approvalReference: 'Owner-approved Swiss grid CV and skills revision, 2026-12-08'}
  },'Only the separately approved LinkedIn and email destinations; approved CV download');
  assert.ok(approvedContact&&approvedEmail,'Approved LinkedIn and email required');
  assert.ok(approvedResume);
