@@ -1,0 +1,1134 @@
+<svg class="iso-line" viewBox="-120 0 865 596" role="img" aria-label="Isometric cutaway of ten stations on a closed carrier loop" stroke-linejoin="round">
+<g opacity=".18" stroke-width=".75" stroke="currentColor" fill="none">
+<polyline points="-48.1,144.0 -148.6,202.0" fill="none" stroke="currentColor" stroke-width="0.7"/>
+<polyline points="-13.5,164.0 -113.9,222.0" fill="none" stroke="currentColor" stroke-width="0.7"/>
+<polyline points="21.2,184.0 -79.3,242.0" fill="none" stroke="currentColor" stroke-width="0.7"/>
+<polyline points="55.8,204.0 -44.6,262.0" fill="none" stroke="currentColor" stroke-width="0.7"/>
+<polyline points="90.5,224.0 -10.0,282.0" fill="none" stroke="currentColor" stroke-width="0.7"/>
+<polyline points="125.1,244.0 24.6,302.0" fill="none" stroke="currentColor" stroke-width="0.7"/>
+<polyline points="369.3,143.0 -4.8,359.0" fill="none" stroke="currentColor" stroke-width="0.7"/>
+<polyline points="404.0,163.0 29.8,379.0" fill="none" stroke="currentColor" stroke-width="0.7"/>
+<polyline points="438.6,183.0 64.5,399.0" fill="none" stroke="currentColor" stroke-width="0.7"/>
+<polyline points="473.2,203.0 99.1,419.0" fill="none" stroke="currentColor" stroke-width="0.7"/>
+<polyline points="507.9,223.0 133.8,439.0" fill="none" stroke="currentColor" stroke-width="0.7"/>
+<polyline points="542.5,243.0 168.4,459.0" fill="none" stroke="currentColor" stroke-width="0.7"/>
+<polyline points="577.2,263.0 203.0,479.0" fill="none" stroke="currentColor" stroke-width="0.7"/>
+<polyline points="611.8,283.0 237.7,499.0" fill="none" stroke="currentColor" stroke-width="0.7"/>
+<polyline points="646.4,303.0 272.3,519.0" fill="none" stroke="currentColor" stroke-width="0.7"/>
+<polyline points="681.1,323.0 307.0,539.0" fill="none" stroke="currentColor" stroke-width="0.7"/>
+<polyline points="715.7,343.0 341.6,559.0" fill="none" stroke="currentColor" stroke-width="0.7"/>
+<polyline points="750.4,363.0 376.2,579.0" fill="none" stroke="currentColor" stroke-width="0.7"/>
+<polyline points="358.9,149.0 740.0,369.0" fill="none" stroke="currentColor" stroke-width="0.7"/>
+<polyline points="324.3,169.0 705.3,389.0" fill="none" stroke="currentColor" stroke-width="0.7"/>
+<polyline points="289.6,189.0 670.7,409.0" fill="none" stroke="currentColor" stroke-width="0.7"/>
+<polyline points="255.0,209.0 636.1,429.0" fill="none" stroke="currentColor" stroke-width="0.7"/>
+<polyline points="220.4,229.0 601.4,449.0" fill="none" stroke="currentColor" stroke-width="0.7"/>
+<polyline points="185.7,249.0 566.8,469.0" fill="none" stroke="currentColor" stroke-width="0.7"/>
+<polyline points="-56.8,149.0 532.1,489.0" fill="none" stroke="currentColor" stroke-width="0.7"/>
+<polyline points="-91.4,169.0 497.5,509.0" fill="none" stroke="currentColor" stroke-width="0.7"/>
+<polyline points="-126.1,189.0 462.8,529.0" fill="none" stroke="currentColor" stroke-width="0.7"/>
+<polyline points="47.2,329.0 428.2,549.0" fill="none" stroke="currentColor" stroke-width="0.7"/>
+<polyline points="12.5,349.0 393.6,569.0" fill="none" stroke="currentColor" stroke-width="0.7"/>
+</g>
+<g data-topics="feeding" data-part="Tray loader">
+<path d="M373.8,153.5v4a5,2.88675 0 0 0 10,0v-4" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="378.8" cy="153.5" rx="5" ry="2.88675" fill="var(--p-surface)" stroke="currentColor"/>
+<polygon points="375.4,129.5 378.8,131.5 378.8,155.5 375.4,153.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="382.3,129.5 378.8,131.5 378.8,155.5 382.3,153.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="378.8,127.5 382.3,129.5 378.8,131.5 375.4,129.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<path d="M340.9,172.5v4a5,2.88675 0 0 0 10,0v-4" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="345.9" cy="172.5" rx="5" ry="2.88675" fill="var(--p-surface)" stroke="currentColor"/>
+<polygon points="342.5,148.5 345.9,150.5 345.9,174.5 342.5,172.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="349.4,148.5 345.9,150.5 345.9,174.5 349.4,172.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="345.9,146.5 349.4,148.5 345.9,150.5 342.5,148.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<path d="M408.5,173.5v4a5,2.88675 0 0 0 10,0v-4" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="413.5" cy="173.5" rx="5" ry="2.88675" fill="var(--p-surface)" stroke="currentColor"/>
+<polygon points="410.0,149.5 413.5,151.5 413.5,175.5 410.0,173.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="416.9,149.5 413.5,151.5 413.5,175.5 416.9,173.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="413.5,147.5 416.9,149.5 413.5,151.5 410.0,149.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<path d="M375.6,192.5v4a5,2.88675 0 0 0 10,0v-4" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="380.6" cy="192.5" rx="5" ry="2.88675" fill="var(--p-surface)" stroke="currentColor"/>
+<polygon points="377.1,168.5 380.6,170.5 380.6,194.5 377.1,192.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="384.0,168.5 380.6,170.5 380.6,194.5 384.0,192.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="380.6,166.5 384.0,168.5 380.6,170.5 377.1,168.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="332.9,131.0 379.7,158.0 379.7,178.0 332.9,151.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="426.5,131.0 379.7,158.0 379.7,178.0 426.5,151.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="379.7,104.0 426.5,131.0 379.7,158.0 332.9,131.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<g transform="translate(0 -18)">
+<polygon points="335.5,111.5 378.8,136.5 378.8,174.5 335.5,149.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="423.9,110.5 378.8,136.5 378.8,174.5 423.9,148.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="380.6,85.5 423.9,110.5 378.8,136.5 335.5,111.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="378.0,42.0 380.6,43.5 380.6,88.5 378.0,87.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="383.2,42.0 380.6,43.5 380.6,88.5 383.2,87.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="380.6,40.5 383.2,42.0 380.6,43.5 378.0,42.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="335.5,66.5 338.1,68.0 338.1,113.0 335.5,111.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="340.7,66.5 338.1,68.0 338.1,113.0 340.7,111.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="338.1,65.0 340.7,66.5 338.1,68.0 335.5,66.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="418.7,65.5 421.3,67.0 421.3,112.0 418.7,110.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="423.9,65.5 421.3,67.0 421.3,112.0 423.9,110.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="421.3,64.0 423.9,65.5 421.3,67.0 418.7,65.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="376.2,90.0 378.8,91.5 378.8,136.5 376.2,135.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="381.4,90.0 378.8,91.5 378.8,136.5 381.4,135.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="378.8,88.5 381.4,90.0 378.8,91.5 376.2,90.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="340.7,105.5 378.8,127.5 378.8,130.5 340.7,108.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="418.7,104.5 378.8,127.5 378.8,130.5 418.7,107.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="380.6,82.5 418.7,104.5 378.8,127.5 340.7,105.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="340.7,99.5 378.8,121.5 378.8,124.5 340.7,102.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="418.7,98.5 378.8,121.5 378.8,124.5 418.7,101.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="380.6,76.5 418.7,98.5 378.8,121.5 340.7,99.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="340.7,93.5 378.8,115.5 378.8,118.5 340.7,96.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="418.7,92.5 378.8,115.5 378.8,118.5 418.7,95.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="380.6,70.5 418.7,92.5 378.8,115.5 340.7,93.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="340.7,87.5 378.8,109.5 378.8,112.5 340.7,90.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="418.7,86.5 378.8,109.5 378.8,112.5 418.7,89.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="380.6,64.5 418.7,86.5 378.8,109.5 340.7,87.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="340.7,81.5 378.8,103.5 378.8,106.5 340.7,84.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="418.7,80.5 378.8,103.5 378.8,106.5 418.7,83.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="380.6,58.5 418.7,80.5 378.8,103.5 340.7,81.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="340.7,75.5 378.8,97.5 378.8,100.5 340.7,78.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="418.7,74.5 378.8,97.5 378.8,100.5 418.7,77.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="380.6,52.5 418.7,74.5 378.8,97.5 340.7,75.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<ellipse cx="379.7" cy="60.0" rx="3.7" ry="2" fill="currentColor"/>
+<ellipse cx="371.0" cy="65.0" rx="3.7" ry="2" fill="currentColor"/>
+<ellipse cx="362.4" cy="70.0" rx="3.7" ry="2" fill="currentColor"/>
+<ellipse cx="353.7" cy="75.0" rx="3.7" ry="2" fill="currentColor"/>
+<ellipse cx="388.4" cy="65.0" rx="3.7" ry="2" fill="currentColor"/>
+<ellipse cx="379.7" cy="70.0" rx="3.7" ry="2" fill="currentColor"/>
+<ellipse cx="371.0" cy="75.0" rx="3.7" ry="2" fill="currentColor"/>
+<ellipse cx="362.4" cy="80.0" rx="3.7" ry="2" fill="currentColor"/>
+<ellipse cx="397.0" cy="70.0" rx="3.7" ry="2" fill="currentColor"/>
+<ellipse cx="388.4" cy="75.0" rx="3.7" ry="2" fill="currentColor"/>
+<ellipse cx="379.7" cy="80.0" rx="3.7" ry="2" fill="currentColor"/>
+<ellipse cx="371.0" cy="85.0" rx="3.7" ry="2" fill="currentColor"/>
+<ellipse cx="405.7" cy="75.0" rx="3.7" ry="2" fill="currentColor"/>
+<ellipse cx="397.0" cy="80.0" rx="3.7" ry="2" fill="currentColor"/>
+<ellipse cx="388.4" cy="85.0" rx="3.7" ry="2" fill="currentColor"/>
+<ellipse cx="379.7" cy="90.0" rx="3.7" ry="2" fill="currentColor"/>
+</g>
+<polygon points="283.6,124.5 295.7,131.5 295.7,134.5 283.6,127.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="365.0,91.5 295.7,131.5 295.7,134.5 365.0,94.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="352.9,84.5 365.0,91.5 295.7,131.5 283.6,124.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="283.6,119.5 285.3,120.5 285.3,125.5 283.6,124.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="354.6,80.5 285.3,120.5 285.3,125.5 354.6,85.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="352.9,79.5 354.6,80.5 285.3,120.5 283.6,119.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="294.0,125.5 295.7,126.5 295.7,131.5 294.0,130.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="365.0,86.5 295.7,126.5 295.7,131.5 365.0,91.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="363.3,85.5 365.0,86.5 295.7,126.5 294.0,125.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<path d="M342.9,92.5v3a3,1.73205 0 0 0 6,0v-3" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="345.9" cy="92.5" rx="3" ry="1.73205" fill="var(--p-surface)" stroke="currentColor"/>
+<path d="M329.1,100.5v3a3,1.73205 0 0 0 6,0v-3" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="332.1" cy="100.5" rx="3" ry="1.73205" fill="var(--p-surface)" stroke="currentColor"/>
+<path d="M315.2,108.5v3a3,1.73205 0 0 0 6,0v-3" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="318.2" cy="108.5" rx="3" ry="1.73205" fill="var(--p-surface)" stroke="currentColor"/>
+<path d="M301.4,116.5v3a3,1.73205 0 0 0 6,0v-3" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="304.4" cy="116.5" rx="3" ry="1.73205" fill="var(--p-surface)" stroke="currentColor"/>
+</g>
+<g data-topics="feeding" data-part="Bowl feeder">
+<path d="M443.1,193.5v4a5,2.88675 0 0 0 10,0v-4" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="448.1" cy="193.5" rx="5" ry="2.88675" fill="var(--p-surface)" stroke="currentColor"/>
+<polygon points="444.7,169.5 448.1,171.5 448.1,195.5 444.7,193.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="451.6,169.5 448.1,171.5 448.1,195.5 451.6,193.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="448.1,167.5 451.6,169.5 448.1,171.5 444.7,169.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<path d="M410.2,212.5v4a5,2.88675 0 0 0 10,0v-4" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="415.2" cy="212.5" rx="5" ry="2.88675" fill="var(--p-surface)" stroke="currentColor"/>
+<polygon points="411.8,188.5 415.2,190.5 415.2,214.5 411.8,212.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="418.7,188.5 415.2,190.5 415.2,214.5 418.7,212.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="415.2,186.5 418.7,188.5 415.2,190.5 411.8,188.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<path d="M477.8,213.5v4a5,2.88675 0 0 0 10,0v-4" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="482.8" cy="213.5" rx="5" ry="2.88675" fill="var(--p-surface)" stroke="currentColor"/>
+<polygon points="479.3,189.5 482.8,191.5 482.8,215.5 479.3,213.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="486.2,189.5 482.8,191.5 482.8,215.5 486.2,213.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="482.8,187.5 486.2,189.5 482.8,191.5 479.3,189.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<path d="M444.9,232.5v4a5,2.88675 0 0 0 10,0v-4" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="449.9" cy="232.5" rx="5" ry="2.88675" fill="var(--p-surface)" stroke="currentColor"/>
+<polygon points="446.4,208.5 449.9,210.5 449.9,234.5 446.4,232.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="453.3,208.5 449.9,210.5 449.9,234.5 453.3,232.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="449.9,206.5 453.3,208.5 449.9,210.5 446.4,208.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="402.2,171.0 449.0,198.0 449.0,218.0 402.2,191.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="495.8,171.0 449.0,198.0 449.0,218.0 495.8,191.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="449.0,144.0 495.8,171.0 449.0,198.0 402.2,171.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<g transform="translate(0 -18)">
+<polygon points="410.9,152.0 449.0,174.0 449.0,211.0 410.9,189.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="487.1,152.0 449.0,174.0 449.0,211.0 487.1,189.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="449.0,130.0 487.1,152.0 449.0,174.0 410.9,152.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<path d="M426.0,144.0v8a23,13.279050000000002 0 0 0 46,0v-8" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="449.0" cy="144.0" rx="23" ry="13.279050000000002" fill="var(--p-surface)" stroke="currentColor"/>
+<path d="M419.0,128.0v15a30,17.320500000000003 0 0 0 60,0v-15" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="449.0" cy="128.0" rx="30" ry="17.320500000000003" fill="var(--p-surface)" stroke="currentColor"/>
+<path d="M422.0,127.0v1a27,15.588450000000002 0 0 0 54,0v-1" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="449.0" cy="127.0" rx="27" ry="15.588450000000002" fill="var(--p-surface)" stroke="currentColor"/>
+<polyline points="453.0,129.3 452.2,129.9 451.1,130.5 449.7,130.8 448.2,131.0 446.6,131.0 444.9,130.8 443.3,130.3 441.9,129.6 440.7,128.7 440.0,127.6 439.6,126.4 439.8,125.1 440.4,123.9 441.6,122.7 443.2,121.7 445.3,120.9 447.7,120.4 450.3,120.2 453.0,120.4 455.7,120.9 458.1,121.7 460.2,122.9 461.8,124.4 462.8,126.1 463.1,127.9 462.8,129.8 461.6,131.6 459.8,133.2 457.3,134.6 454.3,135.7 450.8,136.4 447.1,136.6 443.4,136.3 439.8,135.5 436.5,134.2 433.7,132.5 431.6,130.5 430.4,128.2 430.0,125.8 430.7,123.3 432.3,120.9 434.8,118.8 438.1,117.0 442.1,115.7 446.6,114.9 451.4,114.7 456.2,115.1 460.8,116.2 464.9,117.8 468.3,120.0 470.9,122.6 472.4,125.5 472.7,128.5 471.9,131.6 469.8,134.5 466.6,137.2" stroke="currentColor" stroke-width="1.6" fill="none"/>
+</g>
+<polygon points="352.9,164.5 365.0,171.5 365.0,174.5 352.9,167.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="434.3,131.5 365.0,171.5 365.0,174.5 434.3,134.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="422.1,124.5 434.3,131.5 365.0,171.5 352.9,164.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="352.9,159.5 354.6,160.5 354.6,165.5 352.9,164.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="423.9,120.5 354.6,160.5 354.6,165.5 423.9,125.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="422.1,119.5 423.9,120.5 354.6,160.5 352.9,159.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="363.3,165.5 365.0,166.5 365.0,171.5 363.3,170.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="434.3,126.5 365.0,166.5 365.0,171.5 434.3,131.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="432.5,125.5 434.3,126.5 365.0,166.5 363.3,165.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<path d="M412.2,132.5v3a3,1.73205 0 0 0 6,0v-3" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="415.2" cy="132.5" rx="3" ry="1.73205" fill="var(--p-surface)" stroke="currentColor"/>
+<path d="M398.4,140.5v3a3,1.73205 0 0 0 6,0v-3" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="401.4" cy="140.5" rx="3" ry="1.73205" fill="var(--p-surface)" stroke="currentColor"/>
+<path d="M384.5,148.5v3a3,1.73205 0 0 0 6,0v-3" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="387.5" cy="148.5" rx="3" ry="1.73205" fill="var(--p-surface)" stroke="currentColor"/>
+<path d="M370.6,156.5v3a3,1.73205 0 0 0 6,0v-3" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="373.6" cy="156.5" rx="3" ry="1.73205" fill="var(--p-surface)" stroke="currentColor"/>
+</g>
+<g data-topics="feeding" data-part="Bowl feeder">
+<path d="M512.4,233.5v4a5,2.88675 0 0 0 10,0v-4" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="517.4" cy="233.5" rx="5" ry="2.88675" fill="var(--p-surface)" stroke="currentColor"/>
+<polygon points="513.9,209.5 517.4,211.5 517.4,235.5 513.9,233.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="520.9,209.5 517.4,211.5 517.4,235.5 520.9,233.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="517.4,207.5 520.9,209.5 517.4,211.5 513.9,209.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<path d="M479.5,252.5v4a5,2.88675 0 0 0 10,0v-4" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="484.5" cy="252.5" rx="5" ry="2.88675" fill="var(--p-surface)" stroke="currentColor"/>
+<polygon points="481.0,228.5 484.5,230.5 484.5,254.5 481.0,252.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="488.0,228.5 484.5,230.5 484.5,254.5 488.0,252.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="484.5,226.5 488.0,228.5 484.5,230.5 481.0,228.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<path d="M547.0,253.5v4a5,2.88675 0 0 0 10,0v-4" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="552.0" cy="253.5" rx="5" ry="2.88675" fill="var(--p-surface)" stroke="currentColor"/>
+<polygon points="548.6,229.5 552.0,231.5 552.0,255.5 548.6,253.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="555.5,229.5 552.0,231.5 552.0,255.5 555.5,253.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="552.0,227.5 555.5,229.5 552.0,231.5 548.6,229.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<path d="M514.1,272.5v4a5,2.88675 0 0 0 10,0v-4" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="519.1" cy="272.5" rx="5" ry="2.88675" fill="var(--p-surface)" stroke="currentColor"/>
+<polygon points="515.7,248.5 519.1,250.5 519.1,274.5 515.7,272.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="522.6,248.5 519.1,250.5 519.1,274.5 522.6,272.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="519.1,246.5 522.6,248.5 519.1,250.5 515.7,248.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="471.5,211.0 518.3,238.0 518.3,258.0 471.5,231.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="565.0,211.0 518.3,238.0 518.3,258.0 565.0,231.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="518.3,184.0 565.0,211.0 518.3,238.0 471.5,211.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<g transform="translate(0 -18)">
+<polygon points="480.2,192.0 518.3,214.0 518.3,251.0 480.2,229.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="556.4,192.0 518.3,214.0 518.3,251.0 556.4,229.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="518.3,170.0 556.4,192.0 518.3,214.0 480.2,192.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<path d="M495.29999999999995,184.0v8a23,13.279050000000002 0 0 0 46,0v-8" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="518.3" cy="184.0" rx="23" ry="13.279050000000002" fill="var(--p-surface)" stroke="currentColor"/>
+<path d="M488.29999999999995,168.0v15a30,17.320500000000003 0 0 0 60,0v-15" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="518.3" cy="168.0" rx="30" ry="17.320500000000003" fill="var(--p-surface)" stroke="currentColor"/>
+<path d="M491.29999999999995,167.0v1a27,15.588450000000002 0 0 0 54,0v-1" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="518.3" cy="167.0" rx="27" ry="15.588450000000002" fill="var(--p-surface)" stroke="currentColor"/>
+<polyline points="522.3,169.3 521.5,169.9 520.4,170.5 519.0,170.8 517.5,171.0 515.8,171.0 514.2,170.8 512.6,170.3 511.2,169.6 510.0,168.7 509.2,167.6 508.9,166.4 509.0,165.1 509.7,163.9 510.9,162.7 512.5,161.7 514.6,160.9 517.0,160.4 519.6,160.2 522.3,160.4 524.9,160.9 527.4,161.7 529.5,162.9 531.1,164.4 532.1,166.1 532.4,167.9 532.0,169.8 530.9,171.6 529.1,173.2 526.6,174.6 523.5,175.7 520.1,176.4 516.4,176.6 512.7,176.3 509.0,175.5 505.8,174.2 503.0,172.5 500.9,170.5 499.7,168.2 499.3,165.8 500.0,163.3 501.5,160.9 504.1,158.8 507.4,157.0 511.4,155.7 515.9,154.9 520.7,154.7 525.5,155.1 530.1,156.2 534.2,157.8 537.6,160.0 540.2,162.6 541.7,165.5 542.0,168.5 541.1,171.6 539.1,174.5 535.9,177.2" stroke="currentColor" stroke-width="1.6" fill="none"/>
+</g>
+<polygon points="422.1,204.5 434.3,211.5 434.3,214.5 422.1,207.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="503.5,171.5 434.3,211.5 434.3,214.5 503.5,174.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="491.4,164.5 503.5,171.5 434.3,211.5 422.1,204.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="422.1,199.5 423.9,200.5 423.9,205.5 422.1,204.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="493.2,160.5 423.9,200.5 423.9,205.5 493.2,165.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="491.4,159.5 493.2,160.5 423.9,200.5 422.1,199.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="432.5,205.5 434.3,206.5 434.3,211.5 432.5,210.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="503.5,166.5 434.3,206.5 434.3,211.5 503.5,171.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="501.8,165.5 503.5,166.5 434.3,206.5 432.5,205.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<path d="M481.5,172.5v3a3,1.73205 0 0 0 6,0v-3" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="484.5" cy="172.5" rx="3" ry="1.73205" fill="var(--p-surface)" stroke="currentColor"/>
+<path d="M467.6,180.5v3a3,1.73205 0 0 0 6,0v-3" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="470.6" cy="180.5" rx="3" ry="1.73205" fill="var(--p-surface)" stroke="currentColor"/>
+<path d="M453.8,188.5v3a3,1.73205 0 0 0 6,0v-3" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="456.8" cy="188.5" rx="3" ry="1.73205" fill="var(--p-surface)" stroke="currentColor"/>
+<path d="M439.9,196.5v3a3,1.73205 0 0 0 6,0v-3" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="442.9" cy="196.5" rx="3" ry="1.73205" fill="var(--p-surface)" stroke="currentColor"/>
+</g>
+<g data-topics="feeding" data-part="Tray loader">
+<path d="M651.0,313.5v4a5,2.88675 0 0 0 10,0v-4" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="656.0" cy="313.5" rx="5" ry="2.88675" fill="var(--p-surface)" stroke="currentColor"/>
+<polygon points="652.5,289.5 656.0,291.5 656.0,315.5 652.5,313.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="659.4,289.5 656.0,291.5 656.0,315.5 659.4,313.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="656.0,287.5 659.4,289.5 656.0,291.5 652.5,289.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<path d="M618.1,332.5v4a5,2.88675 0 0 0 10,0v-4" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="623.1" cy="332.5" rx="5" ry="2.88675" fill="var(--p-surface)" stroke="currentColor"/>
+<polygon points="619.6,308.5 623.1,310.5 623.1,334.5 619.6,332.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="626.5,308.5 623.1,310.5 623.1,334.5 626.5,332.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="623.1,306.5 626.5,308.5 623.1,310.5 619.6,308.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<path d="M685.6,333.5v4a5,2.88675 0 0 0 10,0v-4" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="690.6" cy="333.5" rx="5" ry="2.88675" fill="var(--p-surface)" stroke="currentColor"/>
+<polygon points="687.1,309.5 690.6,311.5 690.6,335.5 687.1,333.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="694.1,309.5 690.6,311.5 690.6,335.5 694.1,333.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="690.6,307.5 694.1,309.5 690.6,311.5 687.1,309.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<path d="M652.7,352.5v4a5,2.88675 0 0 0 10,0v-4" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="657.7" cy="352.5" rx="5" ry="2.88675" fill="var(--p-surface)" stroke="currentColor"/>
+<polygon points="654.2,328.5 657.7,330.5 657.7,354.5 654.2,352.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="661.2,328.5 657.7,330.5 657.7,354.5 661.2,352.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="657.7,326.5 661.2,328.5 657.7,330.5 654.2,328.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="610.1,291.0 656.8,318.0 656.8,338.0 610.1,311.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="703.6,291.0 656.8,318.0 656.8,338.0 703.6,311.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="656.8,264.0 703.6,291.0 656.8,318.0 610.1,291.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<g transform="translate(0 -18)">
+<polygon points="612.7,271.5 656.0,296.5 656.0,334.5 612.7,309.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="701.0,270.5 656.0,296.5 656.0,334.5 701.0,308.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="657.7,245.5 701.0,270.5 656.0,296.5 612.7,271.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="655.1,202.0 657.7,203.5 657.7,248.5 655.1,247.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="660.3,202.0 657.7,203.5 657.7,248.5 660.3,247.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="657.7,200.5 660.3,202.0 657.7,203.5 655.1,202.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="612.7,226.5 615.3,228.0 615.3,273.0 612.7,271.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="617.9,226.5 615.3,228.0 615.3,273.0 617.9,271.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="615.3,225.0 617.9,226.5 615.3,228.0 612.7,226.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="695.8,225.5 698.4,227.0 698.4,272.0 695.8,270.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="701.0,225.5 698.4,227.0 698.4,272.0 701.0,270.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="698.4,224.0 701.0,225.5 698.4,227.0 695.8,225.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="653.4,250.0 656.0,251.5 656.0,296.5 653.4,295.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="658.6,250.0 656.0,251.5 656.0,296.5 658.6,295.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="656.0,248.5 658.6,250.0 656.0,251.5 653.4,250.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="617.9,265.5 656.0,287.5 656.0,290.5 617.9,268.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="695.8,264.5 656.0,287.5 656.0,290.5 695.8,267.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="657.7,242.5 695.8,264.5 656.0,287.5 617.9,265.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="617.9,259.5 656.0,281.5 656.0,284.5 617.9,262.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="695.8,258.5 656.0,281.5 656.0,284.5 695.8,261.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="657.7,236.5 695.8,258.5 656.0,281.5 617.9,259.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="617.9,253.5 656.0,275.5 656.0,278.5 617.9,256.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="695.8,252.5 656.0,275.5 656.0,278.5 695.8,255.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="657.7,230.5 695.8,252.5 656.0,275.5 617.9,253.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="617.9,247.5 656.0,269.5 656.0,272.5 617.9,250.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="695.8,246.5 656.0,269.5 656.0,272.5 695.8,249.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="657.7,224.5 695.8,246.5 656.0,269.5 617.9,247.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="617.9,241.5 656.0,263.5 656.0,266.5 617.9,244.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="695.8,240.5 656.0,263.5 656.0,266.5 695.8,243.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="657.7,218.5 695.8,240.5 656.0,263.5 617.9,241.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="617.9,235.5 656.0,257.5 656.0,260.5 617.9,238.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="695.8,234.5 656.0,257.5 656.0,260.5 695.8,237.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="657.7,212.5 695.8,234.5 656.0,257.5 617.9,235.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<ellipse cx="656.8" cy="220.0" rx="3.7" ry="2" fill="currentColor"/>
+<ellipse cx="648.2" cy="225.0" rx="3.7" ry="2" fill="currentColor"/>
+<ellipse cx="639.5" cy="230.0" rx="3.7" ry="2" fill="currentColor"/>
+<ellipse cx="630.9" cy="235.0" rx="3.7" ry="2" fill="currentColor"/>
+<ellipse cx="665.5" cy="225.0" rx="3.7" ry="2" fill="currentColor"/>
+<ellipse cx="656.8" cy="230.0" rx="3.7" ry="2" fill="currentColor"/>
+<ellipse cx="648.2" cy="235.0" rx="3.7" ry="2" fill="currentColor"/>
+<ellipse cx="639.5" cy="240.0" rx="3.7" ry="2" fill="currentColor"/>
+<ellipse cx="674.2" cy="230.0" rx="3.7" ry="2" fill="currentColor"/>
+<ellipse cx="665.5" cy="235.0" rx="3.7" ry="2" fill="currentColor"/>
+<ellipse cx="656.8" cy="240.0" rx="3.7" ry="2" fill="currentColor"/>
+<ellipse cx="648.2" cy="245.0" rx="3.7" ry="2" fill="currentColor"/>
+<ellipse cx="682.8" cy="235.0" rx="3.7" ry="2" fill="currentColor"/>
+<ellipse cx="674.2" cy="240.0" rx="3.7" ry="2" fill="currentColor"/>
+<ellipse cx="665.5" cy="245.0" rx="3.7" ry="2" fill="currentColor"/>
+<ellipse cx="656.8" cy="250.0" rx="3.7" ry="2" fill="currentColor"/>
+</g>
+<polygon points="560.7,284.5 572.8,291.5 572.8,294.5 560.7,287.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="642.1,251.5 572.8,291.5 572.8,294.5 642.1,254.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="630.0,244.5 642.1,251.5 572.8,291.5 560.7,284.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="560.7,279.5 562.4,280.5 562.4,285.5 560.7,284.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="631.7,240.5 562.4,280.5 562.4,285.5 631.7,245.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="630.0,239.5 631.7,240.5 562.4,280.5 560.7,279.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="571.1,285.5 572.8,286.5 572.8,291.5 571.1,290.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="642.1,246.5 572.8,286.5 572.8,291.5 642.1,251.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="640.4,245.5 642.1,246.5 572.8,286.5 571.1,285.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<path d="M620.1,252.5v3a3,1.73205 0 0 0 6,0v-3" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="623.1" cy="252.5" rx="3" ry="1.73205" fill="var(--p-surface)" stroke="currentColor"/>
+<path d="M606.2,260.5v3a3,1.73205 0 0 0 6,0v-3" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="609.2" cy="260.5" rx="3" ry="1.73205" fill="var(--p-surface)" stroke="currentColor"/>
+<path d="M592.3,268.5v3a3,1.73205 0 0 0 6,0v-3" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="595.3" cy="268.5" rx="3" ry="1.73205" fill="var(--p-surface)" stroke="currentColor"/>
+<path d="M578.5,276.5v3a3,1.73205 0 0 0 6,0v-3" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="581.5" cy="276.5" rx="3" ry="1.73205" fill="var(--p-surface)" stroke="currentColor"/>
+</g>
+<g transform="translate(-55.426 -32)">
+<g data-topics="unloading">
+<path d="M4.6,198.5v4a7,4.04145 0 0 0 14,0v-4" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="11.6" cy="198.5" rx="7" ry="4.04145" fill="var(--p-surface)" stroke="currentColor"/>
+<polygon points="6.5,160.5 11.6,163.5 11.6,201.5 6.5,198.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="16.8,160.5 11.6,163.5 11.6,201.5 16.8,198.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="11.6,157.5 16.8,160.5 11.6,163.5 6.5,160.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<path d="M-36.9,222.5v4a7,4.04145 0 0 0 14,0v-4" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="-29.9" cy="222.5" rx="7" ry="4.04145" fill="var(--p-surface)" stroke="currentColor"/>
+<polygon points="-35.1,184.5 -29.9,187.5 -29.9,225.5 -35.1,222.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="-24.7,184.5 -29.9,187.5 -29.9,225.5 -24.7,222.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="-29.9,181.5 -24.7,184.5 -29.9,187.5 -35.1,184.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<path d="M79.1,241.5v4a7,4.04145 0 0 0 14,0v-4" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="86.1" cy="241.5" rx="7" ry="4.04145" fill="var(--p-surface)" stroke="currentColor"/>
+<polygon points="80.9,203.5 86.1,206.5 86.1,244.5 80.9,241.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="91.3,203.5 86.1,206.5 86.1,244.5 91.3,241.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="86.1,200.5 91.3,203.5 86.1,206.5 80.9,203.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<path d="M37.6,265.5v4a7,4.04145 0 0 0 14,0v-4" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="44.6" cy="265.5" rx="7" ry="4.04145" fill="var(--p-surface)" stroke="currentColor"/>
+<polygon points="39.4,227.5 44.6,230.5 44.6,268.5 39.4,265.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="49.8,227.5 44.6,230.5 44.6,268.5 49.8,265.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="44.6,224.5 49.8,227.5 44.6,230.5 39.4,227.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="6.5,183.5 86.1,229.5 86.1,234.5 6.5,188.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="91.3,226.5 86.1,229.5 86.1,234.5 91.3,231.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="11.6,180.5 91.3,226.5 86.1,229.5 6.5,183.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="-35.1,207.5 44.6,253.5 44.6,258.5 -35.1,212.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="49.8,250.5 44.6,253.5 44.6,258.5 49.8,255.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="-29.9,204.5 49.8,250.5 44.6,253.5 -35.1,207.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="-35.1,207.5 -29.9,210.5 -29.9,215.5 -35.1,212.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="16.8,183.5 -29.9,210.5 -29.9,215.5 16.8,188.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="11.6,180.5 16.8,183.5 -29.9,210.5 -35.1,207.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="39.4,250.5 44.6,253.5 44.6,258.5 39.4,255.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="91.3,226.5 44.6,253.5 44.6,258.5 91.3,231.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="86.1,223.5 91.3,226.5 44.6,253.5 39.4,250.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="-40.3,180.5 44.6,229.5 44.6,235.5 -40.3,186.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="96.5,199.5 44.6,229.5 44.6,235.5 96.5,205.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="11.6,150.5 96.5,199.5 44.6,229.5 -40.3,180.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="37.6,166.5 169.3,242.5 169.3,246.5 37.6,170.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="184.9,233.5 169.3,242.5 169.3,246.5 184.9,237.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="53.2,157.5 184.9,233.5 169.3,242.5 37.6,166.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="51.5,154.5 183.1,230.5 183.1,234.5 51.5,158.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="184.9,229.5 183.1,230.5 183.1,234.5 184.9,233.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="53.2,153.5 184.9,229.5 183.1,230.5 51.5,154.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="37.6,162.5 169.3,238.5 169.3,242.5 37.6,166.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="171.0,237.5 169.3,238.5 169.3,242.5 171.0,241.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="39.4,161.5 171.0,237.5 169.3,238.5 37.6,162.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<g transform="translate(0 -18)">
+<polygon points="1.3,180.5 44.6,205.5 44.6,243.5 1.3,218.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="89.6,179.5 44.6,205.5 44.6,243.5 89.6,217.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="46.3,154.5 89.6,179.5 44.6,205.5 1.3,180.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="43.7,111.0 46.3,112.5 46.3,157.5 43.7,156.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="48.9,111.0 46.3,112.5 46.3,157.5 48.9,156.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="46.3,109.5 48.9,111.0 46.3,112.5 43.7,111.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="1.3,135.5 3.9,137.0 3.9,182.0 1.3,180.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="6.5,135.5 3.9,137.0 3.9,182.0 6.5,180.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="3.9,134.0 6.5,135.5 3.9,137.0 1.3,135.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="84.4,134.5 87.0,136.0 87.0,181.0 84.4,179.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="89.6,134.5 87.0,136.0 87.0,181.0 89.6,179.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="87.0,133.0 89.6,134.5 87.0,136.0 84.4,134.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="42.0,159.0 44.6,160.5 44.6,205.5 42.0,204.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="47.2,159.0 44.6,160.5 44.6,205.5 47.2,204.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="44.6,157.5 47.2,159.0 44.6,160.5 42.0,159.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="6.5,174.5 44.6,196.5 44.6,199.5 6.5,177.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="84.4,173.5 44.6,196.5 44.6,199.5 84.4,176.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="46.3,151.5 84.4,173.5 44.6,196.5 6.5,174.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="6.5,168.5 44.6,190.5 44.6,193.5 6.5,171.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="84.4,167.5 44.6,190.5 44.6,193.5 84.4,170.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="46.3,145.5 84.4,167.5 44.6,190.5 6.5,168.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="6.5,162.5 44.6,184.5 44.6,187.5 6.5,165.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="84.4,161.5 44.6,184.5 44.6,187.5 84.4,164.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="46.3,139.5 84.4,161.5 44.6,184.5 6.5,162.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="6.5,156.5 44.6,178.5 44.6,181.5 6.5,159.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="84.4,155.5 44.6,178.5 44.6,181.5 84.4,158.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="46.3,133.5 84.4,155.5 44.6,178.5 6.5,156.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="6.5,150.5 44.6,172.5 44.6,175.5 6.5,153.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="84.4,149.5 44.6,172.5 44.6,175.5 84.4,152.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="46.3,127.5 84.4,149.5 44.6,172.5 6.5,150.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="6.5,144.5 44.6,166.5 44.6,169.5 6.5,147.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="84.4,143.5 44.6,166.5 44.6,169.5 84.4,146.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="46.3,121.5 84.4,143.5 44.6,166.5 6.5,144.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<ellipse cx="45.4" cy="129.0" rx="3.7" ry="2" fill="currentColor"/>
+<ellipse cx="36.8" cy="134.0" rx="3.7" ry="2" fill="currentColor"/>
+<ellipse cx="28.1" cy="139.0" rx="3.7" ry="2" fill="currentColor"/>
+<ellipse cx="19.4" cy="144.0" rx="3.7" ry="2" fill="currentColor"/>
+<ellipse cx="54.1" cy="134.0" rx="3.7" ry="2" fill="currentColor"/>
+<ellipse cx="45.4" cy="139.0" rx="3.7" ry="2" fill="currentColor"/>
+<ellipse cx="36.8" cy="144.0" rx="3.7" ry="2" fill="currentColor"/>
+<ellipse cx="28.1" cy="149.0" rx="3.7" ry="2" fill="currentColor"/>
+<ellipse cx="62.7" cy="139.0" rx="3.7" ry="2" fill="currentColor"/>
+<ellipse cx="54.1" cy="144.0" rx="3.7" ry="2" fill="currentColor"/>
+<ellipse cx="45.4" cy="149.0" rx="3.7" ry="2" fill="currentColor"/>
+<ellipse cx="36.8" cy="154.0" rx="3.7" ry="2" fill="currentColor"/>
+<ellipse cx="71.4" cy="144.0" rx="3.7" ry="2" fill="currentColor"/>
+<ellipse cx="62.7" cy="149.0" rx="3.7" ry="2" fill="currentColor"/>
+<ellipse cx="54.1" cy="154.0" rx="3.7" ry="2" fill="currentColor"/>
+<ellipse cx="45.4" cy="159.0" rx="3.7" ry="2" fill="currentColor"/>
+</g>
+</g>
+<g data-topics="labeling">
+<polygon points="-28.2,152.5 5.6,172.0 5.6,196.0 -28.2,176.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="38.5,153.0 5.6,172.0 5.6,196.0 38.5,177.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="4.7,133.5 38.5,153.0 5.6,172.0 -28.2,152.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="-23.0,132.5 -18.7,135.0 -18.7,155.0 -23.0,152.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="6.5,120.5 -18.7,135.0 -18.7,155.0 6.5,140.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="2.1,118.0 6.5,120.5 -18.7,135.0 -23.0,132.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<path d="M2.8000000000000007,128.0v20a8,4.6188 0 0 0 16,0v-20" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="10.8" cy="128.0" rx="8" ry="4.6188" fill="var(--p-surface)" stroke="currentColor"/>
+<path d="M-12.7,137.5v20a7,4.04145 0 0 0 14,0v-20" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="-5.7" cy="137.5" rx="7" ry="4.04145" fill="var(--p-surface)" stroke="currentColor"/>
+<polygon points="1.3,142.5 22.9,155.0 22.9,160.0 1.3,147.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="28.1,152.0 22.9,155.0 22.9,160.0 28.1,157.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="6.5,139.5 28.1,152.0 22.9,155.0 1.3,142.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+</g>
+</g>
+<path d="M246.1,211.5v4a8,4.6188 0 0 0 16,0v-4" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="254.1" cy="211.5" rx="8" ry="4.6188" fill="var(--p-surface)" stroke="currentColor"/>
+<path d="M251.1,199.5v12a3,1.73205 0 0 0 6,0v-12" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="254.1" cy="199.5" rx="3" ry="1.73205" fill="var(--p-surface)" stroke="currentColor"/>
+<path d="M87.7,303.0v4a8,4.6188 0 0 0 16,0v-4" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="95.7" cy="303.0" rx="8" ry="4.6188" fill="var(--p-surface)" stroke="currentColor"/>
+<path d="M92.7,291.0v12a3,1.73205 0 0 0 6,0v-12" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="95.7" cy="291.0" rx="3" ry="1.73205" fill="var(--p-surface)" stroke="currentColor"/>
+<path d="M327.5,258.5v4a8,4.6188 0 0 0 16,0v-4" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="335.5" cy="258.5" rx="8" ry="4.6188" fill="var(--p-surface)" stroke="currentColor"/>
+<path d="M332.5,246.5v12a3,1.73205 0 0 0 6,0v-12" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="335.5" cy="246.5" rx="3" ry="1.73205" fill="var(--p-surface)" stroke="currentColor"/>
+<path d="M169.1,350.0v4a8,4.6188 0 0 0 16,0v-4" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="177.1" cy="350.0" rx="8" ry="4.6188" fill="var(--p-surface)" stroke="currentColor"/>
+<path d="M174.1,338.0v12a3,1.73205 0 0 0 6,0v-12" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="177.1" cy="338.0" rx="3" ry="1.73205" fill="var(--p-surface)" stroke="currentColor"/>
+<path d="M414.1,308.5v4a8,4.6188 0 0 0 16,0v-4" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="422.1" cy="308.5" rx="8" ry="4.6188" fill="var(--p-surface)" stroke="currentColor"/>
+<path d="M419.1,296.5v12a3,1.73205 0 0 0 6,0v-12" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="422.1" cy="296.5" rx="3" ry="1.73205" fill="var(--p-surface)" stroke="currentColor"/>
+<path d="M255.7,400.0v4a8,4.6188 0 0 0 16,0v-4" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="263.7" cy="400.0" rx="8" ry="4.6188" fill="var(--p-surface)" stroke="currentColor"/>
+<path d="M260.7,388.0v12a3,1.73205 0 0 0 6,0v-12" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="263.7" cy="388.0" rx="3" ry="1.73205" fill="var(--p-surface)" stroke="currentColor"/>
+<path d="M500.7,358.5v4a8,4.6188 0 0 0 16,0v-4" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="508.7" cy="358.5" rx="8" ry="4.6188" fill="var(--p-surface)" stroke="currentColor"/>
+<path d="M505.7,346.5v12a3,1.73205 0 0 0 6,0v-12" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="508.7" cy="346.5" rx="3" ry="1.73205" fill="var(--p-surface)" stroke="currentColor"/>
+<path d="M342.3,450.0v4a8,4.6188 0 0 0 16,0v-4" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="350.3" cy="450.0" rx="8" ry="4.6188" fill="var(--p-surface)" stroke="currentColor"/>
+<path d="M347.3,438.0v12a3,1.73205 0 0 0 6,0v-12" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="350.3" cy="438.0" rx="3" ry="1.73205" fill="var(--p-surface)" stroke="currentColor"/>
+<path d="M578.7,403.5v4a8,4.6188 0 0 0 16,0v-4" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="586.7" cy="403.5" rx="8" ry="4.6188" fill="var(--p-surface)" stroke="currentColor"/>
+<path d="M583.7,391.5v12a3,1.73205 0 0 0 6,0v-12" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="586.7" cy="391.5" rx="3" ry="1.73205" fill="var(--p-surface)" stroke="currentColor"/>
+<path d="M420.2,495.0v4a8,4.6188 0 0 0 16,0v-4" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="428.2" cy="495.0" rx="8" ry="4.6188" fill="var(--p-surface)" stroke="currentColor"/>
+<path d="M425.2,483.0v12a3,1.73205 0 0 0 6,0v-12" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="428.2" cy="483.0" rx="3" ry="1.73205" fill="var(--p-surface)" stroke="currentColor"/>
+<polygon points="87.0,283.0 428.2,480.0 428.2,492.0 87.0,295.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="596.2,383.0 428.2,480.0 428.2,492.0 596.2,395.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="255.0,186.0 596.2,383.0 428.2,480.0 87.0,283.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="81.8,243.0 428.2,443.0 428.2,485.0 81.8,285.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="601.4,343.0 428.2,443.0 428.2,485.0 601.4,385.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="255.0,143.0 601.4,343.0 428.2,443.0 81.8,243.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="81.8,247.0 147.6,285.0 147.6,323.0 81.8,285.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="149.3,284.0 147.6,285.0 147.6,323.0 149.3,322.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="83.5,246.0 149.3,284.0 147.6,285.0 81.8,247.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="134.6,285.5 137.2,287.0 137.2,297.0 134.6,295.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="139.0,286.0 137.2,287.0 137.2,297.0 139.0,296.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="136.4,284.5 139.0,286.0 137.2,287.0 134.6,285.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polyline points="86.1,280.5 101.7,289.5" fill="none" stroke="currentColor" stroke-width="0.8"/>
+<polyline points="86.1,277.5 101.7,286.5" fill="none" stroke="currentColor" stroke-width="0.8"/>
+<polyline points="86.1,274.5 101.7,283.5" fill="none" stroke="currentColor" stroke-width="0.8"/>
+<polyline points="86.1,271.5 101.7,280.5" fill="none" stroke="currentColor" stroke-width="0.8"/>
+<polygon points="151.1,287.0 216.9,325.0 216.9,363.0 151.1,325.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="218.6,324.0 216.9,325.0 216.9,363.0 218.6,362.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="152.8,286.0 218.6,324.0 216.9,325.0 151.1,287.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="203.9,325.5 206.5,327.0 206.5,337.0 203.9,335.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="208.2,326.0 206.5,327.0 206.5,337.0 208.2,336.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="205.6,324.5 208.2,326.0 206.5,327.0 203.9,325.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polyline points="155.4,320.5 171.0,329.5" fill="none" stroke="currentColor" stroke-width="0.8"/>
+<polyline points="155.4,317.5 171.0,326.5" fill="none" stroke="currentColor" stroke-width="0.8"/>
+<polyline points="155.4,314.5 171.0,323.5" fill="none" stroke="currentColor" stroke-width="0.8"/>
+<polyline points="155.4,311.5 171.0,320.5" fill="none" stroke="currentColor" stroke-width="0.8"/>
+<polygon points="220.4,327.0 286.2,365.0 286.2,403.0 220.4,365.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="287.9,364.0 286.2,365.0 286.2,403.0 287.9,402.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="222.1,326.0 287.9,364.0 286.2,365.0 220.4,327.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="273.2,365.5 275.8,367.0 275.8,377.0 273.2,375.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="277.5,366.0 275.8,367.0 275.8,377.0 277.5,376.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="274.9,364.5 277.5,366.0 275.8,367.0 273.2,365.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polyline points="224.7,360.5 240.3,369.5" fill="none" stroke="currentColor" stroke-width="0.8"/>
+<polyline points="224.7,357.5 240.3,366.5" fill="none" stroke="currentColor" stroke-width="0.8"/>
+<polyline points="224.7,354.5 240.3,363.5" fill="none" stroke="currentColor" stroke-width="0.8"/>
+<polyline points="224.7,351.5 240.3,360.5" fill="none" stroke="currentColor" stroke-width="0.8"/>
+<polygon points="289.6,367.0 355.5,405.0 355.5,443.0 289.6,405.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="357.2,404.0 355.5,405.0 355.5,443.0 357.2,442.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="291.4,366.0 357.2,404.0 355.5,405.0 289.6,367.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="342.5,405.5 345.1,407.0 345.1,417.0 342.5,415.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="346.8,406.0 345.1,407.0 345.1,417.0 346.8,416.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="344.2,404.5 346.8,406.0 345.1,407.0 342.5,405.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polyline points="294.0,400.5 309.6,409.5" fill="none" stroke="currentColor" stroke-width="0.8"/>
+<polyline points="294.0,397.5 309.6,406.5" fill="none" stroke="currentColor" stroke-width="0.8"/>
+<polyline points="294.0,394.5 309.6,403.5" fill="none" stroke="currentColor" stroke-width="0.8"/>
+<polyline points="294.0,391.5 309.6,400.5" fill="none" stroke="currentColor" stroke-width="0.8"/>
+<polygon points="358.9,407.0 424.7,445.0 424.7,483.0 358.9,445.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="426.5,444.0 424.7,445.0 424.7,483.0 426.5,482.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="360.7,406.0 426.5,444.0 424.7,445.0 358.9,407.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="411.8,445.5 414.3,447.0 414.3,457.0 411.8,455.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="416.1,446.0 414.3,447.0 414.3,457.0 416.1,456.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="413.5,444.5 416.1,446.0 414.3,447.0 411.8,445.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polyline points="363.3,440.5 378.8,449.5" fill="none" stroke="currentColor" stroke-width="0.8"/>
+<polyline points="363.3,437.5 378.8,446.5" fill="none" stroke="currentColor" stroke-width="0.8"/>
+<polyline points="363.3,434.5 378.8,443.5" fill="none" stroke="currentColor" stroke-width="0.8"/>
+<polyline points="363.3,431.5 378.8,440.5" fill="none" stroke="currentColor" stroke-width="0.8"/>
+<polygon points="516.5,394.0 518.3,395.0 518.3,433.0 516.5,432.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="601.4,347.0 518.3,395.0 518.3,433.0 601.4,385.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="599.7,346.0 601.4,347.0 518.3,395.0 516.5,394.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="591.9,361.5 593.6,362.5 593.6,376.5 591.9,375.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="596.2,361.0 593.6,362.5 593.6,376.5 596.2,375.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="594.5,360.0 596.2,361.0 593.6,362.5 591.9,361.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="429.9,444.0 431.7,445.0 431.7,483.0 429.9,482.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="514.8,397.0 431.7,445.0 431.7,483.0 514.8,435.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="513.1,396.0 514.8,397.0 431.7,445.0 429.9,444.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="505.3,411.5 507.0,412.5 507.0,426.5 505.3,425.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="509.6,411.0 507.0,412.5 507.0,426.5 509.6,425.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="507.9,410.0 509.6,411.0 507.0,412.5 505.3,411.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="78.3,238.0 428.2,440.0 428.2,446.0 78.3,244.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="604.9,338.0 428.2,440.0 428.2,446.0 604.9,344.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="255.0,136.0 604.9,338.0 428.2,440.0 78.3,238.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<g data-topics="safety">
+<polygon points="250.7,34.5 254.1,36.5 254.1,140.5 250.7,138.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="257.6,34.5 254.1,36.5 254.1,140.5 257.6,138.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="254.1,32.5 257.6,34.5 254.1,36.5 250.7,34.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="320.0,74.5 323.4,76.5 323.4,180.5 320.0,178.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="326.9,74.5 323.4,76.5 323.4,180.5 326.9,178.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="323.4,72.5 326.9,74.5 323.4,76.5 320.0,74.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="389.2,114.5 392.7,116.5 392.7,220.5 389.2,218.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="396.2,114.5 392.7,116.5 392.7,220.5 396.2,218.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="392.7,112.5 396.2,114.5 392.7,116.5 389.2,114.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="458.5,154.5 462.0,156.5 462.0,260.5 458.5,258.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="465.4,154.5 462.0,156.5 462.0,260.5 465.4,258.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="462.0,152.5 465.4,154.5 462.0,156.5 458.5,154.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="527.8,194.5 531.3,196.5 531.3,300.5 527.8,298.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="534.7,194.5 531.3,196.5 531.3,300.5 534.7,298.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="531.3,192.5 534.7,194.5 531.3,196.5 527.8,194.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="597.1,234.5 600.5,236.5 600.5,340.5 597.1,338.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="604.0,234.5 600.5,236.5 600.5,340.5 604.0,338.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="600.5,232.5 604.0,234.5 600.5,236.5 597.1,234.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polyline points="258.5,137.0 258.5,45.0 320.8,81.0 320.8,173.0 258.5,137.0" fill="none" stroke="currentColor" stroke-width="1"/>
+<polygon points="278.4,115.5 295.7,125.5 295.7,140.5 278.4,130.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="300.9,122.5 295.7,125.5 295.7,140.5 300.9,137.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="283.6,112.5 300.9,122.5 295.7,125.5 278.4,115.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="251.5,141.0 263.7,148.0 263.7,153.0 251.5,146.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="294.0,130.5 263.7,148.0 263.7,153.0 294.0,135.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="281.8,123.5 294.0,130.5 263.7,148.0 251.5,141.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polyline points="327.7,177.0 327.7,85.0 390.1,121.0 390.1,213.0 327.7,177.0" fill="none" stroke="currentColor" stroke-width="1"/>
+<polygon points="347.7,155.5 365.0,165.5 365.0,180.5 347.7,170.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="370.2,162.5 365.0,165.5 365.0,180.5 370.2,177.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="352.9,152.5 370.2,162.5 365.0,165.5 347.7,155.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="320.8,181.0 332.9,188.0 332.9,193.0 320.8,186.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="363.3,170.5 332.9,188.0 332.9,193.0 363.3,175.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="351.1,163.5 363.3,170.5 332.9,188.0 320.8,181.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polyline points="397.0,217.0 397.0,125.0 459.4,161.0 459.4,253.0 397.0,217.0" fill="none" stroke="currentColor" stroke-width="1"/>
+<polygon points="416.9,195.5 434.3,205.5 434.3,220.5 416.9,210.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="439.5,202.5 434.3,205.5 434.3,220.5 439.5,217.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="422.1,192.5 439.5,202.5 434.3,205.5 416.9,195.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="390.1,221.0 402.2,228.0 402.2,233.0 390.1,226.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="432.5,210.5 402.2,228.0 402.2,233.0 432.5,215.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="420.4,203.5 432.5,210.5 402.2,228.0 390.1,221.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polyline points="466.3,257.0 466.3,165.0 528.7,201.0 528.7,293.0 466.3,257.0" fill="none" stroke="currentColor" stroke-width="1"/>
+<polyline points="535.6,297.0 535.6,205.0 597.9,241.0 597.9,333.0 535.6,297.0" fill="none" stroke="currentColor" stroke-width="1"/>
+<polygon points="555.5,275.5 572.8,285.5 572.8,300.5 555.5,290.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="578.0,282.5 572.8,285.5 572.8,300.5 578.0,297.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="560.7,272.5 578.0,282.5 572.8,285.5 555.5,275.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="528.7,301.0 540.8,308.0 540.8,313.0 528.7,306.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="571.1,290.5 540.8,308.0 540.8,313.0 571.1,295.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="559.0,283.5 571.1,290.5 540.8,308.0 528.7,301.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="249.8,32.0 599.7,234.0 599.7,242.0 249.8,40.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="604.9,231.0 599.7,234.0 599.7,242.0 604.9,239.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="255.0,29.0 604.9,231.0 599.7,234.0 249.8,32.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="80.1,130.0 83.5,132.0 83.5,140.0 80.1,138.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="256.7,32.0 83.5,132.0 83.5,140.0 256.7,40.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="253.3,30.0 256.7,32.0 83.5,132.0 80.1,130.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="426.5,330.0 429.9,332.0 429.9,340.0 426.5,338.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="603.1,232.0 429.9,332.0 429.9,340.0 603.1,240.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="599.7,230.0 603.1,232.0 429.9,332.0 426.5,330.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<g transform="matrix(1 0.57735 0 1 258.5 45.0)">
+ <rect class="glass" width="62" height="89" fill="currentColor" stroke="currentColor" stroke-width=".9"/>
+ <path class="glint" fill="white" d="M3 57L24 2h8L3 78ZM6 86L38 2h3L9 86Z"/></g><g transform="matrix(1 0.57735 0 1 327.8 85.0)">
+ <rect class="glass" width="62" height="89" fill="currentColor" stroke="currentColor" stroke-width=".9"/>
+ <path class="glint" fill="white" d="M3 57L24 2h8L3 78ZM6 86L38 2h3L9 86Z"/></g><g transform="matrix(1 0.57735 0 1 397.1 125.0)">
+ <rect class="glass" width="62" height="89" fill="currentColor" stroke="currentColor" stroke-width=".9"/>
+ <path class="glint" fill="white" d="M3 57L24 2h8L3 78ZM6 86L38 2h3L9 86Z"/></g><g transform="matrix(1 0.57735 0 1 466.3 165.0)">
+ <rect class="glass" width="62" height="89" fill="currentColor" stroke="currentColor" stroke-width=".9"/>
+ <path class="glint" fill="white" d="M3 57L24 2h8L3 78ZM6 86L38 2h3L9 86Z"/></g><g transform="matrix(1 0.57735 0 1 535.6 205.0)">
+ <rect class="glass" width="62" height="89" fill="currentColor" stroke="currentColor" stroke-width=".9"/>
+ <path class="glint" fill="white" d="M3 57L24 2h8L3 78ZM6 86L38 2h3L9 86Z"/></g><g transform="matrix(1 -0.57735 0 1 85.0 144.0)">
+ <rect class="glass" width="80" height="89" fill="currentColor" stroke="currentColor" stroke-width=".9"/>
+ <path class="glint" fill="white" d="M3 57L24 2h8L3 78ZM6 86L38 2h3L9 86Z"/></g><g transform="matrix(1 -0.57735 0 1 171.6 94.0)">
+ <rect class="glass" width="80" height="89" fill="currentColor" stroke="currentColor" stroke-width=".9"/>
+ <path class="glint" fill="white" d="M3 57L24 2h8L3 78ZM6 86L38 2h3L9 86Z"/></g></g>
+<polygon points="200.4,189.5 510.5,368.5 482.8,384.5 172.7,205.5" fill="none" stroke="var(--p-border)" stroke-width="15" stroke-linejoin="round"/>
+<polygon points="200.4,189.5 510.5,368.5 482.8,384.5 172.7,205.5" fill="none" stroke="var(--p-surface)" stroke-width="10" stroke-linejoin="round"/>
+<polygon points="200.4,189.5 510.5,368.5 482.8,384.5 172.7,205.5" fill="none" class="wpc-pulse-path" />
+<polygon points="204.8,193.0 218.6,201.0 218.6,204.0 204.8,196.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="229.0,195.0 218.6,201.0 218.6,204.0 229.0,198.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="215.2,187.0 229.0,195.0 218.6,201.0 204.8,193.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<path d="M212.9,191.0v3a4,2.3094 0 0 0 8,0v-3" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="216.9" cy="191.0" rx="4" ry="2.3094" fill="var(--p-surface)" stroke="currentColor"/>
+<polygon points="177.1,209.0 190.9,217.0 190.9,220.0 177.1,212.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="201.3,211.0 190.9,217.0 190.9,220.0 201.3,214.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="187.5,203.0 201.3,211.0 190.9,217.0 177.1,209.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<path d="M185.2,207.0v3a4,2.3094 0 0 0 8,0v-3" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="189.2" cy="207.0" rx="4" ry="2.3094" fill="var(--p-surface)" stroke="currentColor"/>
+<polygon points="239.4,213.0 253.3,221.0 253.3,224.0 239.4,216.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="263.7,215.0 253.3,221.0 253.3,224.0 263.7,218.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="249.8,207.0 263.7,215.0 253.3,221.0 239.4,213.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<path d="M247.5,211.0v3a4,2.3094 0 0 0 8,0v-3" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="251.5" cy="211.0" rx="4" ry="2.3094" fill="var(--p-surface)" stroke="currentColor"/>
+<polygon points="211.7,229.0 225.6,237.0 225.6,240.0 211.7,232.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="235.9,231.0 225.6,237.0 225.6,240.0 235.9,234.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="222.1,223.0 235.9,231.0 225.6,237.0 211.7,229.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<path d="M219.8,227.0v3a4,2.3094 0 0 0 8,0v-3" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="223.8" cy="227.0" rx="4" ry="2.3094" fill="var(--p-surface)" stroke="currentColor"/>
+<polygon points="274.1,233.0 287.9,241.0 287.9,244.0 274.1,236.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="298.3,235.0 287.9,241.0 287.9,244.0 298.3,238.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="284.4,227.0 298.3,235.0 287.9,241.0 274.1,233.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<path d="M282.2,231.0v3a4,2.3094 0 0 0 8,0v-3" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="286.2" cy="231.0" rx="4" ry="2.3094" fill="var(--p-surface)" stroke="currentColor"/>
+<polygon points="246.3,249.0 260.2,257.0 260.2,260.0 246.3,252.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="270.6,251.0 260.2,257.0 260.2,260.0 270.6,254.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="256.7,243.0 270.6,251.0 260.2,257.0 246.3,249.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<path d="M254.5,247.0v3a4,2.3094 0 0 0 8,0v-3" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="258.5" cy="247.0" rx="4" ry="2.3094" fill="var(--p-surface)" stroke="currentColor"/>
+<polygon points="308.7,253.0 322.5,261.0 322.5,264.0 308.7,256.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="332.9,255.0 322.5,261.0 322.5,264.0 332.9,258.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="319.1,247.0 332.9,255.0 322.5,261.0 308.7,253.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<path d="M316.8,251.0v3a4,2.3094 0 0 0 8,0v-3" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="320.8" cy="251.0" rx="4" ry="2.3094" fill="var(--p-surface)" stroke="currentColor"/>
+<polygon points="281.0,269.0 294.8,277.0 294.8,280.0 281.0,272.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="305.2,271.0 294.8,277.0 294.8,280.0 305.2,274.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="291.4,263.0 305.2,271.0 294.8,277.0 281.0,269.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<path d="M289.1,267.0v3a4,2.3094 0 0 0 8,0v-3" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="293.1" cy="267.0" rx="4" ry="2.3094" fill="var(--p-surface)" stroke="currentColor"/>
+<polygon points="343.3,273.0 357.2,281.0 357.2,284.0 343.3,276.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="367.6,275.0 357.2,281.0 357.2,284.0 367.6,278.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="353.7,267.0 367.6,275.0 357.2,281.0 343.3,273.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<path d="M351.5,271.0v3a4,2.3094 0 0 0 8,0v-3" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="355.5" cy="271.0" rx="4" ry="2.3094" fill="var(--p-surface)" stroke="currentColor"/>
+<polygon points="315.6,289.0 329.5,297.0 329.5,300.0 315.6,292.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="339.9,291.0 329.5,297.0 329.5,300.0 339.9,294.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="326.0,283.0 339.9,291.0 329.5,297.0 315.6,289.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<path d="M323.7,287.0v3a4,2.3094 0 0 0 8,0v-3" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="327.7" cy="287.0" rx="4" ry="2.3094" fill="var(--p-surface)" stroke="currentColor"/>
+<polygon points="378.0,293.0 391.8,301.0 391.8,304.0 378.0,296.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="402.2,295.0 391.8,301.0 391.8,304.0 402.2,298.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="388.4,287.0 402.2,295.0 391.8,301.0 378.0,293.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<path d="M386.1,291.0v3a4,2.3094 0 0 0 8,0v-3" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="390.1" cy="291.0" rx="4" ry="2.3094" fill="var(--p-surface)" stroke="currentColor"/>
+<polygon points="350.3,309.0 364.1,317.0 364.1,320.0 350.3,312.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="374.5,311.0 364.1,317.0 364.1,320.0 374.5,314.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="360.7,303.0 374.5,311.0 364.1,317.0 350.3,309.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<path d="M358.4,307.0v3a4,2.3094 0 0 0 8,0v-3" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="362.4" cy="307.0" rx="4" ry="2.3094" fill="var(--p-surface)" stroke="currentColor"/>
+<polygon points="412.6,313.0 426.5,321.0 426.5,324.0 412.6,316.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="436.9,315.0 426.5,321.0 426.5,324.0 436.9,318.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="423.0,307.0 436.9,315.0 426.5,321.0 412.6,313.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<path d="M420.7,311.0v3a4,2.3094 0 0 0 8,0v-3" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="424.7" cy="311.0" rx="4" ry="2.3094" fill="var(--p-surface)" stroke="currentColor"/>
+<polygon points="384.9,329.0 398.8,337.0 398.8,340.0 384.9,332.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="409.2,331.0 398.8,337.0 398.8,340.0 409.2,334.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="395.3,323.0 409.2,331.0 398.8,337.0 384.9,329.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<path d="M393.0,327.0v3a4,2.3094 0 0 0 8,0v-3" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="397.0" cy="327.0" rx="4" ry="2.3094" fill="var(--p-surface)" stroke="currentColor"/>
+<polygon points="447.3,333.0 461.1,341.0 461.1,344.0 447.3,336.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="471.5,335.0 461.1,341.0 461.1,344.0 471.5,338.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="457.6,327.0 471.5,335.0 461.1,341.0 447.3,333.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<path d="M455.4,331.0v3a4,2.3094 0 0 0 8,0v-3" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="459.4" cy="331.0" rx="4" ry="2.3094" fill="var(--p-surface)" stroke="currentColor"/>
+<polygon points="419.5,349.0 433.4,357.0 433.4,360.0 419.5,352.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="443.8,351.0 433.4,357.0 433.4,360.0 443.8,354.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="429.9,343.0 443.8,351.0 433.4,357.0 419.5,349.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<path d="M427.7,347.0v3a4,2.3094 0 0 0 8,0v-3" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="431.7" cy="347.0" rx="4" ry="2.3094" fill="var(--p-surface)" stroke="currentColor"/>
+<polygon points="481.9,353.0 495.8,361.0 495.8,364.0 481.9,356.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="506.1,355.0 495.8,361.0 495.8,364.0 506.1,358.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="492.3,347.0 506.1,355.0 495.8,361.0 481.9,353.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<path d="M490.0,351.0v3a4,2.3094 0 0 0 8,0v-3" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="494.0" cy="351.0" rx="4" ry="2.3094" fill="var(--p-surface)" stroke="currentColor"/>
+<polygon points="454.2,369.0 468.0,377.0 468.0,380.0 454.2,372.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="478.4,371.0 468.0,377.0 468.0,380.0 478.4,374.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="464.6,363.0 478.4,371.0 468.0,377.0 454.2,369.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<path d="M462.3,367.0v3a4,2.3094 0 0 0 8,0v-3" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="466.3" cy="367.0" rx="4" ry="2.3094" fill="var(--p-surface)" stroke="currentColor"/>
+<g data-station="01" data-topics="assembly">
+<polygon points="204.8,171.0 258.5,202.0 258.5,207.0 204.8,176.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="301.8,177.0 258.5,202.0 258.5,207.0 301.8,182.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="248.1,146.0 301.8,177.0 258.5,202.0 204.8,171.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="207.4,184.5 209.1,185.5 209.1,188.5 207.4,187.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="245.5,164.5 209.1,185.5 209.1,188.5 245.5,167.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="243.7,163.5 245.5,164.5 209.1,185.5 207.4,184.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="224.7,194.5 226.4,195.5 226.4,198.5 224.7,197.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="262.8,174.5 226.4,195.5 226.4,198.5 262.8,177.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="261.1,173.5 262.8,174.5 226.4,195.5 224.7,194.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="212.6,144.5 221.2,149.5 221.2,154.5 212.6,149.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="257.6,128.5 221.2,149.5 221.2,154.5 257.6,133.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="248.9,123.5 257.6,128.5 221.2,149.5 212.6,144.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="206.5,150.0 216.9,156.0 216.9,172.0 206.5,166.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="227.3,150.0 216.9,156.0 216.9,172.0 227.3,166.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="216.9,144.0 227.3,150.0 216.9,156.0 206.5,150.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<path d="M212.9,166.0v15a4,2.3094 0 0 0 8,0v-15" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="216.9" cy="166.0" rx="4" ry="2.3094" fill="var(--p-surface)" stroke="currentColor"/>
+<polyline points="253.3,124.0 253.3,109.0 216.9,130.0 216.9,148.0" fill="none" stroke="currentColor" stroke-width="1.6"/>
+<polygon points="232.5,119.0 237.7,122.0 237.7,166.0 232.5,163.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="245.5,117.5 237.7,122.0 237.7,166.0 245.5,161.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="240.3,114.5 245.5,117.5 237.7,122.0 232.5,119.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="268.9,140.0 274.1,143.0 274.1,187.0 268.9,184.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="281.8,138.5 274.1,143.0 274.1,187.0 281.8,182.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="276.7,135.5 281.8,138.5 274.1,143.0 268.9,140.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="229.0,113.0 274.1,139.0 274.1,145.0 229.0,119.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="284.4,133.0 274.1,139.0 274.1,145.0 284.4,139.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="239.4,107.0 284.4,133.0 274.1,139.0 229.0,113.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="240.3,130.5 254.1,138.5 254.1,156.5 240.3,148.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="267.1,131.0 254.1,138.5 254.1,156.5 267.1,149.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="253.3,123.0 267.1,131.0 254.1,138.5 240.3,130.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="245.5,147.5 248.1,149.0 248.1,162.0 245.5,160.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="253.3,146.0 248.1,149.0 248.1,162.0 253.3,159.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="250.7,144.5 253.3,146.0 248.1,149.0 245.5,147.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="254.1,152.5 256.7,154.0 256.7,167.0 254.1,165.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="261.9,151.0 256.7,154.0 256.7,167.0 261.9,164.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="259.3,149.5 261.9,151.0 256.7,154.0 254.1,152.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+</g>
+<g data-station="02" data-topics="assembly">
+<polygon points="274.1,211.0 327.7,242.0 327.7,247.0 274.1,216.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="371.0,217.0 327.7,242.0 327.7,247.0 371.0,222.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="317.4,186.0 371.0,217.0 327.7,242.0 274.1,211.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="276.7,224.5 278.4,225.5 278.4,228.5 276.7,227.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="314.8,204.5 278.4,225.5 278.4,228.5 314.8,207.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="313.0,203.5 314.8,204.5 278.4,225.5 276.7,224.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="294.0,234.5 295.7,235.5 295.7,238.5 294.0,237.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="332.1,214.5 295.7,235.5 295.7,238.5 332.1,217.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="330.3,213.5 332.1,214.5 295.7,235.5 294.0,234.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="281.8,184.5 290.5,189.5 290.5,194.5 281.8,189.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="326.9,168.5 290.5,189.5 290.5,194.5 326.9,173.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="318.2,163.5 326.9,168.5 290.5,189.5 281.8,184.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="275.8,190.0 286.2,196.0 286.2,212.0 275.8,206.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="296.6,190.0 286.2,196.0 286.2,212.0 296.6,206.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="286.2,184.0 296.6,190.0 286.2,196.0 275.8,190.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<path d="M282.2,206.0v15a4,2.3094 0 0 0 8,0v-15" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="286.2" cy="206.0" rx="4" ry="2.3094" fill="var(--p-surface)" stroke="currentColor"/>
+<polyline points="322.5,164.0 322.5,149.0 286.2,170.0 286.2,188.0" fill="none" stroke="currentColor" stroke-width="1.6"/>
+<polygon points="301.8,159.0 307.0,162.0 307.0,206.0 301.8,203.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="314.8,157.5 307.0,162.0 307.0,206.0 314.8,201.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="309.6,154.5 314.8,157.5 307.0,162.0 301.8,159.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="338.1,180.0 343.3,183.0 343.3,227.0 338.1,224.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="351.1,178.5 343.3,183.0 343.3,227.0 351.1,222.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="345.9,175.5 351.1,178.5 343.3,183.0 338.1,180.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="298.3,153.0 343.3,179.0 343.3,185.0 298.3,159.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="353.7,173.0 343.3,179.0 343.3,185.0 353.7,179.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="308.7,147.0 353.7,173.0 343.3,179.0 298.3,153.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="309.6,170.5 323.4,178.5 323.4,196.5 309.6,188.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="336.4,171.0 323.4,178.5 323.4,196.5 336.4,189.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="322.5,163.0 336.4,171.0 323.4,178.5 309.6,170.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<path d="M313.5,151.0v14a9,5.19615 0 0 0 18,0v-14" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="322.5" cy="151.0" rx="9" ry="5.19615" fill="var(--p-surface)" stroke="currentColor"/>
+<path d="M317.5,189.0v13a5,2.88675 0 0 0 10,0v-13" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="322.5" cy="189.0" rx="5" ry="2.88675" fill="var(--p-surface)" stroke="currentColor"/>
+<path d="M312.5,209.0v5a10,5.7735 0 0 0 20,0v-5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="322.5" cy="209.0" rx="10" ry="5.7735" fill="var(--p-surface)" stroke="currentColor"/>
+</g>
+<g data-station="03" data-topics="assembly">
+<polygon points="343.3,251.0 397.0,282.0 397.0,287.0 343.3,256.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="440.3,257.0 397.0,282.0 397.0,287.0 440.3,262.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="386.6,226.0 440.3,257.0 397.0,282.0 343.3,251.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="345.9,264.5 347.7,265.5 347.7,268.5 345.9,267.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="384.0,244.5 347.7,265.5 347.7,268.5 384.0,247.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="382.3,243.5 384.0,244.5 347.7,265.5 345.9,264.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="363.3,274.5 365.0,275.5 365.0,278.5 363.3,277.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="401.4,254.5 365.0,275.5 365.0,278.5 401.4,257.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="399.6,253.5 401.4,254.5 365.0,275.5 363.3,274.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="351.1,224.5 359.8,229.5 359.8,234.5 351.1,229.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="396.2,208.5 359.8,229.5 359.8,234.5 396.2,213.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="387.5,203.5 396.2,208.5 359.8,229.5 351.1,224.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="345.1,230.0 355.5,236.0 355.5,252.0 345.1,246.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="365.9,230.0 355.5,236.0 355.5,252.0 365.9,246.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="355.5,224.0 365.9,230.0 355.5,236.0 345.1,230.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<path d="M351.5,246.0v15a4,2.3094 0 0 0 8,0v-15" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="355.5" cy="246.0" rx="4" ry="2.3094" fill="var(--p-surface)" stroke="currentColor"/>
+<polyline points="391.8,204.0 391.8,189.0 355.5,210.0 355.5,228.0" fill="none" stroke="currentColor" stroke-width="1.6"/>
+<polygon points="371.0,199.0 376.2,202.0 376.2,246.0 371.0,243.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="384.0,197.5 376.2,202.0 376.2,246.0 384.0,241.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="378.8,194.5 384.0,197.5 376.2,202.0 371.0,199.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="407.4,220.0 412.6,223.0 412.6,267.0 407.4,264.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="420.4,218.5 412.6,223.0 412.6,267.0 420.4,262.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="415.2,215.5 420.4,218.5 412.6,223.0 407.4,220.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="367.6,193.0 412.6,219.0 412.6,225.0 367.6,199.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="423.0,213.0 412.6,219.0 412.6,225.0 423.0,219.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="378.0,187.0 423.0,213.0 412.6,219.0 367.6,193.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="378.8,210.5 392.7,218.5 392.7,236.5 378.8,228.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="405.7,211.0 392.7,218.5 392.7,236.5 405.7,229.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="391.8,203.0 405.7,211.0 392.7,218.5 378.8,210.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<path d="M382.8,191.0v14a9,5.19615 0 0 0 18,0v-14" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="391.8" cy="191.0" rx="9" ry="5.19615" fill="var(--p-surface)" stroke="currentColor"/>
+<path d="M386.8,229.0v13a5,2.88675 0 0 0 10,0v-13" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="391.8" cy="229.0" rx="5" ry="2.88675" fill="var(--p-surface)" stroke="currentColor"/>
+<path d="M381.8,249.0v5a10,5.7735 0 0 0 20,0v-5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="391.8" cy="249.0" rx="10" ry="5.7735" fill="var(--p-surface)" stroke="currentColor"/>
+</g>
+<g data-station="04" data-topics="inspection">
+<polygon points="412.6,291.0 466.3,322.0 466.3,327.0 412.6,296.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="509.6,297.0 466.3,322.0 466.3,327.0 509.6,302.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="455.9,266.0 509.6,297.0 466.3,322.0 412.6,291.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="415.2,304.5 416.9,305.5 416.9,308.5 415.2,307.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="453.3,284.5 416.9,305.5 416.9,308.5 453.3,287.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="451.6,283.5 453.3,284.5 416.9,305.5 415.2,304.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="432.5,314.5 434.3,315.5 434.3,318.5 432.5,317.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="470.6,294.5 434.3,315.5 434.3,318.5 470.6,297.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="468.9,293.5 470.6,294.5 434.3,315.5 432.5,314.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="420.4,264.5 429.1,269.5 429.1,274.5 420.4,269.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="465.4,248.5 429.1,269.5 429.1,274.5 465.4,253.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="456.8,243.5 465.4,248.5 429.1,269.5 420.4,264.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="414.3,270.0 424.7,276.0 424.7,292.0 414.3,286.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="435.1,270.0 424.7,276.0 424.7,292.0 435.1,286.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="424.7,264.0 435.1,270.0 424.7,276.0 414.3,270.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<path d="M420.7,286.0v15a4,2.3094 0 0 0 8,0v-15" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="424.7" cy="286.0" rx="4" ry="2.3094" fill="var(--p-surface)" stroke="currentColor"/>
+<polyline points="461.1,244.0 461.1,229.0 424.7,250.0 424.7,268.0" fill="none" stroke="currentColor" stroke-width="1.6"/>
+<polygon points="454.2,223.0 458.5,225.5 458.5,283.5 454.2,281.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="463.7,222.5 458.5,225.5 458.5,283.5 463.7,280.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="459.4,220.0 463.7,222.5 458.5,225.5 454.2,223.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="444.7,228.5 466.3,241.0 466.3,245.0 444.7,232.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="481.0,232.5 466.3,241.0 466.3,245.0 481.0,236.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="459.4,220.0 481.0,232.5 466.3,241.0 444.7,228.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="448.1,233.5 462.0,241.5 462.0,259.5 448.1,251.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="474.1,234.5 462.0,241.5 462.0,259.5 474.1,252.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="460.2,226.5 474.1,234.5 462.0,241.5 448.1,233.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<path d="M454.1,252.0v13a7,4.04145 0 0 0 14,0v-13" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="461.1" cy="252.0" rx="7" ry="4.04145" fill="var(--p-surface)" stroke="currentColor"/>
+<path d="M445.1,271.0v4a16,9.2376 0 0 0 32,0v-4" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="461.1" cy="271.0" rx="16" ry="9.2376" fill="var(--p-surface)" stroke="currentColor"/>
+<path d="M451.1,270.0v1a10,5.7735 0 0 0 20,0v-1" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="461.1" cy="270.0" rx="10" ry="5.7735" fill="var(--p-surface)" stroke="currentColor"/>
+<polygon points="446.4,290.5 462.0,299.5 462.0,303.5 446.4,294.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="475.8,291.5 462.0,299.5 462.0,303.5 475.8,295.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="460.2,282.5 475.8,291.5 462.0,299.5 446.4,290.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+</g>
+<g data-station="05" data-topics="assembly">
+<polygon points="481.9,331.0 535.6,362.0 535.6,367.0 481.9,336.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="578.9,337.0 535.6,362.0 535.6,367.0 578.9,342.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="525.2,306.0 578.9,337.0 535.6,362.0 481.9,331.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="484.5,344.5 486.2,345.5 486.2,348.5 484.5,347.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="522.6,324.5 486.2,345.5 486.2,348.5 522.6,327.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="520.9,323.5 522.6,324.5 486.2,345.5 484.5,344.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="501.8,354.5 503.5,355.5 503.5,358.5 501.8,357.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="539.9,334.5 503.5,355.5 503.5,358.5 539.9,337.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="538.2,333.5 539.9,334.5 503.5,355.5 501.8,354.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="489.7,304.5 498.4,309.5 498.4,314.5 489.7,309.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="534.7,288.5 498.4,309.5 498.4,314.5 534.7,293.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="526.1,283.5 534.7,288.5 498.4,309.5 489.7,304.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="483.6,310.0 494.0,316.0 494.0,332.0 483.6,326.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="504.4,310.0 494.0,316.0 494.0,332.0 504.4,326.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="494.0,304.0 504.4,310.0 494.0,316.0 483.6,310.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<path d="M490.0,326.0v15a4,2.3094 0 0 0 8,0v-15" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="494.0" cy="326.0" rx="4" ry="2.3094" fill="var(--p-surface)" stroke="currentColor"/>
+<polyline points="530.4,284.0 530.4,269.0 494.0,290.0 494.0,308.0" fill="none" stroke="currentColor" stroke-width="1.6"/>
+<polygon points="509.6,279.0 514.8,282.0 514.8,326.0 509.6,323.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="522.6,277.5 514.8,282.0 514.8,326.0 522.6,321.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="517.4,274.5 522.6,277.5 514.8,282.0 509.6,279.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="546.0,300.0 551.2,303.0 551.2,347.0 546.0,344.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="559.0,298.5 551.2,303.0 551.2,347.0 559.0,342.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="553.8,295.5 559.0,298.5 551.2,303.0 546.0,300.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="506.1,273.0 551.2,299.0 551.2,305.0 506.1,279.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="561.6,293.0 551.2,299.0 551.2,305.0 561.6,299.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="516.5,267.0 561.6,293.0 551.2,299.0 506.1,273.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="517.4,290.5 531.3,298.5 531.3,316.5 517.4,308.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="544.3,291.0 531.3,298.5 531.3,316.5 544.3,309.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="530.4,283.0 544.3,291.0 531.3,298.5 517.4,290.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="522.6,307.5 525.2,309.0 525.2,322.0 522.6,320.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="530.4,306.0 525.2,309.0 525.2,322.0 530.4,319.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="527.8,304.5 530.4,306.0 525.2,309.0 522.6,307.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="531.3,312.5 533.9,314.0 533.9,327.0 531.3,325.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="539.1,311.0 533.9,314.0 533.9,327.0 539.1,324.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="536.5,309.5 539.1,311.0 533.9,314.0 531.3,312.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+</g>
+<g data-station="06" data-topics="assembly">
+<polygon points="381.4,389.0 435.1,420.0 435.1,425.0 381.4,394.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="478.4,395.0 435.1,420.0 435.1,425.0 478.4,400.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="424.7,364.0 478.4,395.0 435.1,420.0 381.4,389.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="420.4,381.5 422.1,382.5 422.1,385.5 420.4,384.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="458.5,361.5 422.1,382.5 422.1,385.5 458.5,364.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="456.8,360.5 458.5,361.5 422.1,382.5 420.4,381.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="437.7,391.5 439.5,392.5 439.5,395.5 437.7,394.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="475.8,371.5 439.5,392.5 439.5,395.5 475.8,374.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="474.1,370.5 475.8,371.5 439.5,392.5 437.7,391.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="425.6,341.5 434.3,346.5 434.3,351.5 425.6,346.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="470.6,325.5 434.3,346.5 434.3,351.5 470.6,330.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="462.0,320.5 470.6,325.5 434.3,346.5 425.6,341.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="455.9,326.0 466.3,332.0 466.3,348.0 455.9,342.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="476.7,326.0 466.3,332.0 466.3,348.0 476.7,342.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="466.3,320.0 476.7,326.0 466.3,332.0 455.9,326.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<path d="M462.3,342.0v15a4,2.3094 0 0 0 8,0v-15" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="466.3" cy="342.0" rx="4" ry="2.3094" fill="var(--p-surface)" stroke="currentColor"/>
+<polyline points="429.9,342.0 429.9,327.0 466.3,306.0 466.3,324.0" fill="none" stroke="currentColor" stroke-width="1.6"/>
+<polygon points="409.2,337.0 414.3,340.0 414.3,384.0 409.2,381.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="422.1,335.5 414.3,340.0 414.3,384.0 422.1,379.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="416.9,332.5 422.1,335.5 414.3,340.0 409.2,337.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="445.5,358.0 450.7,361.0 450.7,405.0 445.5,402.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="458.5,356.5 450.7,361.0 450.7,405.0 458.5,400.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="453.3,353.5 458.5,356.5 450.7,361.0 445.5,358.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="405.7,331.0 450.7,357.0 450.7,363.0 405.7,337.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="461.1,351.0 450.7,357.0 450.7,363.0 461.1,357.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="416.1,325.0 461.1,351.0 450.7,357.0 405.7,331.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="416.9,348.5 430.8,356.5 430.8,374.5 416.9,366.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="443.8,349.0 430.8,356.5 430.8,374.5 443.8,367.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="429.9,341.0 443.8,349.0 430.8,356.5 416.9,348.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<path d="M420.9,329.0v14a9,5.19615 0 0 0 18,0v-14" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="429.9" cy="329.0" rx="9" ry="5.19615" fill="var(--p-surface)" stroke="currentColor"/>
+<path d="M424.9,367.0v13a5,2.88675 0 0 0 10,0v-13" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="429.9" cy="367.0" rx="5" ry="2.88675" fill="var(--p-surface)" stroke="currentColor"/>
+<path d="M419.9,387.0v5a10,5.7735 0 0 0 20,0v-5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="429.9" cy="387.0" rx="10" ry="5.7735" fill="var(--p-surface)" stroke="currentColor"/>
+</g>
+<g data-station="07" data-topics="inspection">
+<polygon points="312.2,349.0 365.9,380.0 365.9,385.0 312.2,354.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="409.2,355.0 365.9,380.0 365.9,385.0 409.2,360.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="355.5,324.0 409.2,355.0 365.9,380.0 312.2,349.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="351.1,341.5 352.9,342.5 352.9,345.5 351.1,344.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="389.2,321.5 352.9,342.5 352.9,345.5 389.2,324.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="387.5,320.5 389.2,321.5 352.9,342.5 351.1,341.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="368.4,351.5 370.2,352.5 370.2,355.5 368.4,354.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="406.6,331.5 370.2,352.5 370.2,355.5 406.6,334.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="404.8,330.5 406.6,331.5 370.2,352.5 368.4,351.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="356.3,301.5 365.0,306.5 365.0,311.5 356.3,306.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="401.4,285.5 365.0,306.5 365.0,311.5 401.4,290.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="392.7,280.5 401.4,285.5 365.0,306.5 356.3,301.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="386.6,286.0 397.0,292.0 397.0,308.0 386.6,302.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="407.4,286.0 397.0,292.0 397.0,308.0 407.4,302.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="397.0,280.0 407.4,286.0 397.0,292.0 386.6,286.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<path d="M393.0,302.0v15a4,2.3094 0 0 0 8,0v-15" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="397.0" cy="302.0" rx="4" ry="2.3094" fill="var(--p-surface)" stroke="currentColor"/>
+<polyline points="360.7,302.0 360.7,287.0 397.0,266.0 397.0,284.0" fill="none" stroke="currentColor" stroke-width="1.6"/>
+<polygon points="353.7,281.0 358.1,283.5 358.1,341.5 353.7,339.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="363.3,280.5 358.1,283.5 358.1,341.5 363.3,338.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="358.9,278.0 363.3,280.5 358.1,283.5 353.7,281.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="344.2,286.5 365.9,299.0 365.9,303.0 344.2,290.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="380.6,290.5 365.9,299.0 365.9,303.0 380.6,294.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="358.9,278.0 380.6,290.5 365.9,299.0 344.2,286.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="347.7,291.5 361.5,299.5 361.5,317.5 347.7,309.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="373.6,292.5 361.5,299.5 361.5,317.5 373.6,310.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="359.8,284.5 373.6,292.5 361.5,299.5 347.7,291.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<path d="M353.7,310.0v13a7,4.04145 0 0 0 14,0v-13" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="360.7" cy="310.0" rx="7" ry="4.04145" fill="var(--p-surface)" stroke="currentColor"/>
+<path d="M344.7,329.0v4a16,9.2376 0 0 0 32,0v-4" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="360.7" cy="329.0" rx="16" ry="9.2376" fill="var(--p-surface)" stroke="currentColor"/>
+<path d="M350.7,328.0v1a10,5.7735 0 0 0 20,0v-1" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="360.7" cy="328.0" rx="10" ry="5.7735" fill="var(--p-surface)" stroke="currentColor"/>
+<polygon points="345.9,348.5 361.5,357.5 361.5,361.5 345.9,352.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="375.4,349.5 361.5,357.5 361.5,361.5 375.4,353.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="359.8,340.5 375.4,349.5 361.5,357.5 345.9,348.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+</g>
+<g data-station="08" transform="translate(-138.56 -80)" data-topics="assembly">
+<polygon points="381.4,389.0 435.1,420.0 435.1,425.0 381.4,394.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="478.4,395.0 435.1,420.0 435.1,425.0 478.4,400.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="424.7,364.0 478.4,395.0 435.1,420.0 381.4,389.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="420.4,381.5 422.1,382.5 422.1,385.5 420.4,384.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="458.5,361.5 422.1,382.5 422.1,385.5 458.5,364.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="456.8,360.5 458.5,361.5 422.1,382.5 420.4,381.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="437.7,391.5 439.5,392.5 439.5,395.5 437.7,394.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="475.8,371.5 439.5,392.5 439.5,395.5 475.8,374.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="474.1,370.5 475.8,371.5 439.5,392.5 437.7,391.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="425.6,341.5 434.3,346.5 434.3,351.5 425.6,346.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="470.6,325.5 434.3,346.5 434.3,351.5 470.6,330.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="462.0,320.5 470.6,325.5 434.3,346.5 425.6,341.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="455.9,326.0 466.3,332.0 466.3,348.0 455.9,342.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="476.7,326.0 466.3,332.0 466.3,348.0 476.7,342.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="466.3,320.0 476.7,326.0 466.3,332.0 455.9,326.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<path d="M462.3,342.0v15a4,2.3094 0 0 0 8,0v-15" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="466.3" cy="342.0" rx="4" ry="2.3094" fill="var(--p-surface)" stroke="currentColor"/>
+<polyline points="429.9,342.0 429.9,327.0 466.3,306.0 466.3,324.0" fill="none" stroke="currentColor" stroke-width="1.6"/>
+<polygon points="409.2,337.0 414.3,340.0 414.3,384.0 409.2,381.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="422.1,335.5 414.3,340.0 414.3,384.0 422.1,379.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="416.9,332.5 422.1,335.5 414.3,340.0 409.2,337.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="445.5,358.0 450.7,361.0 450.7,405.0 445.5,402.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="458.5,356.5 450.7,361.0 450.7,405.0 458.5,400.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="453.3,353.5 458.5,356.5 450.7,361.0 445.5,358.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="405.7,331.0 450.7,357.0 450.7,363.0 405.7,337.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="461.1,351.0 450.7,357.0 450.7,363.0 461.1,357.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="416.1,325.0 461.1,351.0 450.7,357.0 405.7,331.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="416.9,348.5 430.8,356.5 430.8,374.5 416.9,366.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="443.8,349.0 430.8,356.5 430.8,374.5 443.8,367.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="429.9,341.0 443.8,349.0 430.8,356.5 416.9,348.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<path d="M420.9,329.0v14a9,5.19615 0 0 0 18,0v-14" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="429.9" cy="329.0" rx="9" ry="5.19615" fill="var(--p-surface)" stroke="currentColor"/>
+<path d="M424.9,367.0v13a5,2.88675 0 0 0 10,0v-13" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="429.9" cy="367.0" rx="5" ry="2.88675" fill="var(--p-surface)" stroke="currentColor"/>
+<path d="M419.9,387.0v5a10,5.7735 0 0 0 20,0v-5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="429.9" cy="387.0" rx="10" ry="5.7735" fill="var(--p-surface)" stroke="currentColor"/>
+</g>
+<g data-station="09" data-topics="reject">
+<polygon points="173.6,269.0 227.3,300.0 227.3,305.0 173.6,274.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="270.6,275.0 227.3,300.0 227.3,305.0 270.6,280.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="216.9,244.0 270.6,275.0 227.3,300.0 173.6,269.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="212.6,261.5 214.3,262.5 214.3,265.5 212.6,264.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="250.7,241.5 214.3,262.5 214.3,265.5 250.7,244.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="248.9,240.5 250.7,241.5 214.3,262.5 212.6,261.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="229.9,271.5 231.6,272.5 231.6,275.5 229.9,274.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="268.0,251.5 231.6,272.5 231.6,275.5 268.0,254.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="266.3,250.5 268.0,251.5 231.6,272.5 229.9,271.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="195.2,262.5 228.2,281.5 228.2,288.5 195.2,269.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="251.5,268.0 228.2,281.5 228.2,288.5 251.5,275.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="218.6,249.0 251.5,268.0 228.2,281.5 195.2,262.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="215.2,242.0 239.4,256.0 239.4,270.0 215.2,256.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="246.3,252.0 239.4,256.0 239.4,270.0 246.3,266.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="222.1,238.0 246.3,252.0 239.4,256.0 215.2,242.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+</g>
+<g data-station="10" data-topics="unloading">
+<polygon points="104.3,229.0 158.0,260.0 158.0,265.0 104.3,234.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="201.3,235.0 158.0,260.0 158.0,265.0 201.3,240.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="147.6,204.0 201.3,235.0 158.0,260.0 104.3,229.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="143.3,221.5 145.0,222.5 145.0,225.5 143.3,224.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="181.4,201.5 145.0,222.5 145.0,225.5 181.4,204.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="179.7,200.5 181.4,201.5 145.0,222.5 143.3,221.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="160.6,231.5 162.3,232.5 162.3,235.5 160.6,234.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="198.7,211.5 162.3,232.5 162.3,235.5 198.7,214.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="197.0,210.5 198.7,211.5 162.3,232.5 160.6,231.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="148.5,181.5 157.1,186.5 157.1,191.5 148.5,186.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="193.5,165.5 157.1,186.5 157.1,191.5 193.5,170.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="184.9,160.5 193.5,165.5 157.1,186.5 148.5,181.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="178.8,166.0 189.2,172.0 189.2,188.0 178.8,182.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="199.6,166.0 189.2,172.0 189.2,188.0 199.6,182.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="189.2,160.0 199.6,166.0 189.2,172.0 178.8,166.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<path d="M185.2,182.0v15a4,2.3094 0 0 0 8,0v-15" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="189.2" cy="182.0" rx="4" ry="2.3094" fill="var(--p-surface)" stroke="currentColor"/>
+<polyline points="152.8,182.0 152.8,167.0 189.2,146.0 189.2,164.0" fill="none" stroke="currentColor" stroke-width="1.6"/>
+<polygon points="132.0,177.0 137.2,180.0 137.2,224.0 132.0,221.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="145.0,175.5 137.2,180.0 137.2,224.0 145.0,219.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="139.8,172.5 145.0,175.5 137.2,180.0 132.0,177.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="168.4,198.0 173.6,201.0 173.6,245.0 168.4,242.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="181.4,196.5 173.6,201.0 173.6,245.0 181.4,240.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="176.2,193.5 181.4,196.5 173.6,201.0 168.4,198.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="128.6,171.0 173.6,197.0 173.6,203.0 128.6,177.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="184.0,191.0 173.6,197.0 173.6,203.0 184.0,197.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="139.0,165.0 184.0,191.0 173.6,197.0 128.6,171.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="139.8,188.5 153.7,196.5 153.7,214.5 139.8,206.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="166.7,189.0 153.7,196.5 153.7,214.5 166.7,207.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="152.8,181.0 166.7,189.0 153.7,196.5 139.8,188.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="145.0,205.5 147.6,207.0 147.6,220.0 145.0,218.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="152.8,204.0 147.6,207.0 147.6,220.0 152.8,217.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="150.2,202.5 152.8,204.0 147.6,207.0 145.0,205.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="153.7,210.5 156.3,212.0 156.3,225.0 153.7,223.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="161.5,209.0 156.3,212.0 156.3,225.0 161.5,222.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="158.9,207.5 161.5,209.0 156.3,212.0 153.7,210.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+</g>
+<g data-topics="safety">
+<g opacity=".62">
+<polygon points="78.3,134.0 81.8,136.0 81.8,240.0 78.3,238.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="85.3,134.0 81.8,136.0 81.8,240.0 85.3,238.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="81.8,132.0 85.3,134.0 81.8,136.0 78.3,134.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polyline points="84.4,234.5 84.4,145.5 146.7,181.5 146.7,270.5 84.4,234.5" fill="none" stroke="currentColor" stroke-width="1"/>
+
+<polygon points="79.2,217.5 83.5,220.0 83.5,228.0 79.2,225.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="85.3,219.0 83.5,220.0 83.5,228.0 85.3,227.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="80.9,216.5 85.3,219.0 83.5,220.0 79.2,217.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="79.2,155.5 83.5,158.0 83.5,166.0 79.2,163.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="85.3,157.0 83.5,158.0 83.5,166.0 85.3,165.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="80.9,154.5 85.3,157.0 83.5,158.0 79.2,155.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="147.6,174.0 151.1,176.0 151.1,280.0 147.6,278.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="154.5,174.0 151.1,176.0 151.1,280.0 154.5,278.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="151.1,172.0 154.5,174.0 151.1,176.0 147.6,174.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polyline points="153.7,274.5 153.7,185.5 216.0,221.5 216.0,310.5 153.7,274.5" fill="none" stroke="currentColor" stroke-width="1"/>
+
+<polygon points="148.5,257.5 152.8,260.0 152.8,268.0 148.5,265.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="154.5,259.0 152.8,260.0 152.8,268.0 154.5,267.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="150.2,256.5 154.5,259.0 152.8,260.0 148.5,257.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="148.5,195.5 152.8,198.0 152.8,206.0 148.5,203.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="154.5,197.0 152.8,198.0 152.8,206.0 154.5,205.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="150.2,194.5 154.5,197.0 152.8,198.0 148.5,195.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="216.9,214.0 220.4,216.0 220.4,320.0 216.9,318.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="223.8,214.0 220.4,216.0 220.4,320.0 223.8,318.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="220.4,212.0 223.8,214.0 220.4,216.0 216.9,214.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polyline points="223.0,314.5 223.0,225.5 285.3,261.5 285.3,350.5 223.0,314.5" fill="none" stroke="currentColor" stroke-width="1"/>
+
+<polygon points="217.8,297.5 222.1,300.0 222.1,308.0 217.8,305.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="223.8,299.0 222.1,300.0 222.1,308.0 223.8,307.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="219.5,296.5 223.8,299.0 222.1,300.0 217.8,297.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="217.8,235.5 222.1,238.0 222.1,246.0 217.8,243.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="223.8,237.0 222.1,238.0 222.1,246.0 223.8,245.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="219.5,234.5 223.8,237.0 222.1,238.0 217.8,235.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="286.2,254.0 289.6,256.0 289.6,360.0 286.2,358.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="293.1,254.0 289.6,256.0 289.6,360.0 293.1,358.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="289.6,252.0 293.1,254.0 289.6,256.0 286.2,254.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polyline points="292.2,354.5 292.2,265.5 354.6,301.5 354.6,390.5 292.2,354.5" fill="none" stroke="currentColor" stroke-width="1"/>
+
+<polygon points="287.0,337.5 291.4,340.0 291.4,348.0 287.0,345.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="293.1,339.0 291.4,340.0 291.4,348.0 293.1,347.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="288.8,336.5 293.1,339.0 291.4,340.0 287.0,337.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="287.0,275.5 291.4,278.0 291.4,286.0 287.0,283.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="293.1,277.0 291.4,278.0 291.4,286.0 293.1,285.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="288.8,274.5 293.1,277.0 291.4,278.0 287.0,275.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="355.5,294.0 358.9,296.0 358.9,400.0 355.5,398.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="362.4,294.0 358.9,296.0 358.9,400.0 362.4,398.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="358.9,292.0 362.4,294.0 358.9,296.0 355.5,294.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polyline points="361.5,394.5 361.5,305.5 423.9,341.5 423.9,430.5 361.5,394.5" fill="none" stroke="currentColor" stroke-width="1"/>
+
+<polygon points="356.3,377.5 360.7,380.0 360.7,388.0 356.3,385.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="362.4,379.0 360.7,380.0 360.7,388.0 362.4,387.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="358.1,376.5 362.4,379.0 360.7,380.0 356.3,377.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="356.3,315.5 360.7,318.0 360.7,326.0 356.3,323.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="362.4,317.0 360.7,318.0 360.7,326.0 362.4,325.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="358.1,314.5 362.4,317.0 360.7,318.0 356.3,315.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="424.7,334.0 428.2,336.0 428.2,440.0 424.7,438.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="431.7,334.0 428.2,336.0 428.2,440.0 431.7,438.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="428.2,332.0 431.7,334.0 428.2,336.0 424.7,334.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="511.3,284.0 514.8,286.0 514.8,390.0 511.3,388.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="518.3,284.0 514.8,286.0 514.8,390.0 518.3,388.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="514.8,282.0 518.3,284.0 514.8,286.0 511.3,284.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="164.1,84.5 167.5,86.5 167.5,190.5 164.1,188.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="171.0,84.5 167.5,86.5 167.5,190.5 171.0,188.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="167.5,82.5 171.0,84.5 167.5,86.5 164.1,84.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polyline points="164.1,185.5 164.1,95.5 87.0,140.0 87.0,230.0 100.8,222.0" fill="none" stroke="currentColor" stroke-width="1"/>
+<polyline points="164.1,185.5 135.5,202.0 135.5,182.0 100.8,202.0 100.8,222.0" fill="none" stroke="currentColor" stroke-width="1"/>
+<polygon points="77.5,131.5 427.3,333.5 427.3,341.5 77.5,139.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="431.7,331.0 427.3,333.5 427.3,341.5 431.7,339.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="81.8,129.0 431.7,331.0 427.3,333.5 77.5,131.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+</g><g transform="matrix(1 0.57735 0 1 84.4 145.5)">
+ <rect class="glass" width="62" height="89" fill="currentColor" stroke="currentColor" stroke-width=".9"/>
+ <path class="glint" fill="white" d="M3 57L24 2h8L3 78ZM6 86L38 2h3L9 86Z"/></g><g transform="matrix(1 0.57735 0 1 153.7 185.5)">
+ <rect class="glass" width="62" height="89" fill="currentColor" stroke="currentColor" stroke-width=".9"/>
+ <path class="glint" fill="white" d="M3 57L24 2h8L3 78ZM6 86L38 2h3L9 86Z"/></g><g transform="matrix(1 0.57735 0 1 223.0 225.5)">
+ <rect class="glass" width="62" height="89" fill="currentColor" stroke="currentColor" stroke-width=".9"/>
+ <path class="glint" fill="white" d="M3 57L24 2h8L3 78ZM6 86L38 2h3L9 86Z"/></g><g transform="matrix(1 0.57735 0 1 292.2 265.5)">
+ <rect class="glass" width="62" height="89" fill="currentColor" stroke="currentColor" stroke-width=".9"/>
+ <path class="glint" fill="white" d="M3 57L24 2h8L3 78ZM6 86L38 2h3L9 86Z"/></g><g transform="matrix(1 0.57735 0 1 361.5 305.5)">
+ <rect class="glass" width="62" height="89" fill="currentColor" stroke="currentColor" stroke-width=".9"/>
+ <path class="glint" fill="white" d="M3 57L24 2h8L3 78ZM6 86L38 2h3L9 86Z"/></g><g transform="matrix(1 -0.57735 0 1 432.0 342.0)">
+ <rect class="glass" width="79" height="89" fill="currentColor" stroke="currentColor" stroke-width=".9"/>
+ <path class="glint" fill="white" d="M3 57L24 2h8L3 78ZM6 86L38 2h3L9 86Z"/></g><g transform="matrix(1 -0.57735 0 1 518.6 292.0)">
+ <rect class="glass" width="79" height="89" fill="currentColor" stroke="currentColor" stroke-width=".9"/>
+ <path class="glint" fill="white" d="M3 57L24 2h8L3 78ZM6 86L38 2h3L9 86Z"/></g><g stroke="currentColor" fill="var(--p-surface)" stroke-width="1.3"><path d="M427.3 333.5L603.1 232v8L427.3 341.5Z"/><path d="M427.3 333.5L603.1 232l-4.3 -2.5L423 331Z"/></g></g>
+<g data-topics="mes">
+<g transform="translate(0 -26)" stroke="currentColor" fill="var(--p-surface)" stroke-width="1.7">
+<path d="M132 70H185V158L255 188" stroke-dasharray="6 4" fill="none"/>
+<circle cx="185" cy="70" r="4"/><circle cx="255" cy="188" r="4"/>
+<rect x="12" y="38" width="120" height="62" rx="9"/>
+<path d="M32 65V73H22V83M32 73H42V83" fill="none"/>
+<circle cx="32" cy="61" r="5"/><circle cx="22" cy="84" r="4"/><circle cx="42" cy="84" r="4"/>
+<g fill="currentColor" stroke="none" font-size="15"><text x="56" y="64" font-weight="600">MES</text><text x="56" y="84">Network</text></g></g>
+</g>
+<g data-topics="hmi">
+<polygon points="565.9,272.5 597.1,290.5 597.1,295.5 565.9,277.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="601.4,288.0 597.1,290.5 597.1,295.5 601.4,293.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="570.2,270.0 601.4,288.0 597.1,290.5 565.9,272.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="591.9,289.5 596.2,292.0 596.2,326.0 591.9,323.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="600.5,289.5 596.2,292.0 596.2,326.0 600.5,323.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="596.2,287.0 600.5,289.5 596.2,292.0 591.9,289.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="569.4,307.5 613.5,333.0 613.5,369.0 569.4,343.5" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="619.6,329.5 613.5,333.0 613.5,369.0 619.6,365.5" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="575.4,304.0 619.6,329.5 613.5,333.0 569.4,307.5" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="572.0,314.0 609.2,335.5 609.2,361.5 572.0,340.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="610.1,335.0 609.2,335.5 609.2,361.5 610.1,361.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="572.8,313.5 610.1,335.0 609.2,335.5 572.0,314.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polyline points="574.6,340.5 593.6,351.5" fill="none" stroke="currentColor" stroke-width="1"/>
+<polyline points="574.6,334.5 593.6,345.5" fill="none" stroke="currentColor" stroke-width="1"/>
+<polyline points="574.6,328.5 593.6,339.5" fill="none" stroke="currentColor" stroke-width="1"/>
+<polyline points="574.6,322.5 593.6,333.5" fill="none" stroke="currentColor" stroke-width="1"/>
+<path fill="none" d="M614 350L650 393H663" stroke="currentColor"/><text x="668" y="398" font-size="16" font-weight="600" fill="currentColor">HMI</text>
+</g>
+<path d="M586.0,226.0v9a5,2.88675 0 0 0 10,0v-9" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="591.0" cy="226.0" rx="5" ry="2.88675" fill="var(--p-surface)" stroke="currentColor"/>
+<path d="M586.0,216.0v9a5,2.88675 0 0 0 10,0v-9" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="591.0" cy="216.0" rx="5" ry="2.88675" fill="var(--p-surface)" stroke="currentColor"/>
+<path d="M586.0,206.0v9a5,2.88675 0 0 0 10,0v-9" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="591.0" cy="206.0" rx="5" ry="2.88675" fill="var(--p-surface)" stroke="currentColor"/>
+<g data-topics="reject" data-part="Reject bin">
+<polyline points="175.3,297.0 142.4,341.0" fill="none" stroke="currentColor" stroke-width="3"/>
+<polyline points="192.6,307.0 159.7,351.0" fill="none" stroke="currentColor" stroke-width="3"/>
+<polygon points="116.4,350.0 151.1,370.0 151.1,403.0 116.4,383.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="182.3,352.0 151.1,370.0 151.1,403.0 182.3,385.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="147.6,332.0 182.3,352.0 151.1,370.0 116.4,350.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="147.6,334.0 177.1,351.0 151.1,366.0 121.6,349.0" fill="color-mix(in srgb,currentColor 48%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+</g>
+<g data-topics="feeding" data-part="Bowl feeder">
+<path d="M321.0,497.0v4a5,2.88675 0 0 0 10,0v-4" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="326.0" cy="497.0" rx="5" ry="2.88675" fill="var(--p-surface)" stroke="currentColor"/>
+<polygon points="322.5,473.0 326.0,475.0 326.0,499.0 322.5,497.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="329.5,473.0 326.0,475.0 326.0,499.0 329.5,497.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="326.0,471.0 329.5,473.0 326.0,475.0 322.5,473.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<path d="M282.9,519.0v4a5,2.88675 0 0 0 10,0v-4" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="287.9" cy="519.0" rx="5" ry="2.88675" fill="var(--p-surface)" stroke="currentColor"/>
+<polygon points="284.4,495.0 287.9,497.0 287.9,521.0 284.4,519.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="291.4,495.0 287.9,497.0 287.9,521.0 291.4,519.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="287.9,493.0 291.4,495.0 287.9,497.0 284.4,495.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<path d="M359.1,519.0v4a5,2.88675 0 0 0 10,0v-4" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="364.1" cy="519.0" rx="5" ry="2.88675" fill="var(--p-surface)" stroke="currentColor"/>
+<polygon points="360.7,495.0 364.1,497.0 364.1,521.0 360.7,519.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="367.6,495.0 364.1,497.0 364.1,521.0 367.6,519.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="364.1,493.0 367.6,495.0 364.1,497.0 360.7,495.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<path d="M321.0,541.0v4a5,2.88675 0 0 0 10,0v-4" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="326.0" cy="541.0" rx="5" ry="2.88675" fill="var(--p-surface)" stroke="currentColor"/>
+<polygon points="322.5,517.0 326.0,519.0 326.0,543.0 322.5,541.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="329.5,517.0 326.0,519.0 326.0,543.0 329.5,541.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="326.0,515.0 329.5,517.0 326.0,519.0 322.5,517.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="279.2,477.0 326.0,504.0 326.0,524.0 279.2,497.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="372.8,477.0 326.0,504.0 326.0,524.0 372.8,497.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="326.0,450.0 372.8,477.0 326.0,504.0 279.2,477.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="339.9,407.0 352.0,414.0 352.0,417.0 339.9,410.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="397.0,388.0 352.0,414.0 352.0,417.0 397.0,391.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="384.9,381.0 397.0,388.0 352.0,414.0 339.9,407.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="339.9,402.0 341.6,403.0 341.6,408.0 339.9,407.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="386.6,377.0 341.6,403.0 341.6,408.0 386.6,382.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="384.9,376.0 386.6,377.0 341.6,403.0 339.9,402.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="350.3,408.0 352.0,409.0 352.0,414.0 350.3,413.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="397.0,383.0 352.0,409.0 352.0,414.0 397.0,388.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="395.3,382.0 397.0,383.0 352.0,409.0 350.3,408.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<path d="M379.3,386.5v3a3,1.73205 0 0 0 6,0v-3" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="382.3" cy="386.5" rx="3" ry="1.73205" fill="var(--p-surface)" stroke="currentColor"/>
+<path d="M365.4,394.5v3a3,1.73205 0 0 0 6,0v-3" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="368.4" cy="394.5" rx="3" ry="1.73205" fill="var(--p-surface)" stroke="currentColor"/>
+<path d="M351.6,402.5v3a3,1.73205 0 0 0 6,0v-3" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="354.6" cy="402.5" rx="3" ry="1.73205" fill="var(--p-surface)" stroke="currentColor"/>
+<g transform="translate(0 -18)">
+<polygon points="287.9,458.0 326.0,480.0 326.0,517.0 287.9,495.0" fill="color-mix(in srgb,currentColor 3%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="364.1,458.0 326.0,480.0 326.0,517.0 364.1,495.0" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<polygon points="326.0,436.0 364.1,458.0 326.0,480.0 287.9,458.0" fill="color-mix(in srgb,currentColor 1%,var(--p-surface))" stroke="currentColor" stroke-width="1.1"/>
+<path d="M303.0,450.0v8a23,13.279050000000002 0 0 0 46,0v-8" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="326.0" cy="450.0" rx="23" ry="13.279050000000002" fill="var(--p-surface)" stroke="currentColor"/>
+<path d="M296.0,434.0v15a30,17.320500000000003 0 0 0 60,0v-15" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="326.0" cy="434.0" rx="30" ry="17.320500000000003" fill="var(--p-surface)" stroke="currentColor"/>
+<path d="M299.0,433.0v1a27,15.588450000000002 0 0 0 54,0v-1" fill="color-mix(in srgb,currentColor 6%,var(--p-surface))" stroke="currentColor"/><ellipse cx="326.0" cy="433.0" rx="27" ry="15.588450000000002" fill="var(--p-surface)" stroke="currentColor"/>
+<polyline points="330.0,435.3 329.2,435.9 328.1,436.5 326.8,436.8 325.2,437.0 323.6,437.0 321.9,436.8 320.3,436.3 318.9,435.6 317.8,434.7 317.0,433.6 316.6,432.4 316.8,431.1 317.4,429.9 318.6,428.7 320.3,427.7 322.3,426.9 324.7,426.4 327.3,426.2 330.0,426.4 332.7,426.9 335.1,427.7 337.2,428.9 338.8,430.4 339.8,432.1 340.2,433.9 339.8,435.8 338.7,437.6 336.8,439.2 334.3,440.6 331.3,441.7 327.8,442.4 324.1,442.6 320.4,442.3 316.8,441.5 313.5,440.2 310.7,438.5 308.7,436.5 307.4,434.2 307.1,431.8 307.7,429.3 309.3,426.9 311.8,424.8 315.1,423.0 319.1,421.7 323.6,420.9 328.4,420.7 333.2,421.1 337.8,422.2 341.9,423.8 345.4,426.0 347.9,428.6 349.4,431.5 349.7,434.5 348.9,437.6 346.8,440.5 343.6,443.2" stroke="currentColor" stroke-width="1.6" fill="none"/>
+</g>
+</g>
+<g data-topics="feeding"><polyline points="326,30 326,45 376,60" fill="none" stroke="currentColor" stroke-width="1.3"/><text x="326" y="22" fill="currentColor" font-size="18" font-weight="500" text-anchor="middle">Tray loader</text></g><g data-topics="feeding"><polyline points="508,30 508,65 449,111" fill="none" stroke="currentColor" stroke-width="1.3"/><text x="508" y="22" fill="currentColor" font-size="18" font-weight="500" text-anchor="middle">Bowl feeder</text></g><g data-topics="feeding"><polyline points="606,110 606,137 543,149" fill="none" stroke="currentColor" stroke-width="1.3"/><text x="606" y="103" fill="currentColor" font-size="18" font-weight="500" text-anchor="middle">Bowl feeder</text></g><g data-topics="feeding"><polyline points="684,154 684,176 659,203" fill="none" stroke="currentColor" stroke-width="1.3"/><text x="684" y="147" fill="currentColor" font-size="18" font-weight="500" text-anchor="middle">Tray loader</text></g><g data-topics="unloading"><polyline points="-49,40 -49,59 -12,82" fill="none" stroke="currentColor" stroke-width="1.3"/><text x="-49" y="31" fill="currentColor" font-size="18" font-weight="500" text-anchor="middle">Tray unloader</text></g><g data-topics="labeling"><polyline points="-59,270 -59,239 -104,211 -104,139 -71,118" fill="none" stroke="currentColor" stroke-width="1.3"/><text x="-59" y="292" fill="currentColor" font-size="18" font-weight="500" text-anchor="middle">Labeling</text></g><g data-topics="reject"><polyline points="142,462 142,411 151,376" fill="none" stroke="currentColor" stroke-width="1.3"/><text x="142" y="484" fill="currentColor" font-size="18" font-weight="500" text-anchor="middle">Reject bin</text></g><g data-topics="feeding"><polyline points="326,553 326,528 325,486" fill="none" stroke="currentColor" stroke-width="1.3"/><text x="326" y="575" fill="currentColor" font-size="18" font-weight="500" text-anchor="middle">Bowl feeder</text></g><g data-topics="safety"><polyline points="559,490 559,467 421,372" fill="none" stroke="currentColor" stroke-width="1.3"/><text x="559" y="512" fill="currentColor" font-size="18" font-weight="500" text-anchor="middle">Interlocked access doors</text></g><text data-topics="assembly" class="station-id" x="289.6" y="60.0" text-anchor="middle">01</text><text data-topics="assembly" class="station-id" x="358.9" y="100.0" text-anchor="middle">02</text><text data-topics="assembly" class="station-id" x="428.2" y="140.0" text-anchor="middle">03</text><text data-topics="inspection" class="station-id" x="497.5" y="180.0" text-anchor="middle">04</text><text data-topics="assembly" class="station-id" x="566.8" y="220.0" text-anchor="middle">05</text><text data-topics="assembly" class="station-id" x="391.8" y="445.0" text-anchor="middle">06</text><text data-topics="inspection" class="station-id" x="322.5" y="405.0" text-anchor="middle">07</text><text data-topics="assembly" class="station-id" x="253.3" y="365.0" text-anchor="middle">08</text><text data-topics="reject" class="station-id" x="184.0" y="325.0" text-anchor="middle">09</text><text data-topics="unloading" class="station-id" x="114.7" y="285.0" text-anchor="middle">10</text></svg>

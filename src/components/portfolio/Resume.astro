@@ -1,6 +1,7 @@
 ---
 import {getCollection} from 'astro:content';
 import {loadCatalog} from '../../lib/content/catalog';
+import atlas from '../../assets/operations.svg?raw';
 import Flag from '../practice/Flag.astro';
 import {displayDate, leadership, practice, skills, hero, experienceHeading, experienceSubheading} from '../../lib/portfolio';
 await loadCatalog();
@@ -41,8 +42,7 @@ const patents = (await getCollection('patents')).map(e => e.data);
 <ol class="role-list">
         {career.map(role => (
           <li class:list={['role', { 'is-current': !role.end }]} data-record-id={role.id}>
-<span class="role-dot" aria-hidden="true">
-</span>
+
 <p class="role-dates">{displayDate(role.start)} – {role.end ? displayDate(role.end) : 'Present'}</p>
 <h3>{role.role}</h3>
 <p class="role-summary">{role.summary}</p>
@@ -59,9 +59,10 @@ const patents = (await getCollection('patents')).map(e => e.data);
 <article class="practice-card" data-practice="operations" id="operations">
 <h2 id="operations-heading" class="practice-heading">{practice.operations.heading}</h2>
 <p class="practice-text">{practice.operations.statement}</p>
-<ul class="place-list" aria-label="Countries">
-  {practice.operations.places.map(item => <li><Flag code={item.code}/><span><span class="place-name">{item.name}</span><span class="place-role">{item.role}</span></span></li>)}
-</ul>
+<div class="map-flags">
+  <Fragment set:html={atlas} />
+  {practice.operations.places.map(item => <span class="pin" data-pin={item.code} title={item.name}><Flag code={item.code}/></span>)}
+</div>
 </article>
 </div>
 <div class="experience-bio reading-width">

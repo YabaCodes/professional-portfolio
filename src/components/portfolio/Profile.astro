@@ -97,21 +97,15 @@ import { approvedContact, approvedEmail, approvedResume } from '../../lib/public
                 {trackRecord.introduction}
               </p>
               <div class="grid md:grid-cols-2 gap-4 mt-4">
-                <div class="p-card p-4">
-                  <h3 class="font-semibold" style="color:var(--p-accent)">Completed ({totals.completed})</h3>
-                  <ul class="mt-2.5 space-y-2 text-xs" style="color:var(--p-body)">
-                    {trackRecord.completed.map(row => <li class="flex items-baseline gap-2.5"><span class="p-mono text-sm font-semibold w-5 shrink-0" style="color:var(--p-accent)">{row.count}</span><span>{row.item}</span></li>)}
-                  </ul>
-                </div>
-                <div class="p-card p-4">
-                  <h3 class="font-semibold flex items-center gap-2" style="color:var(--p-accent)">
-                    <span>Ongoing ({totals.ongoing})</span>
-                    <span class="w-1.5 h-1.5 rounded-full inline-block" style="background:var(--p-dot-accent)"></span>
-                  </h3>
-                  <ul class="mt-2.5 space-y-2 text-xs" style="color:var(--p-body)">
-                    {trackRecord.inProgress.map(row => <li class="flex items-baseline gap-2.5"><span class="p-mono text-sm font-semibold w-5 shrink-0" style="color:var(--p-accent)">{row.count}</span><span>{row.item}</span></li>)}
-                  </ul>
-                </div>
+                {[
+                  {title:'Completed', total:totals.completed, rows:trackRecord.completed},
+                  {title:'Ongoing', total:totals.ongoing, rows:trackRecord.inProgress}
+                ].map(({title,total,rows}) => (
+                  <article class="p-card p-4" data-status={title}>
+                    <h3 class="font-semibold">{title}<span class="project-total">{total}</span></h3>
+                    <ul>{rows.map(row => <li><span class="quantity">{row.count}×</span><span>{row.item}</span></li>)}</ul>
+                  </article>
+                ))}
               </div>
             </section>
 
