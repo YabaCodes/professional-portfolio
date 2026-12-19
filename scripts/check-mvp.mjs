@@ -46,8 +46,9 @@ assert.doesNotMatch(page,/href="\/design-system\//,'Internal fixture link forbid
 // The approved copy renders exactly once, word for word.
 for(const words of [hero.introduction[0],hero.introduction[1],'Medical-Device Assembly Equipment, from Concept to Production.',leadership.heading,practice.operations.statement, contactCopy.introduction])
  assert.ok(text.includes(words.replace(/\s+/g,' ')), 'Approved copy missing: '+words);
-assert.ok(text.includes('Completed ('+equipmentProjectTotals.completed+')'),'Completed project total missing');
-assert.ok(text.includes('Ongoing ('+equipmentProjectTotals.ongoing+')'),'Ongoing project total missing');
+for (const [status, total] of [['Completed', equipmentProjectTotals.completed], ['Ongoing', equipmentProjectTotals.ongoing]]) {
+ assert.match(page, new RegExp(status + '<span class="project-total"[^>]*>' + total + '</span>'), status + " project total missing");
+}
 for(const t of [...trackRecord.completed,...trackRecord.inProgress])assert.ok(text.includes(t.item.replace(/\s+/g,' ')),'Track record item missing: '+t.item);
 assert.ok(!/ppm|parts per minute/i.test(hero.introduction.join(' ')),'machine rates belong in the track record, not the hero summary');
 assert.ok(text.includes(trackRecord.introduction.replace(/\s+/g,' ')),'Track record introduction missing');

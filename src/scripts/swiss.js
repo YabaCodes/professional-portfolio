@@ -185,8 +185,14 @@ function bindDirectionInteractions(root) {
   // Machine Explorer 9 topics + SVG highlight + jump-to-phase links
   const topicBtns = Array.from(root.querySelectorAll("[data-topic-btn]"));
   const panelBox = root.querySelector("[data-spot-panel-box]");
-  const svg = root.querySelector(".schem-svg");
-
+  const svg = root.querySelector(".drawings");
+  const views = root.querySelectorAll("[data-drawing]");
+  views.forEach(button => button.addEventListener("click", () => {
+    views.forEach(view => view.setAttribute("aria-pressed", String(view === button)));
+    root.querySelectorAll("[data-sheet]").forEach(sheet => {
+      sheet.hidden = sheet.dataset.sheet !== button.dataset.drawing;
+    });
+  }));
   function selectTopic(spotId) {
     const spot = topicBtns.find((btn) => btn.dataset.topicBtn === spotId);
     if (!spot) return;

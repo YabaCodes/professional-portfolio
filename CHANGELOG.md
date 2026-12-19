@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- Added linked 2D and isometric machine views, a Global Operations map, quantity badges, stacked leadership cards and title-aligned timeline markers.
 - Added the full profile name, reorganized Skills and refreshed the downloadable two-page CV.
 - Renamed the Lifecycle menu link to Equipment Lifecycle.
 

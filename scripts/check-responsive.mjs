@@ -104,6 +104,13 @@ try {
     }
     await fat.click();
     assert.equal(await fat.getAttribute('aria-expanded'),'false');
+    await page.locator('[data-topic-btn="reject"]').click();
+    for (const view of ["iso", "plan"]) {
+      await page.locator(`[data-drawing="${view}"]`).click();
+      const sheet = page.locator(`[data-sheet="${view}"]:visible`);
+      assert.equal(await sheet.locator('[data-station="09"].is-active').count(), 1);
+      assert.equal(await sheet.locator(view === "iso" ? '[data-part="Reject bin"].is-active' : ".ext.is-active[data-topics=reject]").count(), 1);
+    }
     await page.locator('[data-topic-btn="inspection"]').click();
     assert.equal(await page.locator('[data-topic-panel]:visible').getAttribute('data-topic-panel'),'inspection');
     await page.locator('[data-topic-panel]:visible [data-jump-phase="fat"]').click();
